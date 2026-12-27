@@ -7,6 +7,8 @@
 name: Robot diario (Lo más nuevo, arXiv)
 
 on:
+  schedule:
+    - cron: "0 13 * * 1-5"
   workflow_dispatch: # agrega un botón "Run workflow" para correrlo cuando tú quieras
 
 permissions:
