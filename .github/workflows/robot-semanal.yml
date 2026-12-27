@@ -7,6 +7,8 @@
 name: Robot semanal (Lo más importante, Crossref)
 
 on:
+  schedule:
+    - cron: "30 13 * * 1"
   workflow_dispatch: # agrega un botón "Run workflow" para correrlo cuando tú quieras
 
 permissions:
