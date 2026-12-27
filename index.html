@@ -2,161 +2,118 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <!-- Esto hace que en el celular se vea a su tamaño, sin "zoom de lejos" -->
-  <!-- viewport-fit=cover: en celulares con "muesca" o barrita abajo (como el iPhone), usa toda la pantalla -->
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Elementia</title>
-  <meta name="description" content="Elementia: tabla periódica, calculadora química y quiz, en tu celular y sin internet.">
-  <!-- Paso 22: el color de la barra del navegador en el celular (js/tema.js lo cambia de noche) -->
+  <!-- Para que en el celular se vea a su tamaño y no "de lejos" -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portal Nano</title>
+
+  <!-- Para instalarla en el celular (Fase 7), igual que tus apps de gastos -->
+  <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#3b5bdb">
-  <!-- Paso 23: para que se pueda INSTALAR en el celular -->
-  <link rel="manifest" href="manifest.json">                 <!-- la "ficha" de la app: nombre, íconos, colores -->
-  <link rel="icon" href="iconos/icono-192.png">              <!-- el iconito de la pestaña (¡adiós al error 404 del favicon!) -->
-  <link rel="apple-touch-icon" href="iconos/icono-192.png">  <!-- el ícono en el iPhone -->
-  <meta name="apple-mobile-web-app-capable" content="yes">   <!-- en el iPhone, que abra como app (sin barra del navegador) -->
-  <meta name="apple-mobile-web-app-title" content="Elementia">
-  <!-- El diseño vive en otro archivo: estilos.css -->
-  <link rel="stylesheet" href="estilos.css">
-  <!-- Paso 22: el truco ANTI-PARPADEO 🌙
-       Este script chiquito va aquí arriba, en el <head>, y no al final como los demás.
-       ¿Por qué? Porque corre ANTES de que el navegador dibuje la página.
-       Si pusiéramos el tema hasta el final, la página primero saldría blanca y luego
-       se pondría oscura: un "flash" feo, sobre todo de noche.
-       Escoge el tema así:
-         1) el que escogiste la última vez (guardado en el celular), o
-         2) si nunca has escogido, el que tenga tu celular o compu (modo oscuro del sistema). -->
+  <link rel="icon" href="icono-192.png">
+  <link rel="apple-touch-icon" href="icono-192.png">
+
+  <!-- Modo noche, ANTES de dibujar la página. Si esperáramos a app.js
+       (que va hasta abajo), la página saldría blanca un instante y luego
+       se pondría oscura: un "parpadeo" feo. Por eso esta parte va aquí. -->
   <script>
-    {
-      let tema = null;
-      try {
-        tema = localStorage.getItem("elementia-tema");
-      } catch (error) {
-        // si el navegador no deja leer lo guardado, no pasa nada
-      }
-      if (tema !== "noche" && tema !== "dia") {
-        tema = "dia";
-        if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
-          tema = "noche";
-        }
-      }
-      document.documentElement.dataset.tema = tema;   // pone data-tema="noche" (o "dia") en <html>
+    const temaGuardado = localStorage.getItem("portal-nano-tema");
+    // Si nunca elegiste, usamos lo que tenga tu celular o compu.
+    const prefiereNoche = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    if (temaGuardado === "noche" || (!temaGuardado && prefiereNoche)) {
+      document.documentElement.dataset.tema = "noche";
     }
   </script>
+
+  <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
-  <!-- ========== ENCABEZADO ========== -->
+  <!-- ===================== ENCABEZADO ===================== -->
   <header class="encabezado">
-    <h1>⚛️ Elementia</h1>
-    <!-- Paso 22: el botón del modo noche (js/tema.js le pone 🌙 o ☀️) -->
-    <button id="boton-tema" class="boton-tema" aria-label="Cambiar a modo noche">🌙</button>
+    <button id="boton-tema" class="boton-tema" title="Cambiar a modo noche">🌙</button>
+    <h1>🔬 Portal Nano</h1>
+    <p class="subtitulo">Artículos, laboratorio y glosario de nanotecnología</p>
+
+    <!-- Las 3 secciones del portal. data-seccion dice a cuál lleva cada botón. -->
+    <nav class="menu-secciones">
+      <button class="activo" data-seccion="articulos">📰 Artículos</button>
+      <button data-seccion="laboratorio">🧪 Laboratorio</button>
+      <button data-seccion="glosario">📖 Glosario</button>
+    </nav>
   </header>
 
-  <!-- ========== CONTENIDO: las 3 pestañas ========== -->
-  <!-- Las 3 secciones existen siempre, pero solo se VE la que tiene la clase "activa" -->
   <main>
+    <!-- ===================== SECCIÓN: ARTÍCULOS ===================== -->
+    <section id="articulos" class="seccion">
 
-    <section id="tabla" class="pestana activa">
-      <h2>Tabla periódica</h2>
-      <p class="ayuda">Los 118 elementos. Toca uno para ver sus datos. <span class="solo-celular">Desliza la tabla de lado → o gira tu celular 🔄</span></p>
-      <!-- Paso 8: el buscador. type="search" hace que el navegador ponga una ✕ para borrar -->
-      <div class="buscador">
-        <input id="buscar" type="search" placeholder="🔎 Busca: oxígeno, O u 8" autocomplete="off" aria-label="Buscar un elemento">
-        <p id="resultado-busqueda" class="resultado-busqueda"></p>
+      <!-- Pestañas: de dónde vienen los artículos -->
+      <div class="pestanas" role="tablist">
+        <button class="activo" data-pestana="nuevos">🆕 Lo más nuevo</button>
+        <button data-pestana="importantes">⭐ Lo más importante</button>
+        <button data-pestana="favoritos">❤️ Mis favoritos</button>
       </div>
-      <!-- Vacío a propósito: js/tabla.js lo llena con un cuadrito por cada categoría -->
-      <div id="leyenda" class="leyenda"></div>
-      <!-- El contenedor deja deslizar de lado si la tabla no cabe en la pantalla -->
-      <div class="contenedor-tabla">
-        <!-- Vacío a propósito: js/tabla.js lo llena con las casillas -->
-        <div id="tabla-periodica" class="tabla-periodica"></div>
+
+      <!-- Filtros por tema. Sus nombres (data-filtro) son las mismas
+           claves que usa el robot en config.py -->
+      <div class="filtros">
+        <button class="activo" data-filtro="todo-nano">Todo nano</button>
+        <button data-filtro="grafeno-2d">Grafeno y 2D</button>
+        <button data-filtro="energia-solar">Energía solar</button>
+      </div>
+
+      <!-- Respaldo de favoritos (paso 5.4). Solo se ve en "Mis favoritos". -->
+      <div id="barra-respaldo" class="barra-respaldo" hidden>
+        <button id="boton-descargar" class="boton-secundario">💾 Descargar respaldo</button>
+        <!-- Un <input type="file"> es feo, así que lo escondemos dentro de una
+             <label>: al tocar la etiqueta se abre el selector de archivos. -->
+        <label class="boton-secundario">
+          📂 Recuperar respaldo
+          <input type="file" id="archivo-respaldo" accept=".json,application/json" hidden>
+        </label>
+        <p id="mensaje-respaldo" class="mensaje-respaldo"></p>
+      </div>
+
+      <p id="estado" class="estado">Cargando…</p>
+
+      <!-- Aquí van las tarjetas. app.js las fabrica a partir del JSON
+           que escribe el robot (paso 3.2). Cada tarjeta queda así:
+
+        <article class="tarjeta">
+          <div class="etiquetas"> Preprint · temas </div>
+          <h3 class="tarjeta-titulo"><a>título</a></h3>
+          <p class="tarjeta-autores"> autores · fecha </p>
+          <ul class="tarjeta-resumen" lang="en"> las 2 oraciones </ul>
+          <dl class="tarjeta-datos"> materiales y números </dl>
+          <div class="tarjeta-acciones"> Leer en arXiv → · 🤍 </div>
+        </article>
+      -->
+      <div id="lista-articulos" class="lista"></div>
+    </section>
+
+    <!-- ===================== SECCIÓN: LABORATORIO ===================== -->
+    <!-- hidden = escondida. app.js la enseña cuando tocas su botón. -->
+    <section id="laboratorio" class="seccion" hidden>
+      <div class="proximamente">
+        <p class="icono-grande">🧪</p>
+        <h2>Laboratorio virtual</h2>
+        <p>Muy pronto: encoge una nanopartícula y mira cuántos de sus átomos quedan en la superficie.</p>
       </div>
     </section>
 
-    <section id="calculadora" class="pestana">
-      <h2>Calculadora química</h2>
-      <div class="tarjeta">
-        <!-- label: el texto que dice qué va en la cajita. for="formula" lo conecta con la cajita de id="formula" -->
-        <label for="formula" class="etiqueta">Escribe una fórmula</label>
-        <!-- spellcheck y autocorrect apagados: que el celular no "corrija" H2O por otra palabra -->
-        <input id="formula" class="caja-formula" type="text" placeholder="Ej.: H2SO4"
-               autocomplete="off" spellcheck="false" autocorrect="off">
-        <!-- Ejemplos para tocar (útil en el celular). data-formula guarda la fórmula de cada botón -->
-        <div class="ejemplos">
-          <button class="ejemplo" data-formula="H2O">H₂O</button>
-          <button class="ejemplo" data-formula="CO2">CO₂</button>
-          <button class="ejemplo" data-formula="NaCl">NaCl</button>
-          <button class="ejemplo" data-formula="H2SO4">H₂SO₄</button>
-          <button class="ejemplo" data-formula="C6H12O6">C₆H₁₂O₆</button>
-          <button class="ejemplo" data-formula="Ca(OH)2">Ca(OH)₂</button>
-          <button class="ejemplo" data-formula="Al2(SO4)3">Al₂(SO₄)₃</button>
-        </div>
-        <!-- Vacío a propósito: js/calculadora.js escribe aquí el resultado -->
-        <div id="resultado-calculadora" class="resultado-calculadora"></div>
-        <p class="proximamente">🔜 Para después (fase 5): balancear ecuaciones como H₂ + O₂ → H₂O</p>
+    <!-- ===================== SECCIÓN: GLOSARIO ===================== -->
+    <section id="glosario" class="seccion" hidden>
+      <div class="proximamente">
+        <p class="icono-grande">📖</p>
+        <h2>Glosario</h2>
+        <p>Muy pronto: preprint, perovskita, punto cuántico y más, explicados en español.</p>
       </div>
     </section>
-
-    <section id="quiz" class="pestana">
-      <h2>Quiz</h2>
-      <div class="tarjeta">
-        <!-- Vacío a propósito: js/quiz.js escribe aquí la pregunta y sus opciones -->
-        <div id="zona-quiz"></div>
-      </div>
-    </section>
-
   </main>
 
-  <!-- ========== TARJETA QUE SUBE (paso 5) ========== -->
-  <!-- Empieza escondida debajo de la pantalla. js/tarjeta.js la llena y la hace subir. -->
-  <aside id="tarjeta-elemento" class="tarjeta-elemento" aria-hidden="true">
-    <!-- La cabecera: de aquí la puedes jalar hacia abajo para cerrarla -->
-    <div id="cabecera-tarjeta" class="cabecera-tarjeta">
-      <div class="agarradera"></div>
-      <button id="cerrar-tarjeta" class="cerrar" aria-label="Cerrar">✕</button>
-      <div id="cabecera-elemento" class="cabecera-elemento"></div>
-    </div>
-    <!-- El cuerpo: aquí van las secciones; si no caben, se desliza -->
-    <div id="cuerpo-tarjeta" class="cuerpo-tarjeta"></div>
-  </aside>
+  <footer class="pie">
+    Hecho por salva-create · Artículos de arXiv y Crossref
+  </footer>
 
-  <!-- ========== BARRA DE ABAJO: los botones para cambiar de pestaña ========== -->
-  <!-- data-pestana dice a qué sección (id) lleva cada botón -->
-  <nav class="barra">
-    <button class="boton-pestana activo" data-pestana="tabla">
-      <span class="icono">⚛️</span>
-      Tabla
-    </button>
-    <button class="boton-pestana" data-pestana="calculadora">
-      <span class="icono">⚗️</span>
-      Calculadora
-    </button>
-    <button class="boton-pestana" data-pestana="quiz">
-      <span class="icono">🎯</span>
-      Quiz
-    </button>
-  </nav>
-
-  <!-- El JavaScript va al final, para que el HTML ya exista cuando el código lo busque -->
-  <!-- Primero los datos, para que los demás archivos ya los puedan usar -->
-  <script src="js/tema.js"></script>
-  <script src="datos/elementos.js"></script>
-  <script src="js/pestanas.js"></script>
-  <script src="js/configuracion.js"></script>
-  <script src="js/tarjeta.js"></script>
-  <script src="js/tabla.js"></script>
-  <script src="js/buscador.js"></script>
-  <script src="js/formulas.js"></script>
-  <script src="js/calculadora.js"></script>
-  <script src="js/preguntas.js"></script>
-  <script src="js/quiz.js"></script>
-
-  <!-- Paso 23: encender el service worker (el que guarda copias para usar la app sin internet).
-       "if" por si el navegador es muy viejo y no sabe qué es un service worker. -->
-  <script>
-    if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("sw.js");
-    }
-  </script>
+  <script src="app.js"></script>
 </body>
 </html>
