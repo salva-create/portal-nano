@@ -1,0 +1,388 @@
+/* =============================================================
+   estilos.css — Cómo se ve Portal Nano
+   ============================================================= */
+
+/* ---------- 1. Colores en variables ----------
+   Todos los colores viven aquí. En el paso 3.6 (modo noche) solo
+   cambiaremos estas variables, y TODA la página cambiará de color. */
+:root {
+  --fondo: #f4f6fb;
+  --superficie: #ffffff;
+  --texto: #1c2333;
+  --texto-suave: #5b6478;
+  --borde: #dfe3ec;
+  --acento: #3b5bdb;          /* azul "laboratorio" */
+  --acento-suave: #e7ecff;
+  --preprint: #b35c00;        /* naranja: "todavía no revisado" */
+  --preprint-suave: #fff1e0;
+  --revisado: #1f7a45;        /* verde: "ya lo revisaron otros expertos" */
+  --revisado-suave: #e3f5ea;
+  --favorito: #e0245e;        /* rojo corazón */
+  --favorito-suave: #fde8ef;
+  --sombra: 0 1px 3px rgba(20, 30, 60, 0.08);
+  --texto-boton: #ffffff;     /* el texto encima de un botón azul */
+  --radio: 14px;
+  color-scheme: light;        /* barras de desplazamiento claras */
+}
+
+/* ---------- 1b. Modo noche 🌙 ----------
+   Cuando la etiqueta <html> tiene data-tema="noche", estas variables
+   REEMPLAZAN a las de arriba. Como todo el diseño usa var(--...),
+   toda la página cambia de color con solo esto. */
+:root[data-tema="noche"] {
+  --fondo: #0f1420;
+  --superficie: #182032;
+  --texto: #e6e9f2;
+  --texto-suave: #9aa3b8;
+  --borde: #2a3348;
+  --acento: #8ea8ff;          /* un azul más claro, para que se lea sobre lo oscuro */
+  --acento-suave: #1f2a4d;
+  --preprint: #ffb366;
+  --preprint-suave: #3a2a14;
+  --revisado: #6fd59a;
+  --revisado-suave: #143322;
+  --favorito: #ff6b94;
+  --favorito-suave: #3a1624;
+  --sombra: none;
+  --texto-boton: #0f1420;     /* sobre el azul claro se lee mejor el texto oscuro */
+  color-scheme: dark;
+}
+
+/* ---------- 2. Base ---------- */
+* {
+  box-sizing: border-box;     /* el ancho incluye el relleno y el borde */
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.5;
+}
+
+main {
+  max-width: 720px;           /* en compu no se estira de lado a lado */
+  margin: 0 auto;
+  padding: 0 16px 32px;
+}
+
+/* ---------- 3. Encabezado ---------- */
+.encabezado {
+  background: var(--superficie);
+  border-bottom: 1px solid var(--borde);
+  padding: 20px 16px 0;
+  text-align: center;
+  position: sticky;           /* se queda pegado arriba al bajar */
+  top: 0;
+  z-index: 10;
+}
+
+.encabezado h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+/* El botón 🌙/☀️, en la esquina de arriba a la derecha */
+.boton-tema {
+  position: absolute;         /* se acomoda respecto al encabezado */
+  top: 14px;
+  right: 14px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--borde);
+  background: var(--fondo);
+  font-size: 1.1rem;
+}
+
+.subtitulo {
+  margin: 4px 0 12px;
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
+
+/* ---------- 4. Botones de secciones, pestañas y filtros ---------- */
+button {
+  font: inherit;              /* que usen la misma letra que la página */
+  cursor: pointer;
+}
+
+.menu-secciones {
+  display: flex;
+  justify-content: center;
+}
+
+.menu-secciones button {
+  flex: 1;                    /* los 3 botones miden lo mismo */
+  max-width: 200px;
+  white-space: nowrap;        /* que el emoji no se suba encima del texto */
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  padding: 10px 4px;
+  color: var(--texto-suave);
+  font-weight: 600;
+}
+
+.menu-secciones button.activo {
+  color: var(--acento);
+  border-bottom-color: var(--acento);
+}
+
+.pestanas {
+  display: flex;
+  gap: 6px;
+  margin: 16px 0 10px;
+  overflow-x: auto;           /* en pantallas chicas se puede deslizar */
+}
+
+.pestanas button {
+  flex: 1;
+  white-space: nowrap;
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 999px;       /* bordes de "pastilla" */
+  padding: 8px 12px;
+  color: var(--texto);
+}
+
+.pestanas button.activo {
+  background: var(--acento);
+  border-color: var(--acento);
+  color: var(--texto-boton);
+}
+
+.filtros {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.filtros button {
+  background: none;
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.85rem;
+  color: var(--texto-suave);
+}
+
+.filtros button.activo {
+  background: var(--acento-suave);
+  border-color: var(--acento);
+  color: var(--acento);
+  font-weight: 600;
+}
+
+/* La barra de respaldo de favoritos */
+.barra-respaldo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 10px;
+}
+
+/* Ojo: [hidden] tiene que ganarle a "display: flex" de arriba */
+.barra-respaldo[hidden] {
+  display: none;
+}
+
+.boton-secundario {
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  color: var(--texto);
+  cursor: pointer;
+}
+
+.mensaje-respaldo {
+  flex-basis: 100%;           /* que ocupe su propio renglón */
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--texto-suave);
+}
+
+.mensaje-respaldo:empty {
+  display: none;
+}
+
+.estado {
+  margin: 0 0 12px;
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+}
+
+/* ---------- 5. La tarjeta de un artículo ---------- */
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tarjeta {
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 16px;
+}
+
+.etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.etiqueta {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--acento-suave);
+  color: var(--acento);
+}
+
+.etiqueta-preprint {
+  background: var(--preprint-suave);
+  color: var(--preprint);
+}
+
+.etiqueta-revisado {
+  background: var(--revisado-suave);
+  color: var(--revisado);
+}
+
+.tarjeta-titulo {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.tarjeta-titulo a {
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.tarjeta-autores {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+}
+
+.tarjeta-resumen {
+  margin: 0 0 12px;
+  padding-left: 18px;
+  font-size: 0.92rem;
+}
+
+.tarjeta-resumen li + li {
+  margin-top: 4px;
+}
+
+.tarjeta-sin-resumen {
+  margin: 0 0 12px;
+  font-size: 0.88rem;
+  font-style: italic;
+  color: var(--texto-suave);
+}
+
+/* La cajita de datos clave: título a la izquierda, valor a la derecha */
+.tarjeta-datos {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 12px;
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  background: var(--fondo);
+  border-radius: 10px;
+  font-size: 0.85rem;
+}
+
+.tarjeta-datos dt {
+  font-weight: 600;
+  color: var(--texto-suave);
+}
+
+.tarjeta-datos dd {
+  margin: 0;
+}
+
+.tarjeta-acciones {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.boton {
+  background: var(--acento);
+  color: var(--texto-boton);
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.boton-favorito {
+  background: none;
+  border: 1px solid var(--borde);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.2rem;
+}
+
+.boton-favorito.activo {
+  border-color: var(--favorito);
+  background: var(--favorito-suave);
+  animation: latido 0.3s ease;   /* un "latido" al guardarlo ❤️ */
+}
+
+/* @keyframes = una animación: cómo se ve al principio, a la mitad y al final */
+@keyframes latido {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.25); }
+  100% { transform: scale(1); }
+}
+
+/* ---------- 6. Secciones que todavía no existen ---------- */
+.proximamente {
+  text-align: center;
+  padding: 48px 16px;
+  color: var(--texto-suave);
+}
+
+.icono-grande {
+  font-size: 3rem;
+  margin: 0;
+}
+
+/* ---------- 7. Ajustes para pantallas de celular ----------
+   @media = "solo si...". Estas reglas solo aplican si la pantalla
+   mide 480px de ancho o menos. */
+@media (max-width: 480px) {
+  .menu-secciones button {
+    font-size: 0.9rem;
+  }
+
+  .pestanas button {
+    white-space: normal;      /* aquí sí dejamos que el texto baje de renglón */
+    border-radius: 12px;
+    padding: 6px;
+    font-size: 0.8rem;
+    line-height: 1.25;
+  }
+}
+
+/* ---------- 8. Pie de página ---------- */
+.pie {
+  text-align: center;
+  padding: 24px 16px;
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+}
