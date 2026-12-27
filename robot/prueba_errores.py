@@ -117,3 +117,4 @@ if ARCHIVO_IMP.exists():
 ARCHIVO.unlink()     # limpieza: borramos el archivo de prueba
 print()
 print("🎉 ¡Todas las pruebas pasaron!" if errores == 0 else f"⚠️  {errores} prueba(s) fallaron.")
+sys.exit(1 if errores else 0)     # 1 = "algo falló", para que GitHub Actions se detenga

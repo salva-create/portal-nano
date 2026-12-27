@@ -120,3 +120,7 @@ if __name__ == "__main__":
 
     quedan = clasificar(articulos)
     print(f"De {len(articulos)} artículos, {len(quedan)} entran a algún filtro.")
+
+    # Código de salida: 0 = todo bien, 1 = algo falló. Así GitHub Actions
+    # se detiene (en rojo) ANTES de correr el robot con un error (paso 6.2).
+    sys.exit(1 if errores else 0)

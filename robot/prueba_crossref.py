@@ -95,3 +95,4 @@ revisar(f"el de 2023 (133.3/año) le gana al de 2016 (90.9/año): {orden}", orde
 
 print()
 print("🎉 ¡Todas las pruebas pasaron!" if errores == 0 else f"⚠️  {errores} prueba(s) fallaron.")
+sys.exit(1 if errores else 0)     # 1 = "algo falló", para que GitHub Actions se detenga

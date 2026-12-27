@@ -71,3 +71,4 @@ revisar("si hoy no llega nada (fin de semana), se conservan los de ayer",
 
 print()
 print("🎉 ¡Todas las pruebas pasaron!" if errores == 0 else f"⚠️  {errores} prueba(s) fallaron.")
+sys.exit(1 if errores else 0)     # 1 = "algo falló", para que GitHub Actions se detenga
