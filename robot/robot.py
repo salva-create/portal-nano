@@ -19,7 +19,7 @@
 import json
 import sys
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 import arxiv
@@ -98,8 +98,12 @@ def recortar(articulos, cantidad, ordenar_por="fecha"):
 def guardar_json(archivo, articulos):
     """Guarda los artículos en un JSON, junto con la hora de actualización."""
     archivo.parent.mkdir(exist_ok=True)
+    # ⚠️ Con la ZONA HORARIA. Las computadoras de GitHub usan la hora de
+    # Londres (UTC). Sin zona, "03:37" se leía en tu celular como 3:37 am
+    # de México, ¡6 horas de más! Con "+00:00", el navegador la convierte
+    # solo a tu hora (21:37 del día anterior).
     datos = {
-        "actualizado": datetime.now().isoformat(timespec="minutes"),
+        "actualizado": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "articulos": articulos,
     }
     texto = json.dumps(datos, indent=2, ensure_ascii=False)
