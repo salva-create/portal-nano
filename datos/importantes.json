@@ -1,0 +1,957 @@
+{
+  "actualizado": "2026-12-27T03:37",
+  "articulos": [
+    {
+      "id": "10.1038/nature26160",
+      "titulo": "Unconventional superconductivity in magic-angle graphene superlattices",
+      "autores": [
+        "Yuan Cao",
+        "Valla Fatemi",
+        "Shiang Fang",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Efthimios Kaxiras",
+        "Pablo Jarillo-Herrero"
+      ],
+      "fecha": "2018-03-05",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [
+          "Grafeno"
+        ],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1038/nature26160",
+      "fuente": "Crossref",
+      "revista": "Nature",
+      "confiabilidad": "Revisado por pares",
+      "citas": 8163,
+      "citas_por_ano": 1020.4,
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "10.1016/j.joule.2019.01.004",
+      "titulo": "Single-Junction Organic Solar Cell with over 15% Efficiency Using Fused-Ring Acceptor with Electron-Deficient Core",
+      "autores": [
+        "Jun Yuan",
+        "Yunqiang Zhang",
+        "Liuyang Zhou",
+        "Guichuan Zhang",
+        "Hin-Lap Yip",
+        "Tsz-Ki Lau",
+        "Xinhui Lu",
+        "Can Zhu",
+        "Hongjian Peng",
+        "Paul A. Johnson"
+      ],
+      "fecha": "2019-04-01",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [
+          "15%"
+        ],
+        "temas": [
+          "Energía solar"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1016/j.joule.2019.01.004",
+      "fuente": "Crossref",
+      "revista": "Joule",
+      "confiabilidad": "Revisado por pares",
+      "citas": 5967,
+      "citas_por_ano": 852.4,
+      "filtros": [
+        "energia-solar"
+      ]
+    },
+    {
+      "id": "10.1126/science.adm9474",
+      "titulo": "Improved charge extraction in inverted perovskite solar cells with dual-site-binding ligands",
+      "autores": [
+        "Hao Chen",
+        "Cheng Liu",
+        "Jian Xu",
+        "Aidan Maxwell",
+        "Wei Zhou",
+        "Yi Yang",
+        "Qilin Zhou",
+        "Abdulaziz S. R. Bati",
+        "Haoyue Wan",
+        "Zaiwei Wang"
+      ],
+      "fecha": "2024-04-12",
+      "resumen": "Inverted (pin) perovskite solar cells (PSCs) afford improved operating stability in comparison to their nip counterparts but have lagged in power conversion efficiency (PCE). The energetic losses responsible for this PCE deficit in pin PSCs occur primarily at the interfaces between the perovskite and the charge-transport layers. Additive and surface treatments that use passivating ligands usually bind to a single active binding site: This dense packing of electrically resistive passivants perpendicular to the surface may limit the fill factor in pin PSCs. We identified ligands that bind two neighboring lead(II) ion (Pb²⁺) defect sites in a planar ligand orientation on the perovskite. We fabricated pin PSCs and report a certified quasi–steady state PCE of 26.15 and 24.74% for 0.05– and 1.04–square centimeter illuminated areas, respectively. The devices retain 95% of their initial PCE after 1200 hours of continuous 1 sun maximum power point operation at 65°C.",
+      "resumen_corto": [
+        "Inverted (pin) perovskite solar cells (PSCs) afford improved operating stability in comparison to their nip counterparts but have lagged in power conversion efficiency (PCE).",
+        "We fabricated pin PSCs and report a certified quasi–steady state PCE of 26.15 and 24.74% for 0.05– and 1.04–square centimeter illuminated areas, respectively."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Perovskita"
+        ],
+        "numeros": [
+          "24.74%",
+          "95%",
+          "1200 hours",
+          "65°C"
+        ],
+        "temas": [
+          "Energía solar"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1126/science.adm9474",
+      "fuente": "Crossref",
+      "revista": "Science",
+      "confiabilidad": "Revisado por pares",
+      "citas": 1501,
+      "citas_por_ano": 750.5,
+      "filtros": [
+        "energia-solar"
+      ]
+    },
+    {
+      "id": "10.1126/science.aac9439",
+      "titulo": "2D materials and van der Waals heterostructures",
+      "autores": [
+        "K. S. Novoselov",
+        "A. Mishchenko",
+        "A. Carvalho",
+        "A. H. Castro Neto"
+      ],
+      "fecha": "2016-07-29",
+      "resumen": "Materials by design is an appealing idea that is very hard to realize in practice. Combining the best of different ingredients in one ultimate material is a task for which we currently have no general solution. However, we do have some successful examples to draw upon: Composite materials and III-V heterostructures have revolutionized many aspects of our lives. Still, we need a general strategy to solve the problem of mixing and matching crystals with different properties, creating combinations with predetermined attributes and functionalities. Two-dimensional (2D) materials offer a platform that allows creation of heterostructures with a variety of properties. One-atom-thick crystals now comprise a large family of these materials, collectively covering a very broad range of properties. The first material to be included was graphene, a zero-overlap semimetal. The family of 2D crystals has grown to includes metals (e.g., NbSe2), semiconductors (e.g., MoS2), and insulators [e.g., hexagonal boron nitride (hBN)]. Many of these materials are stable at ambient conditions, and we have come up with strategies for handling those that are not. Surprisingly, the properties of such 2D materials are often very different from those of their 3D counterparts. Furthermore, even the study of familiar phenomena (like superconductivity or ferromagnetism) in the 2D case, where there is no long-range order, raises many thought-provoking questions. A plethora of opportunities appear when we start to combine several 2D crystals in one vertical stack. Held together by van der Waals forces (the same forces that hold layered materials together), such heterostructures allow a far greater number of combinations than any traditional growth method. As the family of 2D crystals is expanding day by day, so too is the complexity of the heterostructures that could be created with atomic precision. When stacking different crystals together, the synergetic effects become very important. In the first-order approximation, charge redistribution might occur between the neighboring (and even more distant) crystals in the stack. Neighboring crystals can also induce structural changes in each other. Furthermore, such changes can be controlled by adjusting the relative orientation between the individual elements. Such heterostructures have already led to the observation of numerous exciting physical phenomena. Thus, spectrum reconstruction in graphene interacting with hBN allowed several groups to study the Hofstadter butterfly effect and topological currents in such a system. The possibility of positioning crystals in very close (but controlled) proximity to one another allows for the study of tunneling and drag effects. The use of semiconducting monolayers leads to the creation of optically active heterostructures. The extended range of functionalities of such heterostructures yields a range of possible applications. Now the highest-mobility graphene transistors are achieved by encapsulating graphene with hBN. Photovoltaic and light-emitting devices have been demonstrated by combining optically active semiconducting layers and graphene as transparent electrodes. Currently, most 2D heterostructures are composed by direct stacking of individual monolayer flakes of different materials. Although this method allows ultimate flexibility, it is slow and cumbersome. Thus, techniques involving transfer of large-area crystals grown by chemical vapor deposition (CVD), direct growth of heterostructures by CVD or physical epitaxy, or one-step growth in solution are being developed. Currently, we are at the same level as we were with graphene 10 years ago: plenty of interesting science and unclear prospects for mass production. Given the fast progress of graphene technology over the past few years, we can expect similar advances in the production of the heterostructures, making the science and applications more achievable. Owing to a large number of 2D crystals available today, many functional van der Waals heterostructures can be created. What started with mechanically assembled stacks (top) has now evolved to large-scale growth by CVD or physical epitaxy (bottom).",
+      "resumen_corto": [
+        "The family of 2D crystals has grown to includes metals (e.g., NbSe2), semiconductors (e.g., MoS2), and insulators [e.g., hexagonal boron nitride (hBN)].",
+        "Now the highest-mobility graphene transistors are achieved by encapsulating graphene with hBN."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Grafeno",
+          "MoS₂",
+          "hBN"
+        ],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D",
+          "Energía solar"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1126/science.aac9439",
+      "fuente": "Crossref",
+      "revista": "Science",
+      "confiabilidad": "Revisado por pares",
+      "citas": 7303,
+      "citas_por_ano": 730.3,
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d",
+        "energia-solar"
+      ]
+    },
+    {
+      "id": "10.1038/s41566-019-0398-2",
+      "titulo": "Surface passivation of perovskite film for efficient solar cells",
+      "autores": [
+        "Qi Jiang",
+        "Yang Zhao",
+        "Xingwang Zhang",
+        "Xiaolei Yang",
+        "Yong Chen",
+        "Zema Chu",
+        "Qiufeng Ye",
+        "Xingxing Li",
+        "Zhigang Yin",
+        "Jingbi You"
+      ],
+      "fecha": "2019-04-01",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [
+          "Perovskita"
+        ],
+        "numeros": [],
+        "temas": [
+          "Energía solar"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1038/s41566-019-0398-2",
+      "fuente": "Crossref",
+      "revista": "Nature Photonics",
+      "confiabilidad": "Revisado por pares",
+      "citas": 4750,
+      "citas_por_ano": 678.6,
+      "filtros": [
+        "energia-solar"
+      ]
+    },
+    {
+      "id": "10.1038/nature22391",
+      "titulo": "Layer-dependent ferromagnetism in a van der Waals crystal down to the monolayer limit",
+      "autores": [
+        "Bevin Huang",
+        "Genevieve Clark",
+        "Efrén Navarro-Moratalla",
+        "Dahlia R. Klein",
+        "Ran Cheng",
+        "Kyle L. Seyler",
+        "Ding Zhong",
+        "Emma Schmidgall",
+        "Michael A. McGuire",
+        "David H. Cobden"
+      ],
+      "fecha": "2017-06-08",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1038/nature22391",
+      "fuente": "Crossref",
+      "revista": "Nature",
+      "confiabilidad": "Revisado por pares",
+      "citas": 5984,
+      "citas_por_ano": 664.9,
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "10.1038/s41586-021-03964-8",
+      "titulo": "Perovskite solar cells with atomically coherent interlayers on SnO2 electrodes",
+      "autores": [
+        "Hanul Min",
+        "Do Yoon Lee",
+        "Junu Kim",
+        "Gwisu Kim",
+        "Kyoung Su Lee",
+        "Jongbeom Kim",
+        "Min Jae Paik",
+        "Young Ki Kim",
+        "Kwang S. Kim",
+        "Min Gyu Kim"
+      ],
+      "fecha": "2021-10-20",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [
+          "Perovskita"
+        ],
+        "numeros": [],
+        "temas": [
+          "Energía solar"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1038/s41586-021-03964-8",
+      "fuente": "Crossref",
+      "revista": "Nature",
+      "confiabilidad": "Revisado por pares",
+      "citas": 3213,
+      "citas_por_ano": 642.6,
+      "filtros": [
+        "energia-solar"
+      ]
+    },
+    {
+      "id": "10.1126/science.abf1581",
+      "titulo": "The world of two-dimensional carbides and nitrides (MXenes)",
+      "autores": [
+        "Armin VahidMohammadi",
+        "Johanna Rosen",
+        "Yury Gogotsi"
+      ],
+      "fecha": "2021-06-11",
+      "resumen": "Two-dimensional (2D) materials have attracted interest because of the unusual properties that emerge in these confined structures. There is a growing family of 2D metal carbides and nitrides known as MXenes that contain an odd number of layers in which metals (M) sandwich carbon or nitrogen (X) layers. VahidMohammadi et al. reviewed the progress in synthesizing this growing library of materials. Mixed-metal combinations can be used, as well as a range of surface terminations, making it possible to tune the properties. However, there are still challenges in improving the synthesis methods and developing techniques that can be scaled up. Science, abf1581, this issue p. eabf1581",
+      "resumen_corto": [
+        "Two-dimensional (2D) materials have attracted interest because of the unusual properties that emerge in these confined structures.",
+        "Science, abf1581, this issue p. eabf1581"
+      ],
+      "tarjeta": {
+        "materiales": [
+          "MXeno"
+        ],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1126/science.abf1581",
+      "fuente": "Crossref",
+      "revista": "Science",
+      "confiabilidad": "Revisado por pares",
+      "citas": 3194,
+      "citas_por_ano": 638.8,
+      "filtros": [
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "10.1038/s41586-021-03406-5",
+      "titulo": "Pseudo-halide anion engineering for α-FAPbI3 perovskite solar cells",
+      "autores": [
+        "Jaeki Jeong",
+        "Minjin Kim",
+        "Jongdeuk Seo",
+        "Haizhou Lu",
+        "Paramvir Ahlawat",
+        "Aditya Mishra",
+        "Yingguo Yang",
+        "Michael A. Hope",
+        "Felix T. Eickemeyer",
+        "Maengsuk Kim"
+      ],
+      "fecha": "2021-04-05",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [
+          "FAPbI₃",
+          "Perovskita"
+        ],
+        "numeros": [],
+        "temas": [
+          "Energía solar"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1038/s41586-021-03406-5",
+      "fuente": "Crossref",
+      "revista": "Nature",
+      "confiabilidad": "Revisado por pares",
+      "citas": 3123,
+      "citas_por_ano": 624.6,
+      "filtros": [
+        "energia-solar"
+      ]
+    },
+    {
+      "id": "10.1038/s41563-022-01244-y",
+      "titulo": "Single-junction organic solar cells with over 19% efficiency enabled by a refined double-fibril network morphology",
+      "autores": [
+        "Lei Zhu",
+        "Ming Zhang",
+        "Jinqiu Xu",
+        "Chao Li",
+        "Jun Yan",
+        "Guanqing Zhou",
+        "Wenkai Zhong",
+        "Tianyu Hao",
+        "Jiali Song",
+        "Xiaonan Xue"
+      ],
+      "fecha": "2022-05-05",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [
+          "19%"
+        ],
+        "temas": [
+          "Energía solar"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1038/s41563-022-01244-y",
+      "fuente": "Crossref",
+      "revista": "Nature Materials",
+      "confiabilidad": "Revisado por pares",
+      "citas": 2459,
+      "citas_por_ano": 614.8,
+      "filtros": [
+        "energia-solar"
+      ]
+    },
+    {
+      "id": "10.1038/nature26154",
+      "titulo": "Correlated insulator behaviour at half-filling in magic-angle graphene superlattices",
+      "autores": [
+        "Yuan Cao",
+        "Valla Fatemi",
+        "Ahmet Demir",
+        "Shiang Fang",
+        "Spencer L. Tomarken",
+        "Jason Y. Luo",
+        "Javier D. Sanchez-Yamagishi",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Efthimios Kaxiras"
+      ],
+      "fecha": "2018-03-05",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [
+          "Grafeno"
+        ],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1038/nature26154",
+      "fuente": "Crossref",
+      "revista": "Nature",
+      "confiabilidad": "Revisado por pares",
+      "citas": 4754,
+      "citas_por_ano": 594.2,
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "10.1126/science.aan2301",
+      "titulo": "Iodide management in formamidinium-lead-halide–based perovskite layers for efficient solar cells",
+      "autores": [
+        "Woon Seok Yang",
+        "Byung-Wook Park",
+        "Eui Hyuk Jung",
+        "Nam Joong Jeon",
+        "Young Chan Kim",
+        "Dong Uk Lee",
+        "Seong Sik Shin",
+        "Jangwon Seo",
+        "Eun Kyu Kim",
+        "Jun Hong Noh"
+      ],
+      "fecha": "2017-06-30",
+      "resumen": "Deep-level defects in organic-inorganic perovskites decrease the performance of solar cells through unproductive recombination of charge carriers. Yang et al. show that introducing additional triiodide ions during the formation of layers of formamidinium lead iodide, which also contain small amounts of methylammonium lead bromide, suppresses the formation of deep-level defects. This process boosts the certified efficiency of 1-cm² solar cells to almost 20%. Science, this issue p. 1376",
+      "resumen_corto": [
+        "Deep-level defects in organic-inorganic perovskites decrease the performance of solar cells through unproductive recombination of charge carriers.",
+        "This process boosts the certified efficiency of 1-cm² solar cells to almost 20%."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Perovskita"
+        ],
+        "numeros": [
+          "20%"
+        ],
+        "temas": [
+          "Energía solar"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1126/science.aan2301",
+      "fuente": "Crossref",
+      "revista": "Science",
+      "confiabilidad": "Revisado por pares",
+      "citas": 5335,
+      "citas_por_ano": 592.8,
+      "filtros": [
+        "energia-solar"
+      ]
+    },
+    {
+      "id": "10.1038/s41586-021-03285-w",
+      "titulo": "Efficient perovskite solar cells via improved carrier management",
+      "autores": [
+        "Jason J. Yoo",
+        "Gabkyung Seo",
+        "Matthew R. Chua",
+        "Tae Gwan Park",
+        "Yongli Lu",
+        "Fabian Rotermund",
+        "Young-Ki Kim",
+        "Chan Su Moon",
+        "Nam Joong Jeon",
+        "Juan-Pablo Correa-Baena"
+      ],
+      "fecha": "2021-02-24",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [
+          "Perovskita"
+        ],
+        "numeros": [],
+        "temas": [
+          "Energía solar"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1038/s41586-021-03285-w",
+      "fuente": "Crossref",
+      "revista": "Nature",
+      "confiabilidad": "Revisado por pares",
+      "citas": 2948,
+      "citas_por_ano": 589.6,
+      "filtros": [
+        "energia-solar"
+      ]
+    },
+    {
+      "id": "10.1021/acs.chemmater.7b02847",
+      "titulo": "Guidelines for Synthesis and Processing of Two-Dimensional Titanium Carbide (Ti3 C2 T x MXene)",
+      "autores": [
+        "Mohamed Alhabeb",
+        "Kathleen Maleski",
+        "Babak Anasori",
+        "Pavel Lelyukh",
+        "Leah Clark",
+        "Saleesha Sin",
+        "Yury Gogotsi"
+      ],
+      "fecha": "2017-09-06",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [
+          "MXeno"
+        ],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1021/acs.chemmater.7b02847",
+      "fuente": "Crossref",
+      "revista": "Chemistry of Materials",
+      "confiabilidad": "Revisado por pares",
+      "citas": 5301,
+      "citas_por_ano": 589.0,
+      "filtros": [
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "10.1038/s41586-024-07723-3",
+      "titulo": "Buried interface molecular hybrid for inverted perovskite solar cells",
+      "autores": [
+        "Sanwan Liu",
+        "Jingbai Li",
+        "Wenshan Xiao",
+        "Rui Chen",
+        "Zhenxing Sun",
+        "Yong Zhang",
+        "Xia Lei",
+        "Shuaifeng Hu",
+        "Manuel Kober-Czerny",
+        "Jianan Wang"
+      ],
+      "fecha": "2024-06-26",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [
+          "Perovskita"
+        ],
+        "numeros": [],
+        "temas": [
+          "Energía solar"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1038/s41586-024-07723-3",
+      "fuente": "Crossref",
+      "revista": "Nature",
+      "confiabilidad": "Revisado por pares",
+      "citas": 1178,
+      "citas_por_ano": 589.0,
+      "filtros": [
+        "energia-solar"
+      ]
+    },
+    {
+      "id": "10.1021/acsnano.9b04224",
+      "titulo": "Present\nand Future of Surface-Enhanced Raman Scattering",
+      "autores": [
+        "Judith Langer",
+        "Dorleta Jimenez de Aberasturi",
+        "Javier Aizpurua",
+        "Ramon A. Alvarez-Puebla",
+        "Baptiste Auguié",
+        "Jeremy J. Baumberg",
+        "Guillermo C. Bazan",
+        "Steven E. J. Bell",
+        "Anja Boisen",
+        "Alexandre G. Brolo"
+      ],
+      "fecha": "2019-09-03",
+      "resumen": "The discovery of the enhancement of Raman scattering by molecules adsorbed on nanostructured metal surfaces is a landmark in the history of spectroscopic and analytical techniques. Significant experimental and theoretical effort has been directed toward understanding the surface-enhanced Raman scattering (SERS) effect and demonstrating its potential in various types of ultrasensitive sensing applications in a wide variety of fields. In the 45 years since its discovery, SERS has blossomed into a rich area of research and technology, but additional efforts are still needed before it can be routinely used analytically and in commercial products. In this Review, prominent authors from around the world joined together to summarize the state of the art in understanding and using SERS and to predict what can be expected in the near future in terms of research, applications, and technological development. This Review is dedicated to SERS pioneer and our coauthor, the late Prof. Richard Van Duyne, whom we lost during the preparation of this article.",
+      "resumen_corto": [
+        "The discovery of the enhancement of Raman scattering by molecules adsorbed on nanostructured metal surfaces is a landmark in the history of spectroscopic and analytical techniques.",
+        "Significant experimental and theoretical effort has been directed toward understanding the surface-enhanced Raman scattering (SERS) effect and demonstrating its potential in various types of ultrasensitive sensing applications in a wide variety of fields."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1021/acsnano.9b04224",
+      "fuente": "Crossref",
+      "revista": "ACS Nano",
+      "confiabilidad": "Revisado por pares",
+      "citas": 4011,
+      "citas_por_ano": 573.0,
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "10.1038/nature22060",
+      "titulo": "Discovery of intrinsic ferromagnetism in two-dimensional van der Waals crystals",
+      "autores": [
+        "Cheng Gong",
+        "Lin Li",
+        "Zhenglu Li",
+        "Huiwen Ji",
+        "Alex Stern",
+        "Yang Xia",
+        "Ting Cao",
+        "Wei Bao",
+        "Chenzhe Wang",
+        "Yuan Wang"
+      ],
+      "fecha": "2017-04-26",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1038/nature22060",
+      "fuente": "Crossref",
+      "revista": "Nature",
+      "confiabilidad": "Revisado por pares",
+      "citas": 5137,
+      "citas_por_ano": 570.8,
+      "filtros": [
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "10.1021/acs.chemrev.6b00558",
+      "titulo": "Recent Advances in Ultrathin Two-Dimensional Nanomaterials",
+      "autores": [
+        "Chaoliang Tan",
+        "Xiehong Cao",
+        "Xue-Jun Wu",
+        "Qiyuan He",
+        "Jian Yang",
+        "Xiao Zhang",
+        "Junze Chen",
+        "Wei Zhao",
+        "Shikui Han",
+        "Gwang-Hyeon Nam"
+      ],
+      "fecha": "2017-03-17",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1021/acs.chemrev.6b00558",
+      "fuente": "Crossref",
+      "revista": "Chemical Reviews",
+      "confiabilidad": "Revisado por pares",
+      "citas": 5095,
+      "citas_por_ano": 566.1,
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "10.3847/2041-8213/acdac6",
+      "titulo": "The NANOGrav 15 yr Data Set: Evidence for a Gravitational-wave Background",
+      "autores": [
+        "Gabriella Agazie",
+        "Akash Anumarlapudi",
+        "Anne M. Archibald",
+        "Zaven Arzoumanian",
+        "Paul T. Baker",
+        "Bence Bécsy",
+        "Laura Blecha",
+        "Adam Brazier",
+        "Paul R. Brook",
+        "Sarah Burke-Spolaor"
+      ],
+      "fecha": "2023-06-29",
+      "resumen": "We report multiple lines of evidence for a stochastic signal that is correlated among 67 pulsars from the 15 yr pulsar timing data set collected by the North American Nanohertz Observatory for Gravitational Waves. The correlations follow the Hellings–Downs pattern expected for a stochastic gravitational-wave background. The presence of such a gravitational-wave background with a power-law spectrum is favored over a model with only independent pulsar noises with a Bayes factor in excess of 10¹⁴, and this same model is favored over an uncorrelated common power-law spectrum model with Bayes factors of 200–1000, depending on spectral modeling choices. We have built a statistical background distribution for the latter Bayes factors using a method that removes interpulsar correlations from our data set, finding p = 10⁻³ (≈3 σ) for the observed Bayes factors in the null no-correlation scenario. A frequentist test statistic built directly as a weighted sum of interpulsar correlations yields p = 5 × 10⁻⁵ to 1.9 × 10⁻⁴ (≈3.5 σ –4 σ). Assuming a fiducial f ^−2/3 characteristic strain spectrum, as appropriate for an ensemble of binary supermassive black hole inspirals, the strain amplitude is 2.4 − 0.6 + 0.7 × 10 − 15 (median + 90% credible interval) at a reference frequency of 1 yr⁻¹. The inferred gravitational-wave background amplitude and spectrum are consistent with astrophysical expectations for a signal from a population of supermassive black hole binaries, although more exotic cosmological and astrophysical sources cannot be excluded. The observation of Hellings–Downs correlations points to the gravitational-wave origin of this signal.",
+      "resumen_corto": [
+        "A frequentist test statistic built directly as a weighted sum of interpulsar correlations yields p = 5 × 10⁻⁵ to 1.9 × 10⁻⁴ (≈3.5 σ –4 σ).",
+        "Assuming a fiducial f ^−2/3 characteristic strain spectrum, as appropriate for an ensemble of binary supermassive black hole inspirals, the strain amplitude is 2.4 − 0.6 + 0.7 × 10 − 15 (median + 90% credible interval) at a reference frequency of 1 yr⁻¹."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [
+          "90%"
+        ],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.3847/2041-8213/acdac6",
+      "fuente": "Crossref",
+      "revista": "The Astrophysical Journal Letters",
+      "confiabilidad": "Revisado por pares",
+      "citas": 1592,
+      "citas_por_ano": 530.7,
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "10.1016/j.cell.2022.04.003",
+      "titulo": "Spatiotemporal transcriptomic atlas of mouse organogenesis using DNA nanoball-patterned arrays",
+      "autores": [
+        "Ao Chen",
+        "Sha Liao",
+        "Mengnan Cheng",
+        "Kailong Ma",
+        "Liang Wu",
+        "Yiwei Lai",
+        "Xiaojie Qiu",
+        "Jin Yang",
+        "Jiangshan Xu",
+        "Shijie Hao"
+      ],
+      "fecha": "2022-05-01",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1016/j.cell.2022.04.003",
+      "fuente": "Crossref",
+      "revista": "Cell",
+      "confiabilidad": "Revisado por pares",
+      "citas": 2078,
+      "citas_por_ano": 519.5,
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "10.1038/natrevmats.2016.14",
+      "titulo": "Analysis of nanoparticle delivery to tumours",
+      "autores": [
+        "Stefan Wilhelm",
+        "Anthony J. Tavares",
+        "Qin Dai",
+        "Seiichi Ohta",
+        "Julie Audet",
+        "Harold F. Dvorak",
+        "Warren C. W. Chan"
+      ],
+      "fecha": "2016-04-26",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1038/natrevmats.2016.14",
+      "fuente": "Crossref",
+      "revista": "Nature Reviews Materials",
+      "confiabilidad": "Revisado por pares",
+      "citas": 5067,
+      "citas_por_ano": 506.7,
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "10.1186/s12951-022-01477-8",
+      "titulo": "Nanoparticle classification, physicochemical properties, characterization, and applications: a comprehensive review for biologists",
+      "autores": [
+        "Nadeem Joudeh",
+        "Dirk Linke"
+      ],
+      "fecha": "2022-06-07",
+      "resumen": "Interest in nanomaterials and especially nanoparticles has exploded in the past decades primarily due to their novel or enhanced physical and chemical properties compared to bulk material. These extraordinary properties have created a multitude of innovative applications in the fields of medicine and pharma, electronics, agriculture, chemical catalysis, food industry, and many others. More recently, nanoparticles are also being synthesized ‘biologically’ through the use of plant- or microorganism-mediated processes, as an environmentally friendly alternative to the expensive, energy-intensive, and potentially toxic physical and chemical synthesis methods. This transdisciplinary approach to nanoparticle synthesis requires that biologists and biotechnologists understand and learn to use the complex methodology needed to properly characterize these processes. This review targets a bio-oriented audience and summarizes the physico–chemical properties of nanoparticles, and methods used for their characterization. It highlights why nanomaterials are different compared to micro- or bulk materials. We try to provide a comprehensive overview of the different classes of nanoparticles and their novel or enhanced physicochemical properties including mechanical, thermal, magnetic, electronic, optical, and catalytic properties. A comprehensive list of the common methods and techniques used for the characterization and analysis of these properties is presented together with a large list of examples for biogenic nanoparticles that have been previously synthesized and characterized, including their application in the fields of medicine, electronics, agriculture, and food production. We hope that this makes the many different methods more accessible to the readers, and to help with identifying the proper methodology for any given nanoscience problem.",
+      "resumen_corto": [
+        "Interest in nanomaterials and especially nanoparticles has exploded in the past decades primarily due to their novel or enhanced physical and chemical properties compared to bulk material.",
+        "We try to provide a comprehensive overview of the different classes of nanoparticles and their novel or enhanced physicochemical properties including mechanical, thermal, magnetic, electronic, optical, and catalytic properties."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1186/s12951-022-01477-8",
+      "fuente": "Crossref",
+      "revista": "Journal of Nanobiotechnology",
+      "confiabilidad": "Revisado por pares",
+      "citas": 1969,
+      "citas_por_ano": 492.2,
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "10.1016/j.pmatsci.2023.101089",
+      "titulo": "Raman spectroscopy of carbon materials and their composites: Graphene, nanotubes and fibres",
+      "autores": [
+        "Zheling Li",
+        "Libo Deng",
+        "Ian A. Kinloch",
+        "Robert J. Young"
+      ],
+      "fecha": "2023-06-01",
+      "resumen": "",
+      "resumen_corto": [],
+      "tarjeta": {
+        "materiales": [
+          "Grafeno"
+        ],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1016/j.pmatsci.2023.101089",
+      "fuente": "Crossref",
+      "revista": "Progress in Materials Science",
+      "confiabilidad": "Revisado por pares",
+      "citas": 1161,
+      "citas_por_ano": 387.0,
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "10.1126/science.abd4016",
+      "titulo": "Monolithic perovskite/silicon tandem solar cell with >29% efficiency by enhanced hole extraction",
+      "autores": [
+        "Amran Al-Ashouri",
+        "Eike Köhnen",
+        "Bor Li",
+        "Artiom Magomedov",
+        "Hannes Hempel",
+        "Pietro Caprioglio",
+        "José A. Márquez",
+        "Anna Belen Morales Vilches",
+        "Ernestas Kasparavicius",
+        "Joel A. Smith"
+      ],
+      "fecha": "2020-12-11",
+      "resumen": "Perovskite/silicon tandem solar cells must stabilize a perovskite material with a wide bandgap and also maintain efficient charge carrier transport. Al-Ashouri et al. stabilized a perovskite with a 1.68–electron volt bandgap with a self-assembled monolayer that acted as an efficient hole-selective contact that minimizes nonradiative carrier recombination. In air without encapsulation, a tandem silicon cell retained 95% of its initial power conversion efficiency of 29% after 300 hours of operation. Science, this issue p. 1300",
+      "resumen_corto": [
+        "Perovskite/silicon tandem solar cells must stabilize a perovskite material with a wide bandgap and also maintain efficient charge carrier transport.",
+        "In air without encapsulation, a tandem silicon cell retained 95% of its initial power conversion efficiency of 29% after 300 hours of operation."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Perovskita",
+          "Silicio"
+        ],
+        "numeros": [
+          "29%",
+          "95%",
+          "300 hours"
+        ],
+        "temas": [
+          "Grafeno y 2D",
+          "Energía solar"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1126/science.abd4016",
+      "fuente": "Crossref",
+      "revista": "Science",
+      "confiabilidad": "Revisado por pares",
+      "citas": 2212,
+      "citas_por_ano": 368.7,
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d",
+        "energia-solar"
+      ]
+    },
+    {
+      "id": "10.1126/science.aav1910",
+      "titulo": "Tuning superconductivity in twisted bilayer graphene",
+      "autores": [
+        "Matthew Yankowitz",
+        "Shaowen Chen",
+        "Hryhoriy Polshyn",
+        "Yuxuan Zhang",
+        "K. Watanabe",
+        "T. Taniguchi",
+        "David Graf",
+        "Andrea F. Young",
+        "Cory R. Dean"
+      ],
+      "fecha": "2019-03-08",
+      "resumen": "The discovery of superconductivity and exotic insulating phases in twisted bilayer graphene has established this material as a model system of strongly correlated electrons. To achieve superconductivity, the two layers of graphene need to be at a very precise angle with respect to each other. Yankowitz et al. now show that another experimental knob, hydrostatic pressure, can be used to tune the phase diagram of twisted bilayer graphene (see the Perspective by Feldman). Applying pressure increased the coupling between the layers, which shifted the superconducting transition to higher angles and somewhat higher temperatures. Science, this issue p. 1059; see also p. 1035",
+      "resumen_corto": [
+        "The discovery of superconductivity and exotic insulating phases in twisted bilayer graphene has established this material as a model system of strongly correlated electrons.",
+        "To achieve superconductivity, the two layers of graphene need to be at a very precise angle with respect to each other."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Grafeno"
+        ],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [],
+      "liga": "https://doi.org/10.1126/science.aav1910",
+      "fuente": "Crossref",
+      "revista": "Science",
+      "confiabilidad": "Revisado por pares",
+      "citas": 2200,
+      "citas_por_ano": 314.3,
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    }
+  ]
+}
