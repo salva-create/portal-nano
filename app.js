@@ -366,7 +366,9 @@ async function dibujar() {
     day: "numeric", month: "short", hour: "2-digit", minute: "2-digit",
   });
   textoEstado.textContent = `Actualizado: ${actualizado} · ${delFiltro.length} artículo(s)` +
-                            (datos.esPrueba ? " · 🧪 datos de prueba" : "");
+                            (datos.esPrueba ? " · 🧪 datos de prueba" : "") +
+                            // Sin señal, el service worker da la última copia guardada (Fase 7).
+                            (navigator.onLine ? "" : " · 📴 sin conexión: copia guardada");
 
   if (delFiltro.length === 0) {
     lista.replaceChildren(mensaje("🔍", "No hay artículos de este tema por ahora."));
@@ -471,6 +473,18 @@ botonTema.addEventListener("click", () => {
 
 // Que el botón arranque con el ícono correcto.
 ponerTema(document.documentElement.dataset.tema === "noche" ? "noche" : "dia");
+
+
+// =============================================================
+// 6. Instalable y sin señal 📱 (Fase 7)
+// =============================================================
+// Registramos el service worker (sw.js). "in navigator" revisa primero
+// que el navegador sepa usarlos (casi todos los modernos sí).
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js").catch((error) => {
+    console.warn("No se pudo registrar el service worker:", error);
+  });
+}
 
 
 // ¡Arrancamos! Al abrir la página, dibujamos la pestaña inicial.
