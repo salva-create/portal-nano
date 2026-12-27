@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- Para que en el celular se vea a su tamaño y no "de lejos" -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portal Nano</title>
+
+  <!-- Modo noche, ANTES de dibujar la página. Si esperáramos a app.js
+       (que va hasta abajo), la página saldría blanca un instante y luego
+       se pondría oscura: un "parpadeo" feo. Por eso esta parte va aquí. -->
+  <script>
+    const temaGuardado = localStorage.getItem("portal-nano-tema");
+    // Si nunca elegiste, usamos lo que tenga tu celular o compu.
+    const prefiereNoche = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    if (temaGuardado === "noche" || (!temaGuardado && prefiereNoche)) {
+      document.documentElement.dataset.tema = "noche";
+    }
+  </script>
+
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- ===================== ENCABEZADO ===================== -->
+  <header class="encabezado">
+    <button id="boton-tema" class="boton-tema" title="Cambiar a modo noche">🌙</button>
+    <h1>🔬 Portal Nano</h1>
+    <p class="subtitulo">Artículos, laboratorio y glosario de nanotecnología</p>
+
+    <!-- Las 3 secciones del portal. data-seccion dice a cuál lleva cada botón. -->
+    <nav class="menu-secciones">
+      <button class="activo" data-seccion="articulos">📰 Artículos</button>
+      <button data-seccion="laboratorio">🧪 Laboratorio</button>
+      <button data-seccion="glosario">📖 Glosario</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== SECCIÓN: ARTÍCULOS ===================== -->
+    <section id="articulos" class="seccion">
+
+      <!-- Pestañas: de dónde vienen los artículos -->
+      <div class="pestanas" role="tablist">
+        <button class="activo" data-pestana="nuevos">🆕 Lo más nuevo</button>
+        <button data-pestana="importantes">⭐ Lo más importante</button>
+        <button data-pestana="favoritos">❤️ Mis favoritos</button>
+      </div>
+
+      <!-- Filtros por tema. Sus nombres (data-filtro) son las mismas
+           claves que usa el robot en config.py -->
+      <div class="filtros">
+        <button class="activo" data-filtro="todo-nano">Todo nano</button>
+        <button data-filtro="grafeno-2d">Grafeno y 2D</button>
+        <button data-filtro="energia-solar">Energía solar</button>
+      </div>
+
+      <!-- Respaldo de favoritos (paso 5.4). Solo se ve en "Mis favoritos". -->
+      <div id="barra-respaldo" class="barra-respaldo" hidden>
+        <button id="boton-descargar" class="boton-secundario">💾 Descargar respaldo</button>
+        <!-- Un <input type="file"> es feo, así que lo escondemos dentro de una
+             <label>: al tocar la etiqueta se abre el selector de archivos. -->
+        <label class="boton-secundario">
+          📂 Recuperar respaldo
+          <input type="file" id="archivo-respaldo" accept=".json,application/json" hidden>
+        </label>
+        <p id="mensaje-respaldo" class="mensaje-respaldo"></p>
+      </div>
+
+      <p id="estado" class="estado">Cargando…</p>
+
+      <!-- Aquí van las tarjetas. app.js las fabrica a partir del JSON
+           que escribe el robot (paso 3.2). Cada tarjeta queda así:
+
+        <article class="tarjeta">
+          <div class="etiquetas"> Preprint · temas </div>
+          <h3 class="tarjeta-titulo"><a>título</a></h3>
+          <p class="tarjeta-autores"> autores · fecha </p>
+          <ul class="tarjeta-resumen" lang="en"> las 2 oraciones </ul>
+          <dl class="tarjeta-datos"> materiales y números </dl>
+          <div class="tarjeta-acciones"> Leer en arXiv → · 🤍 </div>
+        </article>
+      -->
+      <div id="lista-articulos" class="lista"></div>
+    </section>
+
+    <!-- ===================== SECCIÓN: LABORATORIO ===================== -->
+    <!-- hidden = escondida. app.js la enseña cuando tocas su botón. -->
+    <section id="laboratorio" class="seccion" hidden>
+      <div class="proximamente">
+        <p class="icono-grande">🧪</p>
+        <h2>Laboratorio virtual</h2>
+        <p>Muy pronto: encoge una nanopartícula y mira cuántos de sus átomos quedan en la superficie.</p>
+      </div>
+    </section>
+
+    <!-- ===================== SECCIÓN: GLOSARIO ===================== -->
+    <section id="glosario" class="seccion" hidden>
+      <div class="proximamente">
+        <p class="icono-grande">📖</p>
+        <h2>Glosario</h2>
+        <p>Muy pronto: preprint, perovskita, punto cuántico y más, explicados en español.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    Hecho por salva-create · Artículos de arXiv y Crossref
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
