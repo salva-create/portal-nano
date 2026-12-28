@@ -61,7 +61,13 @@ self.addEventListener("fetch", (evento) => {
 async function primeroInternet(pedido) {
   const caja = await caches.open(CAJA);
   try {
-    const respuesta = await fetch(pedido);        // 1. intentar traerlo de internet
+    // 1. Intentar traerlo de internet. { cache: "no-cache" } = "pregúntale a
+    //    GitHub si hay una versión nueva; no uses una copia guardada sin
+    //    preguntar". Sin esto, durante unos 10 minutos después de subir cambios
+    //    el navegador podía juntar un index.html nuevo con un app.js viejo.
+    //    Si el archivo no cambió, GitHub contesta "sigue igual" (código 304)
+    //    y casi no se gastan datos.
+    const respuesta = await fetch(pedido, { cache: "no-cache" });
     if (respuesta.ok) {
       caja.put(pedido, respuesta.clone());        // 2. guardar una copia (solo si salió bien)
     }
