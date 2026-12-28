@@ -345,9 +345,42 @@ function dibujarFavoritos() {
   lista.replaceChildren(...favoritos.map(fabricarTarjeta));
 }
 
+// --- El aviso de "Lo más nuevo" ---
+// arXiv publica de lunes a viernes. El robot no borra lo de ayer (paso 1.6),
+// así que en fin de semana se ven los últimos artículos que encontró.
+const avisoNuevos = document.getElementById("aviso-nuevos");
+
+// ¿Cuántos días pasaron desde una fecha "2026-12-25" hasta hoy?
+function diasDesde(fecha) {
+  const entonces = new Date(`${fecha}T12:00:00`);   // mediodía, para no caer en el día anterior
+  const hoy = new Date();
+  hoy.setHours(12, 0, 0, 0);
+  // Restar dos fechas da milisegundos: ÷ 1000 (segundos) ÷ 60 ÷ 60 ÷ 24 = días.
+  return Math.round((hoy - entonces) / (1000 * 60 * 60 * 24));
+}
+
+function textoAvisoNuevos(articulos) {
+  // getDay(): 0 = domingo, 1 = lunes, ..., 6 = sábado
+  const dia = new Date().getDay();
+  if (dia === 0 || dia === 6) {
+    return "📅 Hoy es fin de semana y arXiv no publica artículos nuevos. " +
+           "Estos son los últimos que encontró el robot; el lunes llegan más.";
+  }
+  // El artículo más reciente: como las fechas son "AAAA-MM-DD", se
+  // pueden comparar como texto (la mayor es la más nueva).
+  const masReciente = articulos.map((a) => a.fecha).sort().at(-1);
+  if (masReciente && diasDesde(masReciente) > 3) {
+    return "📅 arXiv no ha publicado artículos nuevos estos días (puede ser un día festivo). " +
+           "Estos son los últimos que encontró el robot.";
+  }
+  return "📅 arXiv publica de lunes a viernes. Los fines de semana verás aquí los últimos artículos encontrados.";
+}
+
 async function dibujar() {
   // La barra de respaldo solo se ve en "Mis favoritos".
   barraRespaldo.hidden = estado.pestana !== "favoritos";
+  // El aviso solo se ve en "Lo más nuevo" (y hasta que haya artículos).
+  avisoNuevos.hidden = true;
 
   // Las tarjetas necesitan el glosario para poner las ligas de los
   // materiales (paso 8.3). Si no se pudo bajar, salen como texto normal.
@@ -379,6 +412,11 @@ async function dibujar() {
                             (datos.esPrueba ? " · 🧪 datos de prueba" : "") +
                             // Sin señal, el service worker da la última copia guardada (Fase 7).
                             (navigator.onLine ? "" : " · 📴 sin conexión: copia guardada");
+
+  if (estado.pestana === "nuevos") {
+    avisoNuevos.textContent = textoAvisoNuevos(datos.articulos);
+    avisoNuevos.hidden = false;
+  }
 
   if (delFiltro.length === 0) {
     lista.replaceChildren(mensaje("🔍", "No hay artículos de este tema por ahora."));

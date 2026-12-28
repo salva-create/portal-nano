@@ -216,6 +216,16 @@ button {
   color: var(--texto-suave);
 }
 
+/* El aviso de "Lo más nuevo": una cajita azul clarito con una rayita a la izquierda */
+.aviso {
+  margin: -4px 0 12px;
+  padding: 8px 12px;
+  background: var(--acento-suave);
+  border-left: 3px solid var(--acento);
+  border-radius: 8px;
+  font-size: 0.82rem;
+}
+
 /* ---------- 5. La tarjeta de un artículo ---------- */
 .lista {
   display: flex;
