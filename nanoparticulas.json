@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "nanoparticulas": [
+    {
+      "id": "oro-esfera",
+      "nombre": "Nanopartículas de oro",
+      "forma": "esfera",
+      "forma_texto": "Esfera",
+      "tamano": "10 a 40 nm",
+      "color": "#d4a017",
+      "por_que": "A este tamaño el oro ya no se ve dorado, sino rojo: atrapa la luz verde y deja pasar la roja. Además, es fácil pegarle moléculas que reconocen un virus o una hormona.",
+      "donde": "La rayita roja de las pruebas rápidas de embarazo y de COVID-19 está hecha de nanopartículas de oro.",
+      "glosario": "nanoparticula"
+    },
+    {
+      "id": "oro-baston",
+      "nombre": "Nanobastones de oro",
+      "forma": "baston",
+      "forma_texto": "Bastón (cilindro)",
+      "tamano": "10 nm de ancho × 40 nm de largo",
+      "color": "#d4a017",
+      "por_que": "Es el mismo oro, pero alargado. Por su forma absorbe luz infrarroja, que atraviesa la piel, y la convierte en calor. ¡Cambiar la forma cambia lo que hace!",
+      "donde": "Se investigan para calentar y destruir tumores desde adentro, sin cirugía.",
+      "glosario": "nanoparticula"
+    },
+    {
+      "id": "plata-triangulo",
+      "nombre": "Nanopartículas de plata",
+      "forma": "triangulo",
+      "forma_texto": "Triángulo plano (nanoprisma) o esfera",
+      "tamano": "10 a 100 nm",
+      "color": "#b8c0cc",
+      "por_que": "Sueltan poco a poco átomos de plata con carga, que dañan a las bacterias. Los triángulos, además, cambian de color según su tamaño y qué tan afiladas son sus puntas.",
+      "donde": "En vendas para heridas, calcetines y ropa deportiva que no huelen mal.",
+      "glosario": "nanoparticula"
+    },
+    {
+      "id": "punto-cuantico",
+      "nombre": "Puntos cuánticos",
+      "forma": "puntos",
+      "forma_texto": "Esferas diminutas",
+      "tamano": "2 a 10 nm",
+      "color": "#6c8cff",
+      "por_que": "Por el confinamiento cuántico, su color depende solo de su tamaño: los más chicos brillan azul y los más grandes, rojo. Así se puede 'escoger' qué luz absorben o emiten.",
+      "donde": "En pantallas QLED y en investigación de celdas solares que aprovechan mejor la luz.",
+      "glosario": "punto-cuantico"
+    },
+    {
+      "id": "fulereno",
+      "nombre": "Fulereno C₆₀",
+      "forma": "balon",
+      "forma_texto": "Balón de fútbol: 12 pentágonos y 20 hexágonos",
+      "tamano": "Aproximadamente 1 nm",
+      "color": "#5b6478",
+      "por_que": "Son 60 átomos de carbono en forma de jaula. Atrapa electrones con mucha facilidad, por eso sirve para 'recogerlos' en algunas celdas solares.",
+      "donde": "Sus descubridores ganaron el Premio Nobel de Química 1996. Se usó durante años en las celdas solares orgánicas."
+    },
+    {
+      "id": "nanotubo",
+      "nombre": "Nanotubos de carbono",
+      "forma": "tubo",
+      "forma_texto": "Tubo (una hoja de grafeno enrollada)",
+      "tamano": "1 a 2 nm de ancho, ¡y miles de nm de largo!",
+      "color": "#3d4455",
+      "por_que": "Son ligerísimos y muy resistentes, y pueden conducir la electricidad. Pocos materiales juntan todo eso.",
+      "donde": "En raquetas, bicicletas y piezas de coches más ligeras, y en baterías.",
+      "glosario": "nanotubo"
+    },
+    {
+      "id": "platino-cubo",
+      "nombre": "Nanopartículas de platino",
+      "forma": "cubo",
+      "forma_texto": "Cubo u octaedro",
+      "tamano": "2 a 10 nm",
+      "color": "#9aa3b2",
+      "por_que": "Son de los mejores catalizadores que existen. Su forma importa: un cubo y un octaedro dejan expuestas distintas 'caras' de átomos, y cada cara acelera reacciones distintas.",
+      "donde": "En el convertidor catalítico de los coches y en las celdas de combustible de hidrógeno.",
+      "glosario": "catalizador"
+    },
+    {
+      "id": "lipidica",
+      "nombre": "Nanopartículas lipídicas",
+      "forma": "lipidica",
+      "forma_texto": "Esferita de grasa con su carga adentro",
+      "tamano": "80 a 100 nm",
+      "color": "#e8839e",
+      "por_que": "Una capa de grasas (lípidos) protege lo que llevan adentro y les ayuda a entrar a las células, que también están hechas de grasas.",
+      "donde": "Las vacunas de ARN mensajero contra el COVID-19 usaron nanopartículas lipídicas para llevar el ARN a las células."
+    },
+    {
+      "id": "tio2",
+      "nombre": "Nanopartículas de dióxido de titanio",
+      "forma": "irregular",
+      "forma_texto": "Granitos de forma irregular",
+      "tamano": "20 a 50 nm",
+      "color": "#e6e9f0",
+      "por_que": "Absorben la luz ultravioleta. Como son más chicas que la luz visible, casi no la desvían: por eso el bloqueador con nanopartículas se ve transparente y no blanco.",
+      "donde": "En bloqueadores solares, y como una capa con muchísima superficie en las celdas solares de perovskita y de colorante.",
+      "glosario": "tio2"
+    }
+  ]
+}

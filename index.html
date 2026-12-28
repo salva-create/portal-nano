@@ -93,11 +93,98 @@
     <!-- ===================== SECCIÓN: LABORATORIO ===================== -->
     <!-- hidden = escondida. app.js la enseña cuando tocas su botón. -->
     <section id="laboratorio" class="seccion" hidden>
-      <div class="proximamente">
-        <p class="icono-grande">🧪</p>
-        <h2>Laboratorio virtual</h2>
-        <p>Muy pronto: encoge una nanopartícula y mira cuántos de sus átomos quedan en la superficie.</p>
+      <div class="laboratorio">
+        <h2>🧪 ¿Cuántos átomos quedan en la superficie?</h2>
+        <p class="lab-intro">
+          Una nanopartícula de oro en forma de cubo, <strong>cortada por la mitad</strong>
+          como un pastel. Los átomos de la orilla tocan el exterior; los de adentro
+          están tapados por sus vecinos.
+        </p>
+
+        <!-- canvas = un "lienzo" en blanco donde JavaScript dibuja (paso 9.2).
+             aria-label describe el dibujo para quien no puede verlo. -->
+        <canvas id="lienzo-particula" class="lienzo"
+                aria-label="Corte de una nanopartícula: los átomos de la orilla son naranjas y los de adentro azules"></canvas>
+
+        <p class="lab-leyenda">
+          <span class="punto punto-superficie"></span> En la superficie
+          <span class="punto punto-adentro"></span> Adentro
+        </p>
+        <p id="lab-tamano" class="lab-tamano"></p>
+
+        <!-- La barrita (paso 9.3). type="range" = un deslizador.
+             min y max son los extremos, step cuánto avanza cada "paso",
+             y value dónde empieza. -->
+        <div class="lab-control">
+          <label for="barra-tamano">↔️ Mueve la barrita para encoger o agrandar la partícula</label>
+          <input type="range" id="barra-tamano" min="1" max="50" step="1" value="10">
+          <div class="lab-extremos">
+            <span>1 átomo · 0.3 nm</span>
+            <span>50 átomos · 15 nm</span>
+          </div>
+        </div>
+
+        <!-- Los resultados (paso 9.4): las fórmulas del paso 9.1 -->
+        <div class="lab-resultados">
+          <div class="lab-dato">
+            <span id="lab-total" class="lab-numero"></span>
+            <span>átomos en total</span>
+          </div>
+          <div class="lab-dato">
+            <span id="lab-superficie" class="lab-numero lab-numero-superficie"></span>
+            <span>en la superficie</span>
+          </div>
+          <div class="lab-dato">
+            <span id="lab-porcentaje" class="lab-numero lab-numero-superficie"></span>
+            <span>del total</span>
+          </div>
+        </div>
+        <p id="lab-nota" class="lab-nota"></p>
+
+        <!-- La gráfica (paso 9.4). SVG = dibujos hechos de figuras (líneas,
+             círculos, texto), como en tus apps de gastos. viewBox="0 0 320 200"
+             = "dibujo en una hoja de 320 × 200", y se estira al tamaño de la pantalla. -->
+        <figure class="lab-grafica">
+          <svg id="grafica-superficie" viewBox="0 0 320 200" role="img"
+               aria-label="Gráfica: mientras más chica la partícula, más porcentaje de sus átomos está en la superficie"></svg>
+          <figcaption>% de átomos en la superficie según el tamaño de la partícula</figcaption>
+        </figure>
       </div>
+
+      <!-- ¿Por qué importa? (paso 9.5) -->
+      <div class="laboratorio lab-importa">
+        <h2>💡 ¿Por qué importa?</h2>
+        <div class="importa-lista">
+          <div class="importa">
+            <h3>⚗️ Catálisis</h3>
+            <p>Las reacciones químicas pasan en la <strong>superficie</strong>. En una partícula de 3 nm,
+              casi la mitad de los átomos "trabajan"; en un granito de 1 mm, apenas unos 2 de cada millón.
+              Por eso con poquito platino en nanopartículas se limpia el humo de un coche.</p>
+          </div>
+          <div class="importa">
+            <h3>☀️ Celdas solares</h3>
+            <p>Muchas celdas de perovskita llevan una capa de <strong>nanopartículas de TiO₂</strong>: su
+              enorme superficie toca mucha más perovskita y recoge más electrones. Y con los
+              <strong>puntos cuánticos</strong> se escoge qué color de luz absorber, solo cambiando su tamaño.</p>
+          </div>
+          <div class="importa">
+            <h3>💊 Medicina</h3>
+            <p>Miden lo mismo que los virus y las proteínas, así que pueden <strong>entrar a las células</strong>
+              y llevar medicamentos o ARN justo a donde se necesitan.</p>
+          </div>
+          <div class="importa">
+            <h3>🔷 La forma también importa</h3>
+            <p>El mismo oro es <strong>rojo</strong> como esfera y absorbe <strong>infrarrojo</strong> como bastón.
+              Un cubo de platino y un octaedro de platino aceleran reacciones distintas. Mira la galería 👇</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Galería de nanopartículas famosas (paso 9.5). app.js las fabrica
+           a partir de nanoparticulas.json y dibuja la forma de cada una en SVG. -->
+      <h2 class="galeria-titulo">🔬 Nanopartículas famosas</h2>
+      <p class="galeria-intro">Cada una tiene su forma, y la forma cambia lo que hace.</p>
+      <div id="galeria-nano" class="galeria"></div>
     </section>
 
     <!-- ===================== SECCIÓN: GLOSARIO ===================== -->

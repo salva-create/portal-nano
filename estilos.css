@@ -457,6 +457,298 @@ mark {
   border-radius: 3px;
 }
 
+/* ---------- 5d. El laboratorio 🧪 (Fase 9) ---------- */
+.laboratorio {
+  margin-top: 16px;
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 16px;
+  text-align: center;
+}
+
+.laboratorio h2 {
+  margin: 0 0 6px;
+  font-size: 1.15rem;
+}
+
+.lab-intro {
+  margin: 0 auto 14px;
+  max-width: 520px;
+  font-size: 0.92rem;
+  color: var(--texto-suave);
+}
+
+/* El lienzo: cuadrado (aspect-ratio 1) y que no pase de 360 px */
+.lienzo {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 1;
+  margin: 0 auto;
+  background: var(--fondo);
+  border-radius: 12px;
+}
+
+.lab-leyenda {
+  margin: 10px 0 0;
+  font-size: 0.85rem;
+  color: var(--texto-suave);
+}
+
+/* Los puntitos de colores de la leyenda: los MISMOS colores que el dibujo */
+.punto {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  vertical-align: -1px;
+  margin-left: 10px;
+}
+
+.punto-superficie {
+  background: var(--preprint);
+}
+
+.punto-adentro {
+  background: var(--acento);
+}
+
+.lab-tamano {
+  margin: 4px 0 0;
+  font-weight: 600;
+}
+
+/* La barrita (paso 9.3) */
+.lab-control {
+  max-width: 360px;
+  margin: 14px auto 0;
+}
+
+.lab-control label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.85rem;
+  color: var(--texto-suave);
+}
+
+.lab-control input[type="range"] {
+  width: 100%;
+  accent-color: var(--acento);  /* la barrita se pinta del azul del portal */
+  cursor: pointer;
+}
+
+/* Los resultados (paso 9.4): 3 cajitas en un renglón */
+.lab-resultados {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);   /* 3 columnas del mismo ancho */
+  gap: 8px;
+  max-width: 420px;
+  margin: 18px auto 0;
+}
+
+.lab-dato {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 4px;
+  background: var(--fondo);
+  border-radius: 10px;
+  font-size: 0.75rem;
+  color: var(--texto-suave);
+}
+
+.lab-numero {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--texto);
+  font-variant-numeric: tabular-nums;     /* números del mismo ancho: no "brincan" al cambiar */
+}
+
+.lab-numero-superficie {
+  color: var(--preprint);
+}
+
+.lab-nota {
+  max-width: 420px;
+  margin: 10px auto 0;
+  font-size: 0.82rem;
+  color: var(--texto-suave);
+}
+
+.lab-nota:empty {
+  display: none;
+}
+
+/* La gráfica SVG. En SVG los colores se ponen con fill (relleno) y
+   stroke (contorno), y también pueden usar las variables de color. */
+.lab-grafica {
+  max-width: 420px;
+  margin: 16px auto 0;
+}
+
+.lab-grafica svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.lab-grafica figcaption {
+  font-size: 0.78rem;
+  color: var(--texto-suave);
+}
+
+.grafica-rejilla {
+  stroke: var(--borde);
+  stroke-dasharray: 3 3;      /* línea punteada: 3 de línea, 3 de espacio */
+}
+
+.grafica-eje {
+  stroke: var(--texto-suave);
+}
+
+.grafica-texto {
+  fill: var(--texto-suave);
+  font-size: 10px;
+}
+
+.grafica-area {
+  fill: var(--preprint-suave);
+}
+
+.grafica-curva {
+  fill: none;
+  stroke: var(--preprint);
+  stroke-width: 2.5;
+}
+
+.grafica-guia {
+  stroke: var(--preprint);
+  stroke-dasharray: 2 3;
+}
+
+.grafica-punto {
+  fill: var(--preprint);
+  stroke: var(--superficie);
+  stroke-width: 2;
+}
+
+.grafica-etiqueta {
+  fill: var(--texto);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* ¿Por qué importa? (paso 9.5) */
+.lab-importa {
+  text-align: left;
+}
+
+.lab-importa h2 {
+  text-align: center;
+}
+
+/* auto-fit + minmax: caben 2 columnas en compu y 1 en el celular, solas */
+.importa-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.importa {
+  background: var(--fondo);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.importa h3 {
+  margin: 0 0 4px;
+  font-size: 0.95rem;
+}
+
+.importa p {
+  margin: 0;
+  font-size: 0.86rem;
+}
+
+/* La galería de nanopartículas */
+.galeria-titulo {
+  margin: 24px 0 2px;
+  font-size: 1.15rem;
+  text-align: center;
+}
+
+.galeria-intro {
+  margin: 0 0 12px;
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--texto-suave);
+}
+
+.galeria {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Cada nanopartícula: el dibujo a la izquierda y el texto a la derecha */
+.nano {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 12px;
+  align-items: start;
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 14px;
+}
+
+.nano svg {
+  width: 72px;
+  height: 72px;
+  background: var(--fondo);
+  border-radius: 12px;
+}
+
+.nano h3 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+.nano-datos {
+  margin: 0 0 6px;
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+}
+
+.nano p {
+  margin: 0 0 6px;
+  font-size: 0.88rem;
+}
+
+.nano-donde {
+  padding: 6px 10px;
+  background: var(--fondo);
+  border-radius: 8px;
+}
+
+/* Los trazos de los dibujos que no llevan el color de la partícula */
+.forma-contorno {
+  fill: none;
+  stroke: var(--texto-suave);
+  stroke-width: 1.2;
+}
+
+/* Los textos de los extremos: uno a la izquierda y otro a la derecha */
+.lab-extremos {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--texto-suave);
+}
+
 /* ---------- 6. Secciones que todavía no existen ---------- */
 .proximamente {
   text-align: center;
