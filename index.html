@@ -102,11 +102,30 @@
 
     <!-- ===================== SECCIÓN: GLOSARIO ===================== -->
     <section id="glosario" class="seccion" hidden>
-      <div class="proximamente">
-        <p class="icono-grande">📖</p>
-        <h2>Glosario</h2>
-        <p>Muy pronto: preprint, perovskita, punto cuántico y más, explicados en español.</p>
-      </div>
+      <!-- Solo se ve si llegaste tocando un material de una tarjeta (paso 8.3). -->
+      <button id="boton-volver" class="boton-secundario boton-volver" hidden>← Regresar al artículo</button>
+
+      <!-- El buscador (paso 8.2). type="search" pone una ✕ para borrar,
+           y en el celular el teclado enseña "Buscar". -->
+      <label class="buscador">
+        <span class="buscador-icono">🔍</span>
+        <input type="search" id="buscador-glosario"
+               placeholder="Busca: grafeno, band gap, celda solar…"
+               autocomplete="off">
+      </label>
+
+      <p id="estado-glosario" class="estado">Cargando…</p>
+
+      <!-- Aquí van los términos. app.js los fabrica a partir de glosario.json.
+           Cada término queda así:
+
+        <article class="termino" id="termino-grafeno">
+          <h3> Grafeno <span lang="en">graphene</span> </h3>
+          <p class="termino-definicion"> ... </p>
+          <p class="termino-curioso"> 💡 ... </p>
+        </article>
+      -->
+      <div id="lista-glosario" class="lista"></div>
     </section>
   </main>
 

@@ -278,7 +278,13 @@ function fabricarTarjeta(articulo) {
   if (conAlgo.length > 0) {
     const datos = crear("dl", "tarjeta-datos");
     for (const [nombre, valores] of conAlgo) {
-      datos.append(crear("dt", "", nombre), crear("dd", "", valores.join(" · ")));
+      const valor = crear("dd");
+      if (nombre === "🧪 Materiales") {
+        valor.append(...materialesConLigas(valores));   // paso 8.3: ligas al glosario
+      } else {
+        valor.textContent = valores.join(" · ");
+      }
+      datos.append(crear("dt", "", nombre), valor);
     }
     tarjeta.append(datos);
   }
@@ -343,6 +349,10 @@ async function dibujar() {
   // La barra de respaldo solo se ve en "Mis favoritos".
   barraRespaldo.hidden = estado.pestana !== "favoritos";
 
+  // Las tarjetas necesitan el glosario para poner las ligas de los
+  // materiales (paso 8.3). Si no se pudo bajar, salen como texto normal.
+  await cargarGlosario();
+
   // Los favoritos no vienen del robot: vienen de tu navegador.
   if (estado.pestana === "favoritos") {
     dibujarFavoritos();
@@ -381,6 +391,265 @@ async function dibujar() {
 
 
 // =============================================================
+// 3b. El glosario 📖 (paso 8.2)
+// =============================================================
+const listaGlosario = document.getElementById("lista-glosario");
+const estadoGlosario = document.getElementById("estado-glosario");
+const buscador = document.getElementById("buscador-glosario");
+let glosario = null;                   // los términos, cuando ya se descargaron
+
+// Para buscar sin que importen acentos, mayúsculas ni subíndices:
+// "Óxido" → "oxido", "MoS₂" → "mos2". Así encuentras "óxido" aunque
+// escribas "oxido", y "MoS₂" aunque escribas "mos2".
+// normalize("NFKD") separa la letra de su acento ("ó" → "o" + "´")
+// y convierte "₂" en "2". Nos quedamos con la PRIMERA parte, así cada
+// letra sigue siendo UNA letra y sabemos dónde resaltar.
+function simplificarLetra(letra) {
+  const simple = [...letra.normalize("NFKD")][0].toLowerCase();
+  // Los emojis miden "2" en JavaScript; los cambiamos por un solo
+  // símbolo para que las posiciones no se muevan.
+  return simple.length === 1 ? simple : "�";
+}
+
+function simplificar(texto) {
+  // [...texto] parte el texto en letras (también sabe partir emojis bien).
+  return [...texto].map(simplificarLetra).join("");
+}
+
+// Regresa el texto en pedazos, con las palabras buscadas dentro de <mark>.
+// Ejemplo: resaltar("Grafeno", ["fen"]) → ["Gra", <mark>fen</mark>, "o"]
+function resaltar(texto, palabras) {
+  const letras = [...texto];
+  const simple = letras.map(simplificarLetra).join("");
+
+  // 1. Marcamos qué letras coinciden con alguna palabra buscada.
+  const marcada = letras.map(() => false);
+  for (const palabra of palabras) {
+    let posicion = simple.indexOf(palabra);
+    while (posicion !== -1) {
+      for (let i = posicion; i < posicion + palabra.length; i++) {
+        marcada[i] = true;
+      }
+      posicion = simple.indexOf(palabra, posicion + 1);   // ¿aparece otra vez?
+    }
+  }
+
+  // 2. Juntamos las letras seguidas que están igual (marcadas o no).
+  const pedazos = [];
+  let inicio = 0;
+  for (let i = 1; i <= letras.length; i++) {
+    if (i === letras.length || marcada[i] !== marcada[inicio]) {
+      const pedazo = letras.slice(inicio, i).join("");
+      // Otra vez textContent (dentro de crear), nunca innerHTML.
+      pedazos.push(marcada[inicio] ? crear("mark", "", pedazo) : pedazo);
+      inicio = i;
+    }
+  }
+  return pedazos;
+}
+
+// Un párrafo con su clase y su texto resaltado.
+function parrafoResaltado(clase, texto, palabras, antes = "") {
+  const parrafo = crear("p", clase);
+  parrafo.append(antes, ...resaltar(texto, palabras));
+  return parrafo;
+}
+
+function fabricarTermino(termino, palabras) {
+  const caja = crear("article", "termino");
+  // El id sirve de "dirección": portal-nano/#termino-grafeno (paso 8.3).
+  caja.id = `termino-${termino.id}`;
+
+  // --- Título y su nombre en inglés ---
+  const titulo = crear("h3");
+  titulo.append(...resaltar(termino.termino, palabras));
+  // Si en inglés se dice igual (como "preprint"), no lo repetimos.
+  if (simplificar(termino.ingles) !== simplificar(termino.termino)) {
+    const ingles = crear("span", "termino-ingles");
+    ingles.lang = "en";
+    ingles.append(...resaltar(termino.ingles, palabras));
+    titulo.append(" ", ingles);
+  }
+  caja.append(titulo, parrafoResaltado("termino-definicion", termino.definicion, palabras));
+
+  // --- Con qué nombres sale en las tarjetas de los artículos ---
+  if (termino.materiales && termino.materiales.length > 0) {
+    caja.append(parrafoResaltado("termino-materiales", termino.materiales.join(" · "),
+                                 palabras, "🧪 En las tarjetas: "));
+  }
+
+  caja.append(parrafoResaltado("termino-curioso", termino.dato_curioso, palabras, "💡 "));
+  return caja;
+}
+
+function dibujarGlosario() {
+  // "  celda   SOLAR " → ["celda", "solar"]
+  const palabras = simplificar(buscador.value).split(/\s+/).filter(Boolean);
+
+  // Un término se queda si TODAS las palabras aparecen en algún lado.
+  // every = "¿TODOS cumplen esto?" (es el primo de some).
+  const encontrados = glosario.filter((termino) => {
+    const todo = simplificar([termino.termino, termino.ingles, termino.definicion,
+                              termino.dato_curioso, ...(termino.materiales || [])].join(" "));
+    return palabras.every((palabra) => todo.includes(palabra));
+  });
+
+  estadoGlosario.textContent = palabras.length === 0
+    ? `📖 ${glosario.length} términos`
+    : `🔍 ${encontrados.length} de ${glosario.length} términos`;
+
+  if (encontrados.length === 0) {
+    listaGlosario.replaceChildren(mensaje("🔍",
+      `No encontré "${buscador.value.trim()}". Prueba con otra palabra, también en inglés.`));
+    return;
+  }
+
+  // Agrupamos por categoría, en el orden en que vienen en el JSON.
+  // new Set(...) quita los repetidos: ["A", "A", "B"] → {"A", "B"}.
+  const categorias = [...new Set(encontrados.map((termino) => termino.categoria))];
+  const piezas = [];
+  for (const categoria of categorias) {
+    piezas.push(crear("h2", "grupo-glosario", categoria));
+    // Primero los que tienen lo buscado EN SU NOMBRE: si buscas "perovskita",
+    // "Perovskita" sale antes que "Óxido de grafeno" (que solo la menciona).
+    // sort compara de dos en dos: un número negativo pone a "a" antes que "b".
+    const enElNombre = (termino) =>
+      palabras.every((palabra) => simplificar(termino.termino).includes(palabra)) ? 1 : 0;
+    const deEsta = encontrados
+      .filter((termino) => termino.categoria === categoria)
+      .sort((a, b) => enElNombre(b) - enElNombre(a));
+    piezas.push(...deEsta.map((termino) => fabricarTermino(termino, palabras)));
+  }
+  listaGlosario.replaceChildren(...piezas);
+}
+
+// ¿En qué término se explica cada material de la tarjeta? (paso 8.3)
+// Ejemplo: { "MAPbI₃": "perovskita", "Grafeno": "grafeno", ... }
+const materialATermino = {};
+
+// Descarga glosario.json UNA sola vez. Antes (paso 8.2) se bajaba al abrir
+// el glosario, pero ahora las tarjetas también lo necesitan para saber qué
+// materiales llevan liga. Pesa poquito (unos 15 KB) y sw.js lo guarda.
+// Guardamos la PROMESA (la "descarga en camino"): si dos partes de la página
+// lo piden al mismo tiempo, las dos esperan la misma descarga, no dos.
+let descargaGlosario = null;
+
+function cargarGlosario() {
+  if (!descargaGlosario) {
+    descargaGlosario = (async () => {
+      try {
+        const respuesta = await fetch("glosario.json");
+        if (!respuesta.ok) throw new Error(`código ${respuesta.status}`);
+        glosario = (await respuesta.json()).terminos;
+        for (const termino of glosario) {
+          for (const material of termino.materiales || []) {
+            materialATermino[material] = termino.id;
+          }
+        }
+        return glosario;
+      } catch (error) {
+        console.warn("No se pudo leer glosario.json:", error);
+        descargaGlosario = null;       // para poder intentarlo otra vez después
+        return null;
+      }
+    })();
+  }
+  return descargaGlosario;
+}
+
+async function abrirGlosario() {
+  if (!(await cargarGlosario())) {
+    estadoGlosario.textContent = "";
+    listaGlosario.replaceChildren(mensaje("📭", "No se pudo cargar el glosario. Revisa tu conexión."));
+    return;
+  }
+  dibujarGlosario();
+}
+
+
+// =============================================================
+// 3c. De la tarjeta al glosario 🔗 (paso 8.3)
+// =============================================================
+// Cada material con definición es una liga a "#termino-grafeno". Lo que va
+// después del # se llama "hash": cambia la dirección SIN recargar la página,
+// y el navegador lo guarda en su historial. Por eso el botón "atrás" de tu
+// celular te regresa al artículo. 📱
+const botonVolver = document.getElementById("boton-volver");
+let llegoDesdeTarjeta = false;
+let posicionArticulos = 0;             // dónde ibas en la lista, para regresar ahí
+
+// "Grafeno · hBN" → [<a>Grafeno</a>, " · ", <a>hBN</a>]
+function materialesConLigas(materiales) {
+  const piezas = [];
+  materiales.forEach((material, i) => {
+    if (i > 0) piezas.push(" · ");
+    const id = materialATermino[material];
+    if (id) {
+      const liga = crear("a", "material-liga", material);
+      liga.href = `#termino-${id}`;
+      liga.title = "Ver qué es en el glosario";
+      piezas.push(liga);
+    } else {
+      piezas.push(material);           // todavía sin definición: texto normal
+    }
+  });
+  return piezas;
+}
+
+// "#termino-perovskita" → "perovskita" (o null si el hash es otra cosa)
+function terminoDelHash() {
+  const hash = decodeURIComponent(location.hash);
+  return hash.startsWith("#termino-") ? hash.slice("#termino-".length) : null;
+}
+
+async function irAlTermino(id) {
+  buscador.value = "";                 // que una búsqueda vieja no lo esconda
+  mostrarSeccion("glosario");
+  botonVolver.hidden = !llegoDesdeTarjeta;
+  await abrirGlosario();
+
+  const caja = document.getElementById(`termino-${id}`);
+  if (!caja) return;                   // una liga vieja o mal escrita: solo abrimos el glosario
+  caja.scrollIntoView({ behavior: "smooth", block: "start" });
+  // Un brillo de 2 segundos para que lo encuentres rápido.
+  caja.classList.add("destacado");
+  setTimeout(() => caja.classList.remove("destacado"), 2000);
+}
+
+// Quita el #... de la dirección sin agregar un paso al historial.
+function quitarHash() {
+  history.replaceState(null, "", location.pathname + location.search);
+}
+
+// hashchange ocurre cada vez que cambia lo que va después del #.
+window.addEventListener("hashchange", () => {
+  const id = terminoDelHash();
+  if (id) {
+    if (estado.seccion === "articulos") {
+      llegoDesdeTarjeta = true;
+      posicionArticulos = window.scrollY;
+    }
+    irAlTermino(id);
+  } else if (llegoDesdeTarjeta) {
+    // Tocaste "atrás" (o "← Regresar"): de vuelta al artículo, en el mismo lugar.
+    llegoDesdeTarjeta = false;
+    botonVolver.hidden = true;
+    mostrarSeccion("articulos");
+    window.scrollTo(0, posicionArticulos);
+  }
+});
+
+// "← Regresar al artículo" hace lo mismo que el botón "atrás".
+botonVolver.addEventListener("click", () => history.back());
+
+// El evento "input" ocurre CADA VEZ que cambia el texto: con cada letra
+// que escribes o borras. Por eso la lista se filtra mientras tecleas.
+buscador.addEventListener("input", () => {
+  if (glosario) dibujarGlosario();
+});
+
+
+// =============================================================
 // 4. Botones (paso 3.1)
 // =============================================================
 
@@ -403,10 +672,19 @@ function mostrarSeccion(id) {
     seccion.hidden = seccion.id !== id;
   });
   marcarActivo(botonesSeccion, "seccion", id);
+  if (id === "glosario") {
+    abrirGlosario();                   // paso 8.2
+  }
 }
 
 botonesSeccion.forEach((boton) => {
-  boton.addEventListener("click", () => mostrarSeccion(boton.dataset.seccion));
+  boton.addEventListener("click", () => {
+    // Si cambias de sección con el menú, ya no "vienes de una tarjeta".
+    llegoDesdeTarjeta = false;
+    botonVolver.hidden = true;
+    quitarHash();                      // si no, tocar otra vez el mismo material no haría nada
+    mostrarSeccion(boton.dataset.seccion);
+  });
 });
 
 // --- Pestañas: Lo más nuevo / Lo más importante / Favoritos ---
@@ -490,3 +768,9 @@ if ("serviceWorker" in navigator) {
 // ¡Arrancamos! Al abrir la página, dibujamos la pestaña inicial.
 actualizarContador();
 dibujar();
+
+// Si alguien abre una liga directa como portal-nano/#termino-grafeno
+// (por ejemplo, una que te mandó un amigo), vamos directo a ese término.
+if (terminoDelHash()) {
+  irAlTermino(terminoDelHash());
+}

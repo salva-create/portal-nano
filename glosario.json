@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "terminos": [
+    {
+      "id": "preprint",
+      "termino": "Preprint",
+      "ingles": "preprint",
+      "categoria": "Cómo se publica la ciencia",
+      "definicion": "Un artículo que los científicos comparten antes de que otros expertos lo revisen. Así la idea llega rápido a todos, pero todavía puede tener errores.",
+      "dato_curioso": "arXiv, de donde salen tus artículos de 'Lo más nuevo', guarda preprints desde 1991."
+    },
+    {
+      "id": "revision-por-pares",
+      "termino": "Revisión por pares",
+      "ingles": "peer review",
+      "categoria": "Cómo se publica la ciencia",
+      "definicion": "Antes de publicar un artículo, la revista se lo manda a otros científicos expertos en el tema. Ellos buscan errores y piden cambios. Solo si lo aprueban se publica.",
+      "dato_curioso": "No garantiza que todo sea correcto, pero es el mejor filtro que tiene la ciencia. Por eso tus artículos de 'Lo más importante' llevan la etiqueta verde."
+    },
+    {
+      "id": "abstract",
+      "termino": "Resumen (abstract)",
+      "ingles": "abstract",
+      "categoria": "Cómo se publica la ciencia",
+      "definicion": "El párrafo corto, de 150 a 300 palabras, que va al principio de un artículo. Cuenta qué se investigó, cómo y qué se encontró.",
+      "dato_curioso": "Tu resumidor lee el abstract y escoge sus 2 oraciones más importantes."
+    },
+    {
+      "id": "citas",
+      "termino": "Citas",
+      "ingles": "citations",
+      "categoria": "Cómo se publica la ciencia",
+      "definicion": "Cuando un científico usa el trabajo de otro, lo menciona en su artículo: eso es una cita. Un artículo muy citado ayudó a mucha gente a hacer su propia investigación.",
+      "dato_curioso": "Tu portal usa las citas por año (citas ÷ años desde que se publicó) para que los artículos nuevos compitan parejo con los viejos."
+    },
+    {
+      "id": "doi",
+      "termino": "DOI",
+      "ingles": "Digital Object Identifier",
+      "categoria": "Cómo se publica la ciencia",
+      "definicion": "Un código único y permanente para cada artículo, como la CURP de una persona. Con él siempre puedes encontrar el artículo en doi.org, aunque la revista cambie su página.",
+      "dato_curioso": "El botón 'Leer en la revista' de tus tarjetas usa el DOI."
+    },
+    {
+      "id": "nanometro",
+      "termino": "Nanómetro (nm)",
+      "ingles": "nanometer",
+      "categoria": "Conceptos",
+      "definicion": "La milmillonésima parte de un metro: 0.000000001 m, o 10⁻⁹ m. Es la unidad de medida de la nanotecnología.",
+      "dato_curioso": "Un cabello humano mide de 80,000 a 100,000 nm de grosor. La molécula de ADN mide unos 2 nm de ancho."
+    },
+    {
+      "id": "nanotecnologia",
+      "termino": "Nanotecnología",
+      "ingles": "nanotechnology",
+      "categoria": "Conceptos",
+      "definicion": "La ciencia de diseñar y usar materiales de 1 a 100 nanómetros. A ese tamaño, los materiales se comportan distinto: cambian de color, conducen mejor o reaccionan más rápido.",
+      "dato_curioso": "Una copa romana del siglo IV, la copa de Licurgo, cambia de verde a rojo con la luz gracias a nanopartículas de oro y plata. ¡Nanotecnología sin saberlo!"
+    },
+    {
+      "id": "superficie-volumen",
+      "termino": "Relación superficie/volumen",
+      "ingles": "surface-to-volume ratio",
+      "categoria": "Conceptos",
+      "definicion": "Cuánta superficie tiene un objeto comparada con su tamaño. Mientras más chico es, más grande es su superficie en proporción, y más de sus átomos quedan en la orilla, donde pueden reaccionar.",
+      "dato_curioso": "Si cortas un cubo de 1 cm en cubitos de 1 nm, la superficie total pasa de 6 cm² a 6,000 m²: ¡casi una cancha de fútbol! Lo vas a ver en el laboratorio."
+    },
+    {
+      "id": "banda-prohibida",
+      "termino": "Banda prohibida",
+      "ingles": "band gap",
+      "categoria": "Conceptos",
+      "definicion": "La energía que necesita un electrón para 'saltar' y poder moverse libremente por un material. Si es cero, el material conduce (metal). Si es muy grande, no conduce (aislante). Si es intermedia, es un semiconductor.",
+      "dato_curioso": "Para una celda solar, la banda prohibida ideal es de unos 1.1 a 1.4 eV: así aprovecha la mayor parte de la luz del Sol."
+    },
+    {
+      "id": "electronvoltio",
+      "termino": "Electronvoltio (eV)",
+      "ingles": "electronvolt",
+      "categoria": "Conceptos",
+      "definicion": "Una unidad de energía muy pequeña: la energía que gana un electrón al pasar por un voltaje de 1 volt. Se usa para medir la banda prohibida y la energía de la luz.",
+      "dato_curioso": "La luz que ven tus ojos tiene entre 1.6 eV (rojo) y 3.3 eV (violeta)."
+    },
+    {
+      "id": "confinamiento-cuantico",
+      "termino": "Confinamiento cuántico",
+      "ingles": "quantum confinement",
+      "categoria": "Conceptos",
+      "definicion": "Cuando una partícula es tan chiquita que los electrones casi no tienen espacio para moverse, su energía cambia. Mientras más chica es la partícula, más grande se vuelve su banda prohibida.",
+      "dato_curioso": "Por esto los puntos cuánticos cambian de color solo con cambiar su tamaño."
+    },
+    {
+      "id": "eficiencia",
+      "termino": "Eficiencia de conversión",
+      "ingles": "power conversion efficiency (PCE)",
+      "categoria": "Conceptos",
+      "definicion": "El porcentaje de la energía de la luz que una celda solar convierte en electricidad. Si recibe 100 unidades de energía y entrega 25, su eficiencia es 25%.",
+      "dato_curioso": "Una celda de una sola capa no puede pasar de un 33% aproximadamente: es el 'límite de Shockley-Queisser'. Las celdas en tándem, de varias capas, sí lo superan."
+    },
+    {
+      "id": "material-2d",
+      "termino": "Material 2D",
+      "ingles": "2D material",
+      "categoria": "Conceptos",
+      "definicion": "Un material tan delgado que solo tiene el grosor de uno o pocos átomos. Es casi una hoja plana, con largo y ancho, pero casi sin altura.",
+      "dato_curioso": "El primero que se logró separar fue el grafeno, en 2004, ¡usando cinta adhesiva para despegar capas de grafito!"
+    },
+    {
+      "id": "heteroestructura",
+      "termino": "Heteroestructura de van der Waals",
+      "ingles": "van der Waals heterostructure",
+      "categoria": "Conceptos",
+      "definicion": "Una 'torre' hecha apilando capas de distintos materiales 2D, como piezas de Lego. Las capas se mantienen juntas por fuerzas débiles llamadas fuerzas de van der Waals.",
+      "dato_curioso": "Si pones dos capas de grafeno giradas 1.1° (el 'ángulo mágico'), se vuelven superconductoras. Es uno de tus artículos de 'Lo más importante'."
+    },
+    {
+      "id": "catalizador",
+      "termino": "Catalizador",
+      "ingles": "catalyst",
+      "categoria": "Conceptos",
+      "definicion": "Una sustancia que acelera una reacción química sin gastarse. Las reacciones ocurren en su superficie, por eso las nanopartículas son excelentes catalizadores.",
+      "dato_curioso": "El convertidor catalítico de los coches usa nanopartículas de platino, paladio y rodio para limpiar el humo."
+    },
+    {
+      "id": "grafeno",
+      "termino": "Grafeno",
+      "ingles": "graphene",
+      "categoria": "Materiales",
+      "definicion": "Una sola capa de átomos de carbono acomodados en hexágonos, como un panal de abejas. Es muy resistente, conduce muy bien la electricidad y el calor, y es casi transparente.",
+      "dato_curioso": "Andre Geim y Konstantin Novoselov ganaron el Premio Nobel de Física 2010 por estudiarlo. Es el hexágono del ícono de tu portal.",
+      "materiales": ["Grafeno"]
+    },
+    {
+      "id": "oxido-de-grafeno",
+      "termino": "Óxido de grafeno",
+      "ingles": "graphene oxide",
+      "categoria": "Materiales",
+      "definicion": "Grafeno con grupos de oxígeno pegados. Se mezcla fácil con agua, así que es más barato de fabricar, pero conduce peor. Si se le quita parte del oxígeno se llama óxido de grafeno reducido, y vuelve a conducir mejor.",
+      "dato_curioso": "En el artículo inventado de tu portal, una capa de óxido de grafeno protege una celda de perovskita.",
+      "materiales": ["Óxido de grafeno", "Óxido de grafeno reducido"]
+    },
+    {
+      "id": "hbn",
+      "termino": "Nitruro de boro hexagonal (hBN)",
+      "ingles": "hexagonal boron nitride",
+      "categoria": "Materiales",
+      "definicion": "Un material 2D con la misma forma de panal que el grafeno, pero hecho de boro y nitrógeno. A diferencia del grafeno, no conduce la electricidad: es aislante.",
+      "dato_curioso": "Le dicen 'grafeno blanco'. Se usa como 'funda' para proteger al grafeno en los experimentos.",
+      "materiales": ["hBN"]
+    },
+    {
+      "id": "dicalcogenuros",
+      "termino": "Dicalcogenuros de metales de transición (MoS₂, WS₂…)",
+      "ingles": "transition metal dichalcogenides (TMDs)",
+      "categoria": "Materiales",
+      "definicion": "Materiales 2D hechos de un metal (como molibdeno o tungsteno) entre dos capas de azufre o selenio. Son semiconductores: tienen banda prohibida, cosa que el grafeno no tiene.",
+      "dato_curioso": "Cuando el MoS₂ se adelgaza hasta una sola capa, empieza a brillar mucho más con la luz.",
+      "materiales": ["MoS₂", "WS₂", "MoSe₂", "WSe₂"]
+    },
+    {
+      "id": "perovskita",
+      "termino": "Perovskita",
+      "ingles": "perovskite",
+      "categoria": "Materiales",
+      "definicion": "Una familia de materiales con una misma forma de cristal, llamada ABX₃. Las perovskitas de plomo y yodo, como el MAPbI₃, absorben muy bien la luz y se usan para fabricar celdas solares baratas.",
+      "dato_curioso": "En unos 15 años pasaron de 3.8% a más de 26% de eficiencia. Su gran problema es que se dañan con la humedad y el calor, y muchas contienen plomo.",
+      "materiales": ["Perovskita", "MAPbI₃", "FAPbI₃", "CsPbBr₃", "CsPbI₃"]
+    },
+    {
+      "id": "punto-cuantico",
+      "termino": "Punto cuántico",
+      "ingles": "quantum dot",
+      "categoria": "Materiales",
+      "definicion": "Un cristal semiconductor de apenas 2 a 10 nanómetros. Por el confinamiento cuántico, su color depende de su tamaño: los más chicos brillan azul y los más grandes, rojo.",
+      "dato_curioso": "Ganaron el Premio Nobel de Química 2023. Están en las pantallas QLED de algunas televisiones.",
+      "materiales": ["Puntos cuánticos", "CdSe"]
+    },
+    {
+      "id": "nanotubo",
+      "termino": "Nanotubo de carbono",
+      "ingles": "carbon nanotube",
+      "categoria": "Materiales",
+      "definicion": "Una hoja de grafeno enrollada en forma de tubo, de más o menos 1 nanómetro de diámetro. Es muy ligero y muy resistente, y puede conducir la electricidad.",
+      "dato_curioso": "Se hicieron famosos en 1991 gracias al científico japonés Sumio Iijima.",
+      "materiales": ["Nanotubos de carbono"]
+    },
+    {
+      "id": "nanoparticula",
+      "termino": "Nanopartícula metálica",
+      "ingles": "metal nanoparticle",
+      "categoria": "Materiales",
+      "definicion": "Una partícula de metal de 1 a 100 nanómetros. A ese tamaño los metales cambian: el oro ya no se ve dorado sino rojo o morado, y la plata mata bacterias.",
+      "dato_curioso": "Como casi todos sus átomos están en la superficie, son muy buenas acelerando reacciones químicas.",
+      "materiales": ["Oro (Au)", "Plata (Ag)", "Platino (Pt)", "Cobre (Cu)"]
+    },
+    {
+      "id": "silicio",
+      "termino": "Silicio",
+      "ingles": "silicon",
+      "categoria": "Materiales",
+      "definicion": "El semiconductor más usado del mundo: está en los chips de las computadoras y en la gran mayoría de los paneles solares. Su banda prohibida es de 1.1 eV, muy buena para aprovechar la luz del Sol.",
+      "dato_curioso": "Muchos investigadores ponen una capa de perovskita encima del silicio (celda en tándem) para pasar del 30% de eficiencia.",
+      "materiales": ["Silicio"]
+    },
+    {
+      "id": "tio2",
+      "termino": "Dióxido de titanio (TiO₂)",
+      "ingles": "titanium dioxide",
+      "categoria": "Materiales",
+      "definicion": "Un polvo blanco que absorbe la luz ultravioleta. En las celdas solares de perovskita se usa como la capa que recoge los electrones.",
+      "dato_curioso": "Es el mismo blanco de la pintura y de algunos bloqueadores solares.",
+      "materiales": ["TiO₂"]
+    }
+  ]
+}

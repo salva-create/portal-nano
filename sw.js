@@ -9,7 +9,9 @@
 // todas nuestras "cajas" empiezan con "portal-nano-": así nunca tocamos
 // las de tus otras apps.
 const PREFIJO = "portal-nano-";
-const CAJA = PREFIJO + "v1"; // si un día cambias mucho la página, súbele el número (v2, v3...)
+// Si un día cambias la lista de ARCHIVOS, súbele el número (v2, v3...):
+// así el navegador vuelve a guardar todo. v2 = se agregó glosario.json (Fase 8).
+const CAJA = PREFIJO + "v2";
 
 // Lo que necesita la página para abrir sin internet.
 const ARCHIVOS = [
@@ -18,6 +20,7 @@ const ARCHIVOS = [
   "./estilos.css",
   "./app.js",
   "./manifest.json",
+  "./glosario.json",                   // el glosario también funciona sin señal
   "./icono-192.png",
   "./icono-512.png",
 ];
