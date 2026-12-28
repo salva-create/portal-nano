@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T03:37",
+  "actualizado": "2026-12-28T14:27+00:00",
   "articulos": [
     {
       "id": "10.1038/nature26160",
@@ -115,8 +115,8 @@
       "fuente": "Crossref",
       "revista": "Science",
       "confiabilidad": "Revisado por pares",
-      "citas": 1501,
-      "citas_por_ano": 750.5,
+      "citas": 1504,
+      "citas_por_ano": 752.0,
       "filtros": [
         "energia-solar"
       ]
@@ -153,8 +153,8 @@
       "fuente": "Crossref",
       "revista": "Science",
       "confiabilidad": "Revisado por pares",
-      "citas": 7303,
-      "citas_por_ano": 730.3,
+      "citas": 7304,
+      "citas_por_ano": 730.4,
       "filtros": [
         "todo-nano",
         "grafeno-2d",
@@ -379,8 +379,8 @@
       "fuente": "Crossref",
       "revista": "Nature Materials",
       "confiabilidad": "Revisado por pares",
-      "citas": 2459,
-      "citas_por_ano": 614.8,
+      "citas": 2460,
+      "citas_por_ano": 615.0,
       "filtros": [
         "energia-solar"
       ]
@@ -534,8 +534,8 @@
       "fuente": "Crossref",
       "revista": "Chemistry of Materials",
       "confiabilidad": "Revisado por pares",
-      "citas": 5301,
-      "citas_por_ano": 589.0,
+      "citas": 5302,
+      "citas_por_ano": 589.1,
       "filtros": [
         "grafeno-2d"
       ]
@@ -611,8 +611,8 @@
       "fuente": "Crossref",
       "revista": "ACS Nano",
       "confiabilidad": "Revisado por pares",
-      "citas": 4011,
-      "citas_por_ano": 573.0,
+      "citas": 4014,
+      "citas_por_ano": 573.4,
       "filtros": [
         "todo-nano"
       ]
@@ -683,8 +683,8 @@
       "fuente": "Crossref",
       "revista": "Chemical Reviews",
       "confiabilidad": "Revisado por pares",
-      "citas": 5095,
-      "citas_por_ano": 566.1,
+      "citas": 5096,
+      "citas_por_ano": 566.2,
       "filtros": [
         "todo-nano"
       ]
@@ -793,8 +793,8 @@
       "fuente": "Crossref",
       "revista": "Nature Reviews Materials",
       "confiabilidad": "Revisado por pares",
-      "citas": 5067,
-      "citas_por_ano": 506.7,
+      "citas": 5068,
+      "citas_por_ano": 506.8,
       "filtros": [
         "todo-nano"
       ]
@@ -824,8 +824,8 @@
       "fuente": "Crossref",
       "revista": "Journal of Nanobiotechnology",
       "confiabilidad": "Revisado por pares",
-      "citas": 1969,
-      "citas_por_ano": 492.2,
+      "citas": 1972,
+      "citas_por_ano": 493.0,
       "filtros": [
         "todo-nano"
       ]
@@ -904,8 +904,8 @@
       "fuente": "Crossref",
       "revista": "Science",
       "confiabilidad": "Revisado por pares",
-      "citas": 2212,
-      "citas_por_ano": 368.7,
+      "citas": 2214,
+      "citas_por_ano": 369.0,
       "filtros": [
         "todo-nano",
         "grafeno-2d",
