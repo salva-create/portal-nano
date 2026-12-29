@@ -1,4 +1,649 @@
 {
-  "actualizado": "2026-12-28T13:54+00:00",
-  "articulos": []
+  "actualizado": "2026-12-29T13:51+00:00",
+  "articulos": [
+    {
+      "id": "2612.41515",
+      "titulo": "Macroscopic Quantum Coherence in Magnetic Vortices",
+      "autores": [
+        "Kunal Verma",
+        "Ji Zou",
+        "Daniel Loss",
+        "Jelena Klinovaja"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "We show that the helicity of a magnetic vortex confined in a nanoscale antiferromagnetic (AFM) dot can tunnel between opposite-helicity configurations, during which several hundred spins reorient collectively. Using collective-coordinate quantization and instanton methods, we derive the tunneling amplitude analytically and show that the AFM dynamics suppresses the effective mass of the helicity coordinate, yielding tunnel splittings at the near-Kelvin scale and placing macroscopic quantum coherence in topological textures within experimental reach. Remarkably, we find that distorting the vortex texture by modifying the dot geometry brings the splitting into the few-GHz range, enabling vortex qubit functionality with magnetic-field-free, all-electric control and sub-nanosecond single-qubit rotation timescales. Neighboring vortex qubits couple through magnon-mediated processes, suggesting a route to two-qubit entangling gates in a scalable network. These results establish vortex helicity in AFM nanostructures as a macroscopic collective degree of freedom for studying macroscopic quantum coherence and for topological-texture-based quantum information processing.",
+      "resumen_corto": [
+        "We show that the helicity of a magnetic vortex confined in a nanoscale antiferromagnetic (AFM) dot can tunnel between opposite-helicity configurations, during which several hundred spins reorient collectively.",
+        "Using collective-coordinate quantization and instanton methods, we derive the tunneling amplitude analytically and show that the AFM dynamics suppresses the effective mass of the helicity coordinate, yielding tunnel splittings at the near-Kelvin scale and placing macroscopic quantum coherence in topological textures within experimental reach."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall"
+      ],
+      "liga": "https://arxiv.org/abs/2612.41515",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "2612.41751",
+      "titulo": "NEGF Method for Transport in Devices with Superconducting Elements",
+      "autores": [
+        "Bhaskaran Muralidharan",
+        "Supiryo Datta"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "The non-equilibrium Green's function (NEGF) technique has cemented itself as a staple for nanoscale device modeling, from fundamental device physics to applied engineering. Interestingly, the same basic framework can be used even for devices that incorporate superconducting elements. Such devices are currently a very active area of research, especially those involving topological superconductivity and possible Majorana modes. This tutorial provides an introduction to the non-trivial extensions needed to adapt the standard NEGF technique to this exciting new class of devices.",
+      "resumen_corto": [
+        "The non-equilibrium Green's function (NEGF) technique has cemented itself as a staple for nanoscale device modeling, from fundamental device physics to applied engineering.",
+        "Interestingly, the same basic framework can be used even for devices that incorporate superconducting elements."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci",
+        "cond-mat.supr-con"
+      ],
+      "liga": "https://arxiv.org/abs/2612.41751",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "2612.42032",
+      "titulo": "Chiral Bulk Spin Photovoltaic Effect in Canted Antiferromagnets",
+      "autores": [
+        "Xinyue Liu",
+        "Fuming Xu",
+        "Lei Zhang",
+        "Jun Chen"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "We classify resonant interband spin shift and injection currents by their inversion (P) and time-reversal (T) properties. In antiferromagnets with centrosymmetric parent lattices and inversion-related sublattices, symmetric canting can break the PT symmetry of the collinear state. This permits two time-even responses of magnetic origin, namely chiral spin injection under linear polarization and helicity-odd chiral spin shift under circular polarization. Within one N\\'eel domain, PT relates states of opposite vector spin chirality, reversing both chiral currents while preserving the time-odd magnetic background. First-principles calculations for monoclinic bilayer CrI3 confirm this intradomain reversal. The chiral currents also reverse between domains at fixed net magnetization, so the net moment alone cannot determine their sign. Under linearly polarized light, PT-related transitions at the same crystal momentum have equal optical weights but induce opposite changes in spin current. At fixed light polarization and flow direction, rotating the canting plane can confine chiral injection and magnetic shift to orthogonal spin polarizations. This symmetry-enforced separation is independent of the scalar relaxation time. These results suggest an optical probe of vector spin chirality and a means of selecting the transported spin polarization.",
+      "resumen_corto": [
+        "We classify resonant interband spin shift and injection currents by their inversion (P) and time-reversal (T) properties.",
+        "First-principles calculations for monoclinic bilayer CrI3 confirm this intradomain reversal."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D",
+          "Energía solar"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall"
+      ],
+      "liga": "https://arxiv.org/abs/2612.42032",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d",
+        "energia-solar"
+      ]
+    },
+    {
+      "id": "2612.42068",
+      "titulo": "Suppressing Long-Range Metal-Induced Spin Quenching in Molecular Spin Heterostructures",
+      "autores": [
+        "Franklin H. Cho",
+        "Kevin Liz\\'arraga",
+        "Nguyen-Dan Chi",
+        "Soyoung Oh",
+        "Jinjoo Lee",
+        "Robert Ranecki",
+        "Caroline Hommel",
+        "Pierre Josse",
+        "We-hyo Soe",
+        "Lukas Spree",
+        "Christoph Wolf",
+        "Fabio Donati"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "Integrating molecular spins into spintronic and quantum devices often requires vertical architectures that place them between metal electrodes. However, metal proximity can alter or even quench molecular spins, and how this affects extended molecular films remains largely unexplored. Here, this issue is addressed by directly probing the spins of yttrium phthalocyanine double-decker (YPc2) vertical heterostructures grown in ultra-high vacuum on a Cu(111) microstrip resonator. Surface-sensitive electron spin resonance reveals a complete quenching of the YPc2 spins in films as thick as 15 monolayers (≈10 nm), far beyond the reach of interfacial hybridization. Conversely, five or more monolayers of diamagnetic zinc phthalocyanine (ZnPc) between Cu and YPc2 preserve the spins of all YPc2 layers. Similar effects occur upon deposition of a Cu top layer, as in the fabrication of a top electrode. Density functional theory and machine-learning force-field simulations reveal that Cu atoms diffusing from the metal into the film quench the radicals by charge transfer, a process that ZnPc hinders by raising the diffusion barrier. These findings indicate that preserving molecular spins, a prerequisite for their integration into functional spintronic and quantum devices, requires engineering interfaces that control not only the electronic coupling but also metal diffusion.",
+      "resumen_corto": [
+        "Here, this issue is addressed by directly probing the spins of yttrium phthalocyanine double-decker (YPc2) vertical heterostructures grown in ultra-high vacuum on a Cu(111) microstrip resonator.",
+        "Surface-sensitive electron spin resonance reveals a complete quenching of the YPc2 spins in films as thick as 15 monolayers (≈10 nm), far beyond the reach of interfacial hybridization."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [
+          "≈10 nm"
+        ],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci"
+      ],
+      "liga": "https://arxiv.org/abs/2612.42068",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.42082",
+      "titulo": "Beyond Chern Numbers: Algebro-Geometric Rigidity of Bloch Wavefunctions",
+      "autores": [
+        "Yusuke Imai"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "Without symmetry constraints, an isolated 2D band is classified topologically by its Chern number C. For single-site N-state bands, we derive algebro-geometric rigidity of minimal-spread states on the genus-1 Brillouin-zone elliptic curve. By Riemann--Roch, d=|C|=1 forbids K=1 with metric blow-up; d≥2 admits orbital ranks 2≤r≤min(N,d), Wronskian index rC, and positive splitting cost. At d=2, states show antipodal locking without inversion and 4 dark momenta. Complete r=d≥3 bands yield d² torsion vortices (9 Hesse vortices and Atiyah stability at d=3).",
+      "resumen_corto": [
+        "By Riemann--Roch, d=|C|=1 forbids K=1 with metric blow-up; d≥2 admits orbital ranks 2≤r≤min(N,d), Wronskian index rC, and positive splitting cost.",
+        "Complete r=d≥3 bands yield d² torsion vortices (9 Hesse vortices and Atiyah stability at d=3)."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "math-ph",
+        "math.MP"
+      ],
+      "liga": "https://arxiv.org/abs/2612.42082",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "2612.42135",
+      "titulo": "All-electrical spin relaxation in d-wave altermagnet quantum dot",
+      "autores": [
+        "G. S. Diniz",
+        "E. Vernek"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "We investigate spin relaxation in a gate-defined quantum dot hosted in an altermagnet. We consider a minimal model of a d-wave altermagnet on a Lieb lattice. The electrically gate-defined quantum dot induces a parabolic potential whose widths control the confinement lengths along the principal axes. By assuming different confinement lengths along the x and y directions, we obtain an elliptical quantum dot with broken C4zT symmetry. This enables spin splitting of the energy doublets for specific orientations of the dot. Focusing on the ground-state doublet, we evaluate the spin relaxation rates (for deformation potential and bond length change) and demonstrate that fine control can be achieved in altermagnets by tuning the electrical gate confinement (along the x- and y-directions) and the dot orientation, without requiring an external magnetic field.",
+      "resumen_corto": [
+        "We investigate spin relaxation in a gate-defined quantum dot hosted in an altermagnet.",
+        "Focusing on the ground-state doublet, we evaluate the spin relaxation rates (for deformation potential and bond length change) and demonstrate that fine control can be achieved in altermagnets by tuning the electrical gate confinement (along the x- and y-directions) and the dot orientation, without requiring an external magnetic field."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Puntos cuánticos"
+        ],
+        "numeros": [],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall"
+      ],
+      "liga": "https://arxiv.org/abs/2612.42135",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "2612.42269",
+      "titulo": "Magnetic confinement, spectral structure, and axial transport of Dirac fermions on helicoidal surfaces",
+      "autores": [
+        "A. Guvendi",
+        "L. M. Nieto",
+        "S. Zare",
+        "H. Hassanabadi"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "We study massless Dirac quasiparticles on an infinite helicoid in a uniform axial magnetic field within a specified intrinsic continuum-surface model. The surface geometry produces a normal magnetic component that reverses sign across the axis and reduces the transverse dynamics exactly to a one-dimensional Dirac operator with reflection-related supersymmetric partners. For every nonzero magnetic coupling and fixed finite canonical longitudinal momentum, the transverse spectrum is discrete, whereas neither formal zero-energy solution is normalizable on the full line. The chiral index consequently vanishes because the effective superpotential has the same sign at both transverse infinities. When its two zeros are well separated, opposite-chirality wave packets form localized kink-antikink-like states, and the lowest positive energy tends to zero as the momentum increases without reaching zero at finite momentum. We distinguish this quasi-zero-mode regime from topological protection, derive a strong-field scaling governed by a confining quartic operator, and calculate the momentum-resolved pseudospin densities and axial group velocities. We also restore graphene length and energy scales and identify the conditions under which the continuum description remains separated from the atomic lattice scale. The handedness symmetry and the bound |vg|≤vF complete the single-particle spectral and transport characterization.",
+      "resumen_corto": [
+        "We study massless Dirac quasiparticles on an infinite helicoid in a uniform axial magnetic field within a specified intrinsic continuum-surface model.",
+        "When its two zeros are well separated, opposite-chirality wave packets form localized kink-antikink-like states, and the lowest positive energy tends to zero as the momentum increases without reaching zero at finite momentum."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Grafeno"
+        ],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "math-ph",
+        "math.MP",
+        "quant-ph"
+      ],
+      "liga": "https://arxiv.org/abs/2612.42269",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.42288",
+      "titulo": "Cone-Selective Aharonov-Bohm Flux from a Dislocation in Twisted Bilayer Graphene",
+      "autores": [
+        "Donghao Liu",
+        "Dmitri Gutman"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "An elementary dislocation in one layer of twisted bilayer graphene is a mesoscopic moir\\'e defect. Despite hybridization, Dirac cones remember their layer of origin: the dislocated layer's cone sees exactly a third of a flux quantum, opposite in the two valleys; the other none. This Aharonov-Bohm flux deflects electrons into a valley Hall current without Berry curvature; valley polarization makes it a charge Hall signal. A displacement field switches the deflection by moving carriers between cones. Atomistic calculations confirm this at low density; at higher density the mean deflection fades.",
+      "resumen_corto": [
+        "An elementary dislocation in one layer of twisted bilayer graphene is a mesoscopic moir\\'e defect.",
+        "Despite hybridization, Dirac cones remember their layer of origin: the dislocated layer's cone sees exactly a third of a flux quantum, opposite in the two valleys; the other none."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Grafeno"
+        ],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall"
+      ],
+      "liga": "https://arxiv.org/abs/2612.42288",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.42450",
+      "titulo": "Crystallization, melting and superfluidity of charged bosonic complexes in semiconductor bilayers near metals",
+      "autores": [
+        "Igor V. Bondarev",
+        "David W. Snoke"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "We present a theoretical study of the interplay between Wigner crystallization and superfluidity for compound doubly-charged bosonic electron-hole complexes --- the quaternions recently observed and analyzed experimentally in transition-metal-dichalcogenide homobilayers placed in close proximity to a metallic surface. We identify the crystal-liquid phase transition by directly calculating the melting surface across experimentally relevant quaternion sheet densities and bilayer thicknesses, followed by an analysis of quaternion superfluidity in the vicinity of the Wigner crystal melting transition. Our theory points to high-temperature quaternion superfluidity --- and, consequently, quaternion superconductivity under an applied external voltage --- as a plausible scenario. We conclude that bosonic quaternion complexes in metal-proximal semiconductor bilayers offer a novel experimental platform for exploring unconventional, light-induced, high-temperature superconductivity.",
+      "resumen_corto": [
+        "We present a theoretical study of the interplay between Wigner crystallization and superfluidity for compound doubly-charged bosonic electron-hole complexes --- the quaternions recently observed and analyzed experimentally in transition-metal-dichalcogenide homobilayers placed in close proximity to a metallic surface.",
+        "We identify the crystal-liquid phase transition by directly calculating the melting surface across experimentally relevant quaternion sheet densities and bilayer thicknesses, followed by an analysis of quaternion superfluidity in the vicinity of the Wigner crystal melting transition."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "cond-mat.quant-gas",
+        "cond-mat.supr-con"
+      ],
+      "liga": "https://arxiv.org/abs/2612.42450",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.43120",
+      "titulo": "Quantum fluctuations of spin-orbit coupling generate collective order and topological superconductivity",
+      "autores": [
+        "Adel Ali",
+        "Alexey Belyanin"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "We investigate electron-electron interactions mediated by quantum fluctuations of the Rashba collective spin-orbit coupling in a two-dimensional electron gas in a cavity. Vacuum fluctuations of a spatially uniform cavity electric field generate an exactly solvable infinite-range interaction between electronic helicities. It gives rise to a helicity-ordering equilibrium phase transition which is analogous to Dicke superradiant phase transitions but not subject to the no-go theorems. Spatially structured vacuum fields permit Cooper-pair scattering and directly generate an attractive interaction through spin-orbit coupling. Both zero-center-of-mass-momentum (Q=0) pairing and topological superconductivity emerge from this interaction without assuming a preexisting superconducting order parameter or an intrinsic attractive interaction. The helical phase is topologically nontrivial (class DIII) and supports counterpropagating Majorana edge modes. This is the first proposal of equilibrium cavity vacuum fluctuations time-reversed zero-momentum (Q=0) Cooper pairing and time-reversal-invariant topological superconductivity.",
+      "resumen_corto": [
+        "We investigate electron-electron interactions mediated by quantum fluctuations of the Rashba collective spin-orbit coupling in a two-dimensional electron gas in a cavity.",
+        "Both zero-center-of-mass-momentum (Q=0) pairing and topological superconductivity emerge from this interaction without assuming a preexisting superconducting order parameter or an intrinsic attractive interaction."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "cond-mat.supr-con"
+      ],
+      "liga": "https://arxiv.org/abs/2612.43120",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "2612.43123",
+      "titulo": "An Electric-Field Route to Chiral Magnon Splitting in Antiferromagnetic Insulators",
+      "autores": [
+        "Songbo Li",
+        "Xiaoqiang Liu",
+        "Zhenhua Qiao",
+        "Qian Niu"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "Within the framework of linear response theory, we propose that applying an electric field can induce and reversibly tune chiral magnon splitting in conventional collinear antiferromagnets. From the transverse spin susceptibilities, we derive a symmetry criterion that identifies the electric-field orientations that permit chiral splitting. When the sublattice-exchanging operation reverses the field, the signed chiral splitting is odd at each wave vector. We take AB'-stacked bilayer CrI3 as an example. Density functional perturbation theory calculations show that an out-of-plane electric field induces momentum- and mode-dependent chiral splitting, which varies approximately linearly with the applied field at the weak-field regime. Near K, the electric field separates the initially coincident right- and left-handed magnon Dirac points in both energy and momentum, and reversing the field interchanges their energies and momenta. Such electrical control of opposite-chirality magnon modes may facilitate the development of reconfigurable magnonics.",
+      "resumen_corto": [
+        "Within the framework of linear response theory, we propose that applying an electric field can induce and reversibly tune chiral magnon splitting in conventional collinear antiferromagnets.",
+        "We take AB'-stacked bilayer CrI3 as an example."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "cond-mat.str-el"
+      ],
+      "liga": "https://arxiv.org/abs/2612.43123",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.43957",
+      "titulo": "Interplay of Interactions and Disorder in the Chemical Potential of Monolayer WSe2",
+      "autores": [
+        "Taeran Lee",
+        "Lorenzo Cavicchi",
+        "Yimeng Wang",
+        "Kristopher Hatch",
+        "Keiji Ueno",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Allan H. MacDonald",
+        "Marco Polini",
+        "Emanuel Tutuc"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "We report a direct measurement of the chemical potential of monolayer WSe2 as a function of carrier density across both valence and conduction bands, using a double layer consisting of independently contacted WSe2 and graphene, with the latter serving as a resistively detected Kelvin probe. The density dependence of the chemical potential reveals negative compressibility as a result of interactions above a band-dependent threshold density. Below a density of 10¹¹ cm⁻² for holes and 10¹² cm⁻² for electrons, the chemical potential shows a downturn with density, which we attribute to disorder-induced density variations. Theoretical calculations that consider the interplay of interaction and disorder quantitatively capture the chemical potential density dependence for both bands.",
+      "resumen_corto": [
+        "We report a direct measurement of the chemical potential of monolayer WSe2 as a function of carrier density across both valence and conduction bands, using a double layer consisting of independently contacted WSe2 and graphene, with the latter serving as a resistively detected Kelvin probe.",
+        "Below a density of 10¹¹ cm⁻² for holes and 10¹² cm⁻² for electrons, the chemical potential shows a downturn with density, which we attribute to disorder-induced density variations."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "WSe₂",
+          "Grafeno"
+        ],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "cond-mat.str-el"
+      ],
+      "liga": "https://arxiv.org/abs/2612.43957",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.44106",
+      "titulo": "Optical selection of hidden electronic chirality in twisted bilayer graphene",
+      "autores": [
+        "Nobuhiko Yokoshi"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "When electrons circulate in opposite directions around neighboring sites, their orbital moments can cancel. In twisted bilayer graphene, we quantify this hidden chirality by the difference in circulation around the AB and BA stackings. We show that two optical modes with identical linear polarization and windings differing by three drive a staggered interlayer tunneling phase. Shifting their relative optical phase by π reverses the induced circulation. In our Landau theory, the tunneling phase is a collective coordinate. As its stiffness decreases, the same optical force induces a larger circulation difference. A sublattice splitting in one layer couples this coordinate to a net orbital moment. Moving the splitting between layers reverses the moment at fixed tunneling phase. Hidden chirality can thus mediate optical control of orbital magnetism in compensated materials without spontaneous chiral ordering.",
+      "resumen_corto": [
+        "When electrons circulate in opposite directions around neighboring sites, their orbital moments can cancel.",
+        "We show that two optical modes with identical linear polarization and windings differing by three drive a staggered interlayer tunneling phase."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Grafeno"
+        ],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "physics.optics"
+      ],
+      "liga": "https://arxiv.org/abs/2612.44106",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.42924",
+      "titulo": "Strain-Driven Phase Transitions and Morphotropic Phases in CuInP2Se6 Thin Films",
+      "autores": [
+        "Anna N. Morozovska",
+        "Eugene A. Eliseev",
+        "Rahul Rao",
+        "Michael A. Susner",
+        "Yulian M. Vysochanskii",
+        "Venkatraman Gopalan",
+        "Long-Qing Chen",
+        "Dean R. Evans"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "Strain- and size-driven phase transitions, reentrant phases, and morphotropic phase boundaries in epitaxial van der Waals CuInP2Se6 thin films are studied theoretically using the Landau-Ginzburg-Devonshire formalism. We analyze how misfit strain resulting from film-substrate lattice mismatch and finite-size effects reshape the phase diagrams and order parameters of CuInP2Se6 films and examine the resulting domain configurations across reentrant and morphotropic phases. We show that misfit strain governs the competition between polar and antipolar order in epitaxial CuInP2Se6 thin films: antipolar ordering prevails under large compressive misfit strains, polar ordering dominates under large tensile misfit strains, and mixed polar-antipolar states, coexisting orderings, and reentrant and morphotropic phases emerge at small and intermediate misfit strains. Film thickness controls the crossover between antipolar and polar states in CuInP2Se6 films compressed by intermediate misfit strains: antipolar ordering prevails at small thicknesses due to strong depolarization fields and unrelaxed compressive misfit strain, whereas polar ordering becomes dominant in thicker films as depolarization fields weaken and misfit strain relaxes. These findings clarify the interplay between elastic stresses and polar/antipolar ordering in CuInP2Se6 thin films and open possibilities for their strain engineering in nanoscale nonvolatile memories, negative capacitance elements, and neuromorphic computing",
+      "resumen_corto": [
+        "Strain- and size-driven phase transitions, reentrant phases, and morphotropic phase boundaries in epitaxial van der Waals CuInP2Se6 thin films are studied theoretically using the Landau-Ginzburg-Devonshire formalism.",
+        "We show that misfit strain governs the competition between polar and antipolar order in epitaxial CuInP2Se6 thin films: antipolar ordering prevails under large compressive misfit strains, polar ordering dominates under large tensile misfit strains, and mixed polar-antipolar states, coexisting orderings, and reentrant and morphotropic phases emerge at small and intermediate misfit strains."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.mes-hall"
+      ],
+      "liga": "https://arxiv.org/abs/2612.42924",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.44565",
+      "titulo": "ASIM: An atomic-scale simulation framework for ion irradiation on multi-dimensional materials",
+      "autores": [
+        "Ke Xu",
+        "Wenjin Gao",
+        "Guang-Hong Lu",
+        "Miao Zhou"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "As ion irradiation techniques have increasingly extended from three-dimensional (3D) bulk targets to low-dimensional nanomaterials, there is a growing need for developing an efficient tool capable of simulating ion irradiation for materials of different dimensionalities. Here, we present a general framework ASIM (Atomic-scale Simulation on Ion Irradiation of Matter) to achieve full-cascade ion irradiation simulations of multi-dimensional systems, ranging from micrometer-scale 3D bulk to nanoscale two-dimensional (2D) one-dimensional (1D) and zero-dimensional (0D) structures, as well as their combined geometries. Based on binary collision approximation (BCA), ASIM describes both nuclear and electronic stopping, and simultaneous collision is also explicitly included. Importantly, ASIM offers a high degree of flexibility with a modular design, allowing variable displacement thresholds and customized irradiation conditions. The predictive accuracy is demonstrated by systematic comparisons with available experimental results and molecular dynamics calculations for irradiation of silicon, free-standing/supported graphene, carbon nanotube and fullerene with various incident ions, showing excellent agreement. We expect the developed framework to provide an attractive and versatile platform for interpreting, optimizing and designing irradiation-driven defect engineering strategies in emerging nanoscale materials and devices.",
+      "resumen_corto": [
+        "As ion irradiation techniques have increasingly extended from three-dimensional (3D) bulk targets to low-dimensional nanomaterials, there is a growing need for developing an efficient tool capable of simulating ion irradiation for materials of different dimensionalities.",
+        "Here, we present a general framework ASIM (Atomic-scale Simulation on Ion Irradiation of Matter) to achieve full-cascade ion irradiation simulations of multi-dimensional systems, ranging from micrometer-scale 3D bulk to nanoscale two-dimensional (2D) one-dimensional (1D) and zero-dimensional (0D) structures, as well as their combined geometries."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Silicio",
+          "Grafeno",
+          "Nanotubos de carbono",
+          "Fulereno"
+        ],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.mes-hall"
+      ],
+      "liga": "https://arxiv.org/abs/2612.44565",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.43672",
+      "titulo": "Physicochemical Quality and Degradation Fingerprints of Hybrid Perovskite Solar Cells under Long-Term Dark Storage",
+      "autores": [
+        "Ekaterina I. Marchenko",
+        "Natalia N. Udalova",
+        "Nikolai A. Belich",
+        "Pavel A. Ivlev",
+        "Chengyuan Wang",
+        "Yumao Li",
+        "Eugene A. Goodilin",
+        "Alexey B. Tarasov"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "We introduced a new concept of evaluation of operational stability of hybrid perovskite solar cells based on multi-parameter'radar mappin' integrating key performance indicators of the cells into a single visual and numerical profile. A systematic analysis of high-efficiency encapsulated perovskite solar cells (PSCs) aged in darkness for over two years reveals that long-term stability is fundamentally predetermined by the initial diode quality while pristine parameters of cell effectiveness, open-circuit voltage and fill factor are statistically significant predictors of PSCs stability. Highly stable devices maintained 94 percents of initial efficiency with minimal parameters decay. These physical observations were formalized via machine learning standardized linear regression to build a \"Stability Passport\" for the devices.",
+      "resumen_corto": [
+        "A systematic analysis of high-efficiency encapsulated perovskite solar cells (PSCs) aged in darkness for over two years reveals that long-term stability is fundamentally predetermined by the initial diode quality while pristine parameters of cell effectiveness, open-circuit voltage and fill factor are statistically significant predictors of PSCs stability.",
+        "Highly stable devices maintained 94 percents of initial efficiency with minimal parameters decay."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Perovskita"
+        ],
+        "numeros": [],
+        "temas": [
+          "Energía solar"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mtrl-sci"
+      ],
+      "liga": "https://arxiv.org/abs/2612.43672",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "energia-solar"
+      ]
+    },
+    {
+      "id": "2612.43691",
+      "titulo": "Detecting Dark-Bright Exciton Mixing in a Ferroelectric with a Coherent Phonon",
+      "autores": [
+        "C. Pereyra Huelmo",
+        "Marc E. Segovia",
+        "Ricardo Faccio",
+        "Federico Iribarne"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "A dark exciton can lie beside a bright one without leaving any visible trace in a broad absorption line. Using first-principles calculations, we predict that a coherent phonon nevertheless exposes this hidden state in rhombohedral BaTiO3. Because the vibration mixes the dark level with only one component of a bright doublet, one light polarization senses the coupling while the orthogonal one serves as a reference. The absorption peaks merge by a half width of 6 meV, but the response at twice the phonon frequency reveals the coupling at 35 meV in simulated spectra. In addition, the same lattice vibration can amplify the electron-hole displacement that underlies the bulk photovoltaic shift current.",
+      "resumen_corto": [
+        "A dark exciton can lie beside a bright one without leaving any visible trace in a broad absorption line.",
+        "The absorption peaks merge by a half width of 6 meV, but the response at twice the phonon frequency reveals the coupling at 35 meV in simulated spectra."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [
+          "6 meV",
+          "35 meV"
+        ],
+        "temas": [
+          "Energía solar"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mtrl-sci"
+      ],
+      "liga": "https://arxiv.org/abs/2612.43691",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "energia-solar"
+      ]
+    },
+    {
+      "id": "2612.42275",
+      "titulo": "Global technology-resolved mapping enables differentiated photovoltaic recycling",
+      "autores": [
+        "Xiaopeng Zeng",
+        "Weilu Sun",
+        "Yifei Yuan",
+        "Zaiwei Wang",
+        "Liqun Sun"
+      ],
+      "fecha": "2026-12-29",
+      "resumen": "Rapid expansion of global solar photovoltaic (PV) locks in substantial waste containing valuable metals and potential pollutants. Yet assessments assuming regional technology averages obscure differences in module composition and treatment. Here we develop a technology-resolved global asset inventory to classify five technologies across 37,545 utility-scale PV plants, and reconstruct their deployment and technological transitions from 1984 to 2025. Under early-loss assumptions, cumulative retired system waste reaches 188.5-277.4 Mt by 2050, with US380 billion recoverable in the net-zero scenario. Precious-metal hotspots coincide with pollution risks from crystalline-silicon (c-Si), but diverge from co-occurring potential pollutants and critical minerals in thin-film modules. Although thin films represent under 1.9% of capacity, 65.0% of their retired mass falls within c-Si-dominated areas. For a fixed collection area, plant-level technology labels raise thin-film coverage from 60.6% under volume-based siting to 97.7%, sharply cutting search costs for targeted recovery of scarce and high-risk waste. From thin-film distributions, we propose 12 candidate centres worldwide to assess dedicated-line recycling feedstock. Our results show that tailoring recycling to module composition and retirement timing strengthens critical-mineral circularity and reduces pollution risks at source. This study informs differentiated global PV recycling, supporting sustainable PV expansion. The code and data are available at https://github.com/SUNNYTREE-LAB/PV_Tech_Mapping.",
+      "resumen_corto": [
+        "Here we develop a technology-resolved global asset inventory to classify five technologies across 37,545 utility-scale PV plants, and reconstruct their deployment and technological transitions from 1984 to 2025.",
+        "Under early-loss assumptions, cumulative retired system waste reaches 188.5-277.4 Mt by 2050, with US380 billion recoverable in the net-zero scenario."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Silicio"
+        ],
+        "numeros": [
+          "1.9%",
+          "65.0%",
+          "60.6%",
+          "97.7%"
+        ],
+        "temas": [
+          "Energía solar"
+        ]
+      },
+      "categorias": [
+        "cs.CV",
+        "cond-mat.mtrl-sci",
+        "cs.CY"
+      ],
+      "liga": "https://arxiv.org/abs/2612.42275",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "energia-solar"
+      ]
+    }
+  ]
 }
