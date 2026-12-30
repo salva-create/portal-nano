@@ -1,20 +1,89 @@
 {
-  "actualizado": "2026-12-29T13:51+00:00",
+  "actualizado": "2026-12-30T13:49+00:00",
   "articulos": [
     {
-      "id": "2612.41515",
-      "titulo": "Macroscopic Quantum Coherence in Magnetic Vortices",
+      "id": "2612.45516",
+      "titulo": "Spin Waves in Dipolarly Coupled Synthetic Magnetic Nanostripes",
       "autores": [
-        "Kunal Verma",
-        "Ji Zou",
-        "Daniel Loss",
-        "Jelena Klinovaja"
+        "Sara Memarzadeh",
+        "Olena Tartakivska",
+        "Kacper Brzuszek",
+        "Carmine Autieri",
+        "Maciej Krawczyk",
+        "Jaros{\\l}aw W. K{\\l}os"
       ],
-      "fecha": "2026-12-29",
-      "resumen": "We show that the helicity of a magnetic vortex confined in a nanoscale antiferromagnetic (AFM) dot can tunnel between opposite-helicity configurations, during which several hundred spins reorient collectively. Using collective-coordinate quantization and instanton methods, we derive the tunneling amplitude analytically and show that the AFM dynamics suppresses the effective mass of the helicity coordinate, yielding tunnel splittings at the near-Kelvin scale and placing macroscopic quantum coherence in topological textures within experimental reach. Remarkably, we find that distorting the vortex texture by modifying the dot geometry brings the splitting into the few-GHz range, enabling vortex qubit functionality with magnetic-field-free, all-electric control and sub-nanosecond single-qubit rotation timescales. Neighboring vortex qubits couple through magnon-mediated processes, suggesting a route to two-qubit entangling gates in a scalable network. These results establish vortex helicity in AFM nanostructures as a macroscopic collective degree of freedom for studying macroscopic quantum coherence and for topological-texture-based quantum information processing.",
+      "fecha": "2026-12-30",
+      "resumen": "Synthetic magnetic structures offer a way to tailor spin-wave dynamics through the relative alignment of their constituent layers. Here, we study two stacked CoFeB nanostripes coupled across a nonmagnetic spacer solely by dipolar interactions, in both the synthetic ferromagnetic (SFM) and synthetic antiferromagnetic (SAF) configurations. Shape anisotropy favors magnetization along the stripe axes, and a field sequence, enabled by modifying only the stripe-end geometry, provides access to either configuration at zero applied field. Quantization across the stripe width, together with dipolar pinning, sustains dynamic interlayer coupling even at zero longitudinal wave vector, where it vanishes for uniformly precessing extended films, and gives rise to acoustic (A) and optical (O) modes. We combine numerical simulations and an analytical bilayer model to determine how the multimode spectra evolve with stripe width, stripe thickness, and spacer thickness. The A--O splitting remains large for spacers much thicker than those used in exchange-coupled structures, yet in thick SFM stripes it is suppressed for higher-order modes despite finite interstripe coupling. In the SAF, the nonreciprocal dipolar interaction makes the transverse mode profiles asymmetric, with a continuous phase variation across the stripe width. Polarization-resolved ferromagnetic resonance calculations show that the two configurations favor different mode families and that, in the SAF, this symmetry breaking makes antisymmetric modes visible under uniform excitation. The magnetic state of a single bilayer can thus be used to tune both its spin-wave spectrum and its resonance response.",
       "resumen_corto": [
-        "We show that the helicity of a magnetic vortex confined in a nanoscale antiferromagnetic (AFM) dot can tunnel between opposite-helicity configurations, during which several hundred spins reorient collectively.",
-        "Using collective-coordinate quantization and instanton methods, we derive the tunneling amplitude analytically and show that the AFM dynamics suppresses the effective mass of the helicity coordinate, yielding tunnel splittings at the near-Kelvin scale and placing macroscopic quantum coherence in topological textures within experimental reach."
+        "Synthetic magnetic structures offer a way to tailor spin-wave dynamics through the relative alignment of their constituent layers.",
+        "Here, we study two stacked CoFeB nanostripes coupled across a nonmagnetic spacer solely by dipolar interactions, in both the synthetic ferromagnetic (SFM) and synthetic antiferromagnetic (SAF) configurations."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall"
+      ],
+      "liga": "https://arxiv.org/abs/2612.45516",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.45523",
+      "titulo": "Quantum polaritonics with a single perovskite quantum dot in a microcavity",
+      "autores": [
+        "Amir Rahmani",
+        "Jakub S\\k{e}k",
+        "Maciej Dems",
+        "Micha{\\l} Matuszewski"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "Interactions between single photons are highly sought in quantum optics. One way to make them interact is to couple them to excitons, which do interact, and thus to turn them into dressed photons, or polaritons. This route requires both a coupling strong enough to form the polaritons, and an interaction between them strong enough to be felt at the level of single quanta. We consider a single CsPbBr3 perovskite quantum dot in a dielectric micropillar cavity, where the confinement of the photon by the cavity provides the coupling, and the confinement of the exciton by the dot provides the interaction. From the full three-dimensional modes of the structure we obtain, without any fitting parameter, a model of two interacting polariton modes. We show that, with state-of-the-art quantum dot parameters, the polariton blockade regime is reached, with strongly suppressed two- and multi-polariton detection events. Close to the two-polariton resonance, the same interaction also produces a two-polariton blockade, where two polaritons are bunched while a third one is blocked, whereas for a driving rate comparable to the polariton linewidth, it entangles the two polariton modes. This provides a realistic route to quantum polaritonics with single perovskite quantum dots, and thus to optical nonlinearities at the level of single quanta with fewer resources than with linear optics.",
+      "resumen_corto": [
+        "Interactions between single photons are highly sought in quantum optics.",
+        "We show that, with state-of-the-art quantum dot parameters, the polariton blockade regime is reached, with strongly suppressed two- and multi-polariton detection events."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Perovskita",
+          "Puntos cuánticos",
+          "CsPbBr₃"
+        ],
+        "numeros": [],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "physics.optics"
+      ],
+      "liga": "https://arxiv.org/abs/2612.45523",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "2612.45540",
+      "titulo": "Electrical signatures of coherent neutral rotations in the ν=2/3 quantum Hall state",
+      "autores": [
+        "Eugene V. Sukhorukov"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "At filling ν=2/3, the two leading charge-e/3 quasiparticles differ by an electron transfer between the constituent edge channels and form a neutral SU(2) doublet for separated charge and neutral modes. We study how mean currents reveal coherent rotations of this doublet in weak tunneling between independently equilibrated edges. When two quantum point contacts link three independent edges, the detector currents depend on the overlap of the quasiparticle superpositions favored by the contacts after neutral propagation. Changing the order of phase accumulation and mixing can even reverse the upstream current at fixed source bias. Adding a third contact makes the complex charge-e/3 interference harmonic proportional, to cubic order in the tunneling amplitudes, to the trace of an ordered product of tunneling and neutral rotation matrices. For suitable contacts, interchanging two noncommuting rotations changes the interference fringe while leaving the currents unchanged for any choice of two active contacts. Two independently controlled relative phases can produce isolated zeros of the harmonic with opposite phase windings. For separated modes and static rotations, the complex cubic harmonics at the two drains are proportional throughout the phase scan and have the same zeros, provided both response coefficients are fixed and nonzero. This holds for arbitrary flight times. When two of the three contacts have polarization-independent tunneling weights, a symmetry of the model retaining the e/3 doublet and 2e/3 singlet also suppresses every odd harmonic at a zero. A two-contact Fabry-Perot interferometer probes the rotations in second order. Here interchanging two rotations can reverse both windings while preserving the fringe magnitude. We establish the conditions for the occurrence and stability of the zeros and propose measurements of their winding.",
+      "resumen_corto": [
+        "At filling ν=2/3, the two leading charge-e/3 quasiparticles differ by an electron transfer between the constituent edge channels and form a neutral SU(2) doublet for separated charge and neutral modes.",
+        "When two of the three contacts have polarization-independent tunneling weights, a symmetry of the model retaining the e/3 doublet and 2e/3 singlet also suppresses every odd harmonic at a zero."
       ],
       "tarjeta": {
         "materiales": [],
@@ -26,7 +95,7 @@
       "categorias": [
         "cond-mat.mes-hall"
       ],
-      "liga": "https://arxiv.org/abs/2612.41515",
+      "liga": "https://arxiv.org/abs/2612.45540",
       "fuente": "arXiv",
       "confiabilidad": "Preprint",
       "filtros": [
@@ -34,17 +103,95 @@
       ]
     },
     {
-      "id": "2612.41751",
-      "titulo": "NEGF Method for Transport in Devices with Superconducting Elements",
+      "id": "2612.45626",
+      "titulo": "Excitation of high-intensity spin waves by a uniform microwave field",
       "autores": [
-        "Bhaskaran Muralidharan",
-        "Supiryo Datta"
+        "Julia Kharlan",
+        "Ekaterina Pribytova",
+        "Piotr Graczyk",
+        "Vladyslav Borynskyi",
+        "Jakub Holobr\\'adek",
+        "Jan Kl\\'ima",
+        "Ond\\v{r}ej Wojewoda",
+        "Michal Urb\\'anek",
+        "Jaros{\\l}aw W. K{\\l}os",
+        "Vladimir Golub"
       ],
-      "fecha": "2026-12-29",
-      "resumen": "The non-equilibrium Green's function (NEGF) technique has cemented itself as a staple for nanoscale device modeling, from fundamental device physics to applied engineering. Interestingly, the same basic framework can be used even for devices that incorporate superconducting elements. Such devices are currently a very active area of research, especially those involving topological superconductivity and possible Majorana modes. This tutorial provides an introduction to the non-trivial extensions needed to adapt the standard NEGF technique to this exciting new class of devices.",
+      "fecha": "2026-12-30",
+      "resumen": "Spin waves with finite wave vectors are the information carriers in magnonics, but their efficient excitation usually requires nanoscale antennas. In a continuous ferromagnetic film, a spatially uniform microwave field excites the ferromagnetic resonance (FMR) mode only. No spin waves with finite in-plane wave vectors are generated. Using cavity FMR, we show that in a thin permalloy film covered by a periodic array of gold stripes, a uniform microwave field normal to the film excites up to 13 spin-wave modes with finite in-plane wave vectors set by the stripe period. Remarkably, the intensities of the lowest modes are comparable to or even exceed that of the uniform mode. The high-intensity modes appear only when the microwave flux passes through the film. We show that the effect originates from the eddy currents induced by the microwave flux. The stripes, coupled to the film galvanically or capacitively, take over a large part of these currents and carry them along their length. Since the currents in all stripes oscillate in phase, the array acts as a secondary antenna whose field is periodic across the film and drives spin waves with wavelengths equal to integer fractions of the stripe period. A network model of this film-stripe metamaterial, which yields the stripe currents and their field, reproduces the positions, intensities and angular evolution of the modes. Since the excited wave vectors are selected simply by the stripe period, such hybrid metal-ferromagnet structures offer a straightforward way to excite spin waves with wave vectors chosen by design, without nanoscale antennas.",
       "resumen_corto": [
-        "The non-equilibrium Green's function (NEGF) technique has cemented itself as a staple for nanoscale device modeling, from fundamental device physics to applied engineering.",
-        "Interestingly, the same basic framework can be used even for devices that incorporate superconducting elements."
+        "Using cavity FMR, we show that in a thin permalloy film covered by a periodic array of gold stripes, a uniform microwave field normal to the film excites up to 13 spin-wave modes with finite in-plane wave vectors set by the stripe period.",
+        "We show that the effect originates from the eddy currents induced by the microwave flux."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Oro (Au)"
+        ],
+        "numeros": [],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall"
+      ],
+      "liga": "https://arxiv.org/abs/2612.45626",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "2612.45784",
+      "titulo": "Hyperfine-gated dipolar relaxation of boron-vacancy ensembles in hBN",
+      "autores": [
+        "Juan M. Florez",
+        "J. Restrepo",
+        "Eric Su\\'arez Morell"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "Broadband relaxometry of negatively charged boron vacancies (VB⁻) in hexagonal boron nitride has resolved a sharp rise of the relaxation rate below ~10 mT and a stretched-exponential recovery that single-center phonon theory does not produce. We show that the VB⁻ ensemble is in a regime opposite to that of nitrogen-vacancy ensembles in diamond: the nitrogen hyperfine coupling exceeds the inter-defect dipolar coupling by more than an order of magnitude, all centers share the c axis, and the layers are quasi-two-dimensional. Low-field cross-relaxation is then gated by the nuclear configuration of each pair and dominated by double-quantum (S⁺S⁺) dipolar terms, resonant in the secular limit when 2γeB=-A(Mi+Mj), with a parameter-free zero-field enhancement of the pair rate over its plateau of 7 (3D) or 10 (2D) in that limit. Exact electron-nuclear calculations establish the pair spectrum; an ensemble kinetics built on electron-only rates with secular hyperfine shifts and annealed nuclear sampling, benchmarked against exact open-system dynamics of pairs and small clusters, accounts for the measured rates and the low-field fall at 15-100 K with one fixed fraction of fast-relaxing centers and the background fitted at the plateau, while underestimating the width of the feature by 1-1.5 mT. The feature disappears without the S⁺S⁺ term. At the 150 ppm density prior the stretched recovery is not reproduced, since the tested microscopic disorder is averaged over an estimated mixing length of 20-50 nm, which suggests inhomogeneity on larger scales; at 68 ppm the refitted model reaches the measured exponent at the cost of the rates. We predict a narrower feature in h¹⁰B¹⁵N, a depth maximal near 150 ppm, its suppression in few-layer flakes, and an approximately 1/cosθ broadening when the field is tilted by θ from the c axis.",
+      "resumen_corto": [
+        "Low-field cross-relaxation is then gated by the nuclear configuration of each pair and dominated by double-quantum (S⁺S⁺) dipolar terms, resonant in the secular limit when 2γeB=-A(Mi+Mj), with a parameter-free zero-field enhancement of the pair rate over its plateau of 7 (3D) or 10 (2D) in that limit.",
+        "At the 150 ppm density prior the stretched recovery is not reproduced, since the tested microscopic disorder is averaged over an estimated mixing length of 20-50 nm, which suggests inhomogeneity on larger scales; at 68 ppm the refitted model reaches the measured exponent at the cost of the rates."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "hBN"
+        ],
+        "numeros": [
+          "100 K",
+          "50 nm"
+        ],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ],
+      "liga": "https://arxiv.org/abs/2612.45784",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.45880",
+      "titulo": "Contact-induced dark states and photon-assisted transport in a driven quasiperiodic Su-Schrieffer-Heeger ring",
+      "autores": [
+        "Aaitijhya Goswami",
+        "Malay Kumar Bandyopadhyay"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "When a quantum conductor couples to an electrode via a shared lead mode that connects multiple sites, destructive interference can decouple specific electronic states from the reservoir. We investigate how periodic driving modifies this contact-induced filtering in a quasiperiodic Su-Schrieffer-Heeger ring with Aubry-Andre-Harper potentials and three-site contacts. Using Floquet nonequilibrium Green's functions, we show that shared-mode contacts produce an energy-dependent dark-state filter that suppresses static current. Periodic driving partially restores transport by enabling photon-assisted transitions between Floquet channels, enhancing the bias-driven current by approximately two to 2.5 times for moderate modulation. This enhancement depends strongly on contact geometry, driving frequency, bias, and electrostatic potential profile. Comparisons with uncorrelated disorder exclude localization as the sole explanation. Our findings establish a microscopic link between contact interference and photon-assisted transport, highlighting electrode coupling as a key determinant of driving-induced transport enhancement in quasiperiodic quantum conductors.",
+      "resumen_corto": [
+        "When a quantum conductor couples to an electrode via a shared lead mode that connects multiple sites, destructive interference can decouple specific electronic states from the reservoir.",
+        "Using Floquet nonequilibrium Green's functions, we show that shared-mode contacts produce an energy-dependent dark-state filter that suppresses static current."
       ],
       "tarjeta": {
         "materiales": [],
@@ -55,14 +202,469 @@
       },
       "categorias": [
         "cond-mat.mes-hall",
-        "cond-mat.mtrl-sci",
-        "cond-mat.supr-con"
+        "quant-ph"
       ],
-      "liga": "https://arxiv.org/abs/2612.41751",
+      "liga": "https://arxiv.org/abs/2612.45880",
       "fuente": "arXiv",
       "confiabilidad": "Preprint",
       "filtros": [
         "todo-nano"
+      ]
+    },
+    {
+      "id": "2612.45951",
+      "titulo": "Current-controlled task-adaptive reservoir computing with topological magnetic soliton spring oscillators",
+      "autores": [
+        "Shizhu Qiao",
+        "Liang Wang",
+        "Le Yang",
+        "Wenjia Yang",
+        "Yufeng Tian",
+        "Lihui Bai",
+        "Shishen Yan"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "Task-adaptive physical reservoir computing seeks to configure nonlinear transformation and fading memory for different computational demands. Here, we investigate current-controlled task adaptation in topological magnetic soliton spring oscillators using micromagnetic simulations at 0 and 300 K. Current amplitude and frequency select distinct skyrmion and domain-wall spring oscillation branches. A reduced Thiele model reproduces the amplitude switches of the skyrmion oscillator but exposes the limitations of a single-coordinate description for deformable domain walls. Frequency scans relate these responses to complementary nonlinearity (NL), linear memory capacity (LMC) and parity-check capacity (PCC) diagnostics and to three benchmark tasks using strictly linear readouts. At 0 K, regular low-frequency, large-amplitude motion favors sine-to-square conversion, including under added state noise. However, large excursions alone do not ensure accurate conversion. Comparing three nonlinearity estimators distinguishes phase-coherent distortion from linearly unexplained response. In contrast, Mackey--Glass (MG) prediction and tenth-order nonlinear autoregressive moving-average (NARMA10) emulation favor higher frequencies. At 300 K, the confined domain-wall configuration supports MG prediction and NARMA10 emulation near 7 GHz, although thermal variability limits single-acquisition accuracy. At 7.3 GHz, averaging 256 independent thermal state realizations yields mean-squared errors of 6.5×10⁻⁴ for Mackey--Glass prediction and 3.73×10⁻³ for NARMA10, respectively. These results connect current-selected soliton dynamics to computational resources and task performance, supporting current-controlled adaptation to different computational demands at room temperature.",
+      "resumen_corto": [
+        "At 300 K, the confined domain-wall configuration supports MG prediction and NARMA10 emulation near 7 GHz, although thermal variability limits single-acquisition accuracy.",
+        "At 7.3 GHz, averaging 256 independent thermal state realizations yields mean-squared errors of 6.5×10⁻⁴ for Mackey--Glass prediction and 3.73×10⁻³ for NARMA10, respectively."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [
+          "300 K",
+          "0 K",
+          "7 GHz",
+          "7.3 GHz"
+        ],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall"
+      ],
+      "liga": "https://arxiv.org/abs/2612.45951",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "2612.46296",
+      "titulo": "Antisymmetric spin transport in antiferroaxial altermagnets",
+      "autores": [
+        "Hikaru Watanabe"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "Altermagnets enable spin-current generation without spin-orbit coupling (SOC), as exemplified by the spin-splitter effect in d-wave altermagnets. We show that g- and i-wave antiferroaxial altermagnets allow a purely antisymmetric linear spin response in the basal plane. Although permitted by symmetry, the response vanishes for any spin-conserving static one-body Hamiltonian in the absence of SOC and orbital magnetism. Electron-electron collisions enable both spin Hall and spin Nernst effects. In a two-dimensional model, the effects scale as T² and T³log(T0/T), respectively, in the impurity-dominated ballistic regime. Candidate materials for their observation are discussed.",
+      "resumen_corto": [
+        "Altermagnets enable spin-current generation without spin-orbit coupling (SOC), as exemplified by the spin-splitter effect in d-wave altermagnets.",
+        "We show that g- and i-wave antiferroaxial altermagnets allow a purely antisymmetric linear spin response in the basal plane."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci"
+      ],
+      "liga": "https://arxiv.org/abs/2612.46296",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "2612.46377",
+      "titulo": "Chiral magnetic conductivity of Dirac semimetals from weak field to the quantum limit: chirality relaxation with many Landau levels and application to ZrTe5",
+      "autores": [
+        "Mustafa Bohra",
+        "Ankit Khari",
+        "Yuexiang Zhang",
+        "M. A. Zubkov"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "The negative longitudinal magnetoresistance of Dirac semimetals is usually attributed to the chiral magnetic effect, with the chirality relaxation time taken as a parameter. We calculate the longitudinal conductivity of a lattice model with point-like impurities, summing the impurity ladder over all Landau levels. (1) The chiral magnetic effect is confirmed in the pinch approximation: at leading order in the chirality mixing and for a negligible splitting of the paired states, all occupied levels share one chiral chemical potential, and the chirality relaxation time follows in closed form for any number of levels. For ZrTe5, the spin splitting of the excited levels halves the weak-field B² term of the isolated axial mode, by reducing its coupling to the current. (2) This is the first theoretical model that describes quantitatively the complete field dependence of the measured longitudinal resistivity of ZrTe5: its rise at weak field, its drop to a minimum near 6 T, and its rise again up to 9 T. Assuming a nearly uniform injection of the current, at 5 K, for a representative gap of 6 meV, the root-mean-square deviation between 0.2 and 9 T is 0.8% of the zero-field resistivity, with five parameters adjusted to the data: the gap (preferred range 4--7 meV) and four parameters of the inhomogeneous sample.",
+      "resumen_corto": [
+        "For ZrTe5, the spin splitting of the excited levels halves the weak-field B² term of the isolated axial mode, by reducing its coupling to the current. (2) This is the first theoretical model that describes quantitatively the complete field dependence of the measured longitudinal resistivity of ZrTe5: its rise at weak field, its drop to a minimum near 6 T, and its rise again up to 9 T.",
+        "Assuming a nearly uniform injection of the current, at 5 K, for a representative gap of 6 meV, the root-mean-square deviation between 0.2 and 9 T is 0.8% of the zero-field resistivity, with five parameters adjusted to the data: the gap (preferred range 4--7 meV) and four parameters of the inhomogeneous sample."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [
+          "6 T",
+          "9 T",
+          "5 K",
+          "6 meV"
+        ],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall"
+      ],
+      "liga": "https://arxiv.org/abs/2612.46377",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "2612.46536",
+      "titulo": "Classifying spaces and topological invariants of multifold band degeneracies",
+      "autores": [
+        "Askar Iliasov",
+        "Tom\\'{a}\\v{s} Bzdu\\v{s}ek"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "While the topology of conventional band degeneracies is governed by homogeneous classifying spaces such as Grassmannians and flag manifolds, multifold band degeneracies cannot be described by any single homogeneous space. To overcome this limitation, we construct multifold classifying spaces across all ten Altland-Zirnbauer classes with local action of symmetries using stratification of matrix spaces. Generalized spectral flattening allows one to express the classifying spaces as diagrams of spaces glued from flag manifolds or other homogeneous spaces. We compute (co)homology groups and lowest nontrivial homotopy groups for a general multifold degeneracy in finite-band and stable regimes for classes A and AII. For classes AI and AIII, we focus on the classifying spaces describing the minimal multifold degeneracies. We express the corresponding topological charges as band invariants using characteristic classes and differential forms.",
+      "resumen_corto": [
+        "While the topology of conventional band degeneracies is governed by homogeneous classifying spaces such as Grassmannians and flag manifolds, multifold band degeneracies cannot be described by any single homogeneous space.",
+        "To overcome this limitation, we construct multifold classifying spaces across all ten Altland-Zirnbauer classes with local action of symmetries using stratification of matrix spaces."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Nanociencia en general"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "math-ph",
+        "math.MP"
+      ],
+      "liga": "https://arxiv.org/abs/2612.46536",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano"
+      ]
+    },
+    {
+      "id": "2612.46566",
+      "titulo": "Voltage Tunable Resonant Transport across MoTe2/WSe2 Heterostructure at Room Temperature",
+      "autores": [
+        "Kajal Sharma",
+        "Abir Mukherjee",
+        "Manoj Kumar Kumawat",
+        "Rajendra Singh",
+        "Dhiman Mallick",
+        "Samaresh Das"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "In this work, we investigate resonant tunneling in a TMDC-heterostructure integrating molecular beam epitaxy (MBE) grown trilayer MoTe2 with chemical vapor deposition (CVD) grown multilayer WSe2. Electrical characterization reveals pronounced a significant performance exhibiting a peak current of 2.4 nA and a peak to valley current ratio (PVR) of 1.5. Notably, electrostatic gate modulation enables up to 20% tuning of the resonant peak current, accompanied by a peak-voltage shift of 180 mV. To elucidate the underlying transport mechanism, we develop a nonequilibrium quantum transport framework that correlates the electrostatic potential profile with quantum mechanical transmission across the heterostructure, providing insights into the evolution of the tunneling characteristics under top-gate bias. Our analysis suggests that top gate modulation alters the coupling between the 1D quantized hole states in MoTe2 and the 3D hole states in WSe2, thereby modifying the energy alignment and tunneling conditions. Consequently, different drain biases are required to access the resonant states, resulting in a shift in the operating point of the resonant tunneling diode (RTD). These findings establish gate-controlled modulation of resonant transport in 2D heterostructures and highlight their potential for high frequency oscillators, neuromorphic computing and probabilistic computing elements (p-bits).",
+      "resumen_corto": [
+        "In this work, we investigate resonant tunneling in a TMDC-heterostructure integrating molecular beam epitaxy (MBE) grown trilayer MoTe2 with chemical vapor deposition (CVD) grown multilayer WSe2.",
+        "Our analysis suggests that top gate modulation alters the coupling between the 1D quantized hole states in MoTe2 and the 3D hole states in WSe2, thereby modifying the energy alignment and tunneling conditions."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "WSe₂"
+        ],
+        "numeros": [
+          "20%"
+        ],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ],
+      "liga": "https://arxiv.org/abs/2612.46566",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.47104",
+      "titulo": "Phase-space description of Landau levels in an elastic medium with a disclination",
+      "autores": [
+        "Claudio Furtado"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "We construct Wigner-type quasiprobability distributions for a charged quasiparticle in a uniform magnetic field in an elastic medium with a wedge disclination, within the Katanaev-Volovich theory of defects. The usual Weyl-Wigner construction fails on the cone, which has no global translations, an azimuthal period 2πα in locally Euclidean coordinates, and a radial half-line. Using the defect-free plane as the reference, we show that in each angular-momentum sector l the radial dynamics realizes the positive discrete series of SU(1,1) with Bargmann index k=(|l|/α+1)/2, so that the radial phase space is a hyperboloid of radius |l|/2α on which the invariant measure coincides with the canonical Liouville measure. The SU(1,1) displaced-parity kernel gives closed-form Wigner functions of all Landau levels in terms of Jacobi polynomials, but misses the radial marginal and does not exist for l=0. A dilation Wigner function in the canonical pair (lnρ,ρpρ), adapted to the scale invariance of the cone, has exact marginals in every sector. The SU(1,1) and dilation representations disagree on how the Wigner negativity depends on the deficit angle, even when both satisfy the trace condition, so this dependence is not a signature of the defect. The representation-independent signatures, obtained in closed form, are the moments of the radial and dilation marginals, the turning points of the Bohr-Sommerfeld orbits, which are exact here, and an angular precession of frequency ωc/α restricted to orbits that enclose the defect. The precession is absent in the plane, where every cyclotron orbit closes, and is the phase-space origin of the partial lifting of the Landau degeneracy. Within a Schr\\\"odinger description, the results apply to graphene, where pentagonal and heptagonal rings are wedge disclinations with α=5/6 and 7/6.",
+      "resumen_corto": [
+        "Using the defect-free plane as the reference, we show that in each angular-momentum sector l the radial dynamics realizes the positive discrete series of SU(1,1) with Bargmann index k=(|l|/α+1)/2, so that the radial phase space is a hyperboloid of radius |l|/2α on which the invariant measure coincides with the canonical Liouville measure.",
+        "Within a Schr\\\"odinger description, the results apply to graphene, where pentagonal and heptagonal rings are wedge disclinations with α=5/6 and 7/6."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Grafeno"
+        ],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mes-hall",
+        "math-ph",
+        "math.MP",
+        "quant-ph"
+      ],
+      "liga": "https://arxiv.org/abs/2612.47104",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.46354",
+      "titulo": "Electron spin-bath limited coherence of the VB⁻ center in hexagonal boron nitride",
+      "autores": [
+        "D\\'aniel Tibor Pozs\\'ar",
+        "Adalbert Tibi\\'assy",
+        "Andr\\'as T\\'ark\\'anyi",
+        "Roland Weiszm\\\"uller",
+        "Zolt\\'an Tajkov",
+        "Vincent Jacques",
+        "L\\'aszl\\'o Oroszl\\'any",
+        "Viktor Iv\\'ady"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "The negatively charged boron vacancy (VB⁻) in hexagonal boron nitride (hBN) has emerged as a promising platform for nanoscale quantum sensing. However, a microscopic understanding of what limits its spin coherence is still lacking. Here, we systematically investigate the decoherence of the VB⁻ center in a range of spin environments, including spin-1/2 electron spin baths, spin-1 defect baths, and baths formed by other VB⁻ centers. Using cluster-correlation expansion simulations, we examine the effects of the magnetic field, the defect concentration, the VB⁻ spin polarization, dynamical decoupling, and the host-material thickness. We find that the coherence time follows universal scaling laws with the defect concentration, the number of decoupling pulses, and the sample thickness, which originate from the scale invariance of dilute dipolar spin baths. Our results demonstrate that a dense VB⁻ ensemble is particularly harmful, since the microwave pulses act on a sizable fraction of these centers, causing instantaneous diffusion that cannot be removed by dynamical decoupling or optical polarization. Thinning the host below a density-dependent thickness of about 10 to 20 nm considerably reduces the paramagnetic noise, but suppresses the spin-1/2 bath much more strongly than the instantaneous diffusion, which therefore dominates in few-layer flakes hosting dense VB⁻ ensembles. The stretch exponents of the coherence decay reveal the crossover from three- to two-dimensional spin baths and distinguish fluctuating spin baths from quasi-static interactions. We condense these results into simple formulas for the coherence time and use them to interpret the spread of reported values. Our analysis provides design principles for VB⁻-based quantum sensors and spintronic devices, and the scaling laws apply to other solid-state spin qubits in dilute electron spin baths.",
+      "resumen_corto": [
+        "The negatively charged boron vacancy (VB⁻) in hexagonal boron nitride (hBN) has emerged as a promising platform for nanoscale quantum sensing.",
+        "Thinning the host below a density-dependent thickness of about 10 to 20 nm considerably reduces the paramagnetic noise, but suppresses the spin-1/2 bath much more strongly than the instantaneous diffusion, which therefore dominates in few-layer flakes hosting dense VB⁻ ensembles."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "hBN"
+        ],
+        "numeros": [
+          "20 nm"
+        ],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ],
+      "liga": "https://arxiv.org/abs/2612.46354",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.46436",
+      "titulo": "Electrical control of amplitude and phase in graphene-superconductor terahertz nanoplasmonic waveguide modulators",
+      "autores": [
+        "Samane Kalhor",
+        "Mingqi Zhang",
+        "Kaveh Delfanazari"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "The integration of superconducting electrodynamics with electrically tunable two-dimensional materials offers new opportunities for active terahertz (THz) nanophotonics. Here, we introduce a hybrid nanoplasmonic waveguide integrating graphene, hexagonal boron nitride and the layered high-temperature superconductor BSCCO, enabling electrical control of both amplitude and phase at deeply subwavelength scales. Through analytical modelling and numerical simulations, we reveal how superconducting electrodynamics and gate-tunable graphene conductivity jointly govern plasmonic mode coupling, electromagnetic confinement and dissipation. At 150 GHz, the hybrid architecture supports electromagnetic waveguiding through a 100 nm slot, corresponding to 1/20,000 of the free-space wavelength. Electrical gating enables an amplitude modulation efficiency of 0.065 dB/um and phase tunability of 1.49 rad/mm at 10 K. Compared with an equivalent gold-based architecture, the superconducting waveguide exhibits reduced propagation loss, approximately 10% enhanced phase tunability and an 18% improvement in the amplitude-modulation figure of merit. Comparative investigations of conventional and high-temperature superconductors reveal material-dependent design principles for electrically reconfigurable nanoplasmonics. By harnessing superconducting electrodynamics and gate-tunable graphene, this work opens new opportunities for integrated THz nanophotonic circuits combining coherent radiation generation, guiding, amplitude and phase modulation, and detection within a unified superconducting material platform.",
+      "resumen_corto": [
+        "At 150 GHz, the hybrid architecture supports electromagnetic waveguiding through a 100 nm slot, corresponding to 1/20,000 of the free-space wavelength.",
+        "Compared with an equivalent gold-based architecture, the superconducting waveguide exhibits reduced propagation loss, approximately 10% enhanced phase tunability and an 18% improvement in the amplitude-modulation figure of merit."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "Grafeno",
+          "hBN",
+          "Oro (Au)"
+        ],
+        "numeros": [
+          "150 GHz",
+          "100 nm",
+          "10 K",
+          "10%"
+        ],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "eess.SY",
+        "cond-mat.mes-hall",
+        "cond-mat.supr-con",
+        "cs.AR",
+        "cs.SY",
+        "quant-ph"
+      ],
+      "liga": "https://arxiv.org/abs/2612.46436",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.46681",
+      "titulo": "Tunable Giant Phonon Magnetic Moments from Multiband Electron-Phonon Coupling",
+      "autores": [
+        "Tingting Wang",
+        "Shu Zhang",
+        "Jiangbin Gong",
+        "Lifa Zhang"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "Chiral phonons can drive spin currents through angular momentum transfer and, as recent experiments show, carry effective magnetic moments comparable to an electron's. Predicting these moments requires identifying which of the many electronic transitions dominate. We find that, beyond the known mirror symmetry selection rule, occupation differences select the contributing transitions, while coupling and detuning set their splitting efficiency. Our first-principles multiband calculations show that an occupied, off-resonant band-edge transition dominates the E^primeprime moment in monolayer MoS2. A more strongly coupled transition near resonance remains inactive because both bands are empty. Large detunings weaken the symmetry-allowed E^prime response, explaining its experimentally unresolved splitting. Time-reversal breaking permits E^primeprime splitting with horizontal mirror symmetry intact, while weak mirror breaking enables the observed cross-circular Raman readout at normal incidence. In WS2, strong coupling and near resonance coincide at the occupied band edge. We predict a valley-center splitting per valley-polarized electron about 36 times that in MoS2. Gates and light switch the band-edge contribution on and off. In WS2, gating more than doubles the splitting efficiency before resonant absorption sets in. Our multiband criterion shows how to design giant phonon magnetic moments through band engineering and tune them by controlling carrier occupations.",
+      "resumen_corto": [
+        "We find that, beyond the known mirror symmetry selection rule, occupation differences select the contributing transitions, while coupling and detuning set their splitting efficiency.",
+        "In WS2, gating more than doubles the splitting efficiency before resonant absorption sets in."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "MoS₂",
+          "WS₂"
+        ],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mtrl-sci"
+      ],
+      "liga": "https://arxiv.org/abs/2612.46681",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.47057",
+      "titulo": "Revealing sample-geometry dependent modes of direct electromagnetic interaction using electron-photon coincidences: Toward resonant excitation of two-level systems by free electrons",
+      "autores": [
+        "Alissa Mayoud Freilinger",
+        "Yves Auad",
+        "Florian Castioni",
+        "Jean-Denis Blazit",
+        "Xiaoyan Li",
+        "Gabriel Mayoud",
+        "Felix Hitzelhamer",
+        "Ulrich Hohenester",
+        "Takashi Taniguchi",
+        "Kenji Watanabe",
+        "Mathieu Kociak",
+        "Luiz H. G. Tizei"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "Resonant excitation of solid-state two-level systems by free electrons can expand the possibilities of optical experiments with nanometer spatial resolution, but its detection remains an open challenge. We performed cathodoluminescence excitation (CLE) spectroscopy on carbon-doped hexagonal boron nitride (hBN) containing a high density of 4.1 eV defects to investigate these excitations. Our experiments revealed thickness- and acceleration voltage-dependent spectral features within the hBN band gap. Retarded electrodynamic simulations of a fast electron crossing an anisotropic dielectric slab successfully reproduced these features, demonstrating that the dominant effect leading to them was the direct electromagnetic interaction rather than resonant defect excitation. This coherent electromagnetic background can be mistaken for defect signatures and is difficult to suppress via spectral or angular filtering. We determined that time gating is the most promising filtering approach owing to differing temporal dynamics between the quasi-instantaneous electromagnetic interaction and the delayed spontaneous emission of the defects. For the 4.1 eV defect in hBN, an improved coincidence time resolution of roughly 100 ps would retain approximately 90 % of the resonant defect signal, opening the way for the detection of two-level systems excited by free electrons.",
+      "resumen_corto": [
+        "Resonant excitation of solid-state two-level systems by free electrons can expand the possibilities of optical experiments with nanometer spatial resolution, but its detection remains an open challenge.",
+        "For the 4.1 eV defect in hBN, an improved coincidence time resolution of roughly 100 ps would retain approximately 90 % of the resonant defect signal, opening the way for the detection of two-level systems excited by free electrons."
+      ],
+      "tarjeta": {
+        "materiales": [
+          "hBN"
+        ],
+        "numeros": [
+          "4.1 eV",
+          "90%"
+        ],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.mtrl-sci"
+      ],
+      "liga": "https://arxiv.org/abs/2612.47057",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "todo-nano",
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.46451",
+      "titulo": "Hamiltonian engineering on Rydberg atom arrays with sub-ensemble controls",
+      "autores": [
+        "Alessandro Santini",
+        "Harold Erbin",
+        "Guillaume Villaret",
+        "Vittorio Vitale"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "We present a practical protocol to engineer the interaction graph of Rydberg atom arrays, where the native couplings are fixed by the atomic positions. The protocol requires only the periodic driving of a few sub-ensembles of atoms, each with its own piecewise-constant Rabi frequency, and no site-resolved control. In the average Hamiltonian, each bond is weighted by the fraction of the period in which its two sites rotate at the same rate. For the van der Waals Ising interaction, a two-window protocol on the square lattice realizes a frustrated J1-J2-J3 spin model, with a frustration ratio set by the window duration. We then adapt the protocol to realistic hardware. A sign reversal of the drive and a time-symmetric ordering of the windows remove the leading Floquet correction. We design the waveforms for the finite bandwidth of the modulators, and we quantify the effects of position disorder and amplitude noise. Exact simulations of a 4×4 register with filtered pulses and the noise parameters of current devices confirm the effective description. The construction can be extended to any two-body spin Hamiltonian under periodic local controls, and to arbitrary sub-ensembles and control windows.",
+      "resumen_corto": [
+        "For the van der Waals Ising interaction, a two-window protocol on the square lattice realizes a frustrated J1-J2-J3 spin model, with a frustration ratio set by the window duration.",
+        "Exact simulations of a 4×4 register with filtered pulses and the noise parameters of current devices confirm the effective description."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "quant-ph",
+        "cond-mat.mtrl-sci"
+      ],
+      "liga": "https://arxiv.org/abs/2612.46451",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "grafeno-2d"
+      ]
+    },
+    {
+      "id": "2612.46576",
+      "titulo": "Defect-Driven Electronic and Magnetic Reconstruction in Cr2Si2Te6",
+      "autores": [
+        "Sandeep Soni",
+        "Abhishek Ghosh",
+        "Subhrajyoti Koley",
+        "Harish Chandr Chauhan",
+        "Pintu Das"
+      ],
+      "fecha": "2026-12-30",
+      "resumen": "While defect engineering tunes spin states and charge transport in 2D van der Waals magnetic semiconductors, the atomic-scale mechanisms linking local lattice perturbations to macroscale properties remain unclear. In this work, we show that post-annealing can modulate the electronic and magnetic properties of a van der Waals magnet while preserving its crystal symmetry. Magnetization and transport investigations of Cr2Si2Te6 (CST) indicate that post-annealing enhances the Curie temperature (TC), strengthens the uniaxial magnetocrystalline anisotropy, and significantly lowers the electrical resistance (~10⁸\\, times at 6 K), with the transport activation energy decreasing from ~189.3 meV to ~10.7 meV. Concurrently, the low-field magnetoresistance evolves from a featureless plateau to a hysteretic, butterfly-shaped response that aligns with magnetization reversal in post-annealed CST. Atomic-resolution scanning tunneling microscopy reveals that post-annealing generates a Te-vacancy-dominated defect landscape left(≈7×10¹²\\,cm⁻²,or\\≈0.9%right) of the surface Te sites, accompanied by much sparser Si- and Cr-related defects. Together, these defects create a finite density of localized electronic states at the Fermi level (EF), which drives 2D Mott variable-range hopping in post-annealed CST. First-principles calculations show that Te-poor conditions promote Te vacancies that trap interstitial Cr (-0.90\\,eV), effectively modulating the electronic and magnetic properties of post-annealed CST. Our investigations thus demonstrate that post-annealing provides an effective route to tailor the electronic and magnetic properties of 2D magnets, enabling potential spintronic applications.",
+      "resumen_corto": [
+        "Magnetization and transport investigations of Cr2Si2Te6 (CST) indicate that post-annealing enhances the Curie temperature (TC), strengthens the uniaxial magnetocrystalline anisotropy, and significantly lowers the electrical resistance (~10⁸\\, times at 6 K), with the transport activation energy decreasing from ~189.3 meV to ~10.7 meV.",
+        "Atomic-resolution scanning tunneling microscopy reveals that post-annealing generates a Te-vacancy-dominated defect landscape left(≈7×10¹²\\,cm⁻²,or\\≈0.9%right) of the surface Te sites, accompanied by much sparser Si- and Cr-related defects."
+      ],
+      "tarjeta": {
+        "materiales": [],
+        "numeros": [
+          "6 K",
+          "~189.3 meV",
+          "~10.7 meV"
+        ],
+        "temas": [
+          "Grafeno y 2D"
+        ]
+      },
+      "categorias": [
+        "cond-mat.str-el",
+        "cond-mat.mtrl-sci"
+      ],
+      "liga": "https://arxiv.org/abs/2612.46576",
+      "fuente": "arXiv",
+      "confiabilidad": "Preprint",
+      "filtros": [
+        "grafeno-2d"
       ]
     },
     {
@@ -98,435 +700,6 @@
         "todo-nano",
         "grafeno-2d",
         "energia-solar"
-      ]
-    },
-    {
-      "id": "2612.42068",
-      "titulo": "Suppressing Long-Range Metal-Induced Spin Quenching in Molecular Spin Heterostructures",
-      "autores": [
-        "Franklin H. Cho",
-        "Kevin Liz\\'arraga",
-        "Nguyen-Dan Chi",
-        "Soyoung Oh",
-        "Jinjoo Lee",
-        "Robert Ranecki",
-        "Caroline Hommel",
-        "Pierre Josse",
-        "We-hyo Soe",
-        "Lukas Spree",
-        "Christoph Wolf",
-        "Fabio Donati"
-      ],
-      "fecha": "2026-12-29",
-      "resumen": "Integrating molecular spins into spintronic and quantum devices often requires vertical architectures that place them between metal electrodes. However, metal proximity can alter or even quench molecular spins, and how this affects extended molecular films remains largely unexplored. Here, this issue is addressed by directly probing the spins of yttrium phthalocyanine double-decker (YPc2) vertical heterostructures grown in ultra-high vacuum on a Cu(111) microstrip resonator. Surface-sensitive electron spin resonance reveals a complete quenching of the YPc2 spins in films as thick as 15 monolayers (≈10 nm), far beyond the reach of interfacial hybridization. Conversely, five or more monolayers of diamagnetic zinc phthalocyanine (ZnPc) between Cu and YPc2 preserve the spins of all YPc2 layers. Similar effects occur upon deposition of a Cu top layer, as in the fabrication of a top electrode. Density functional theory and machine-learning force-field simulations reveal that Cu atoms diffusing from the metal into the film quench the radicals by charge transfer, a process that ZnPc hinders by raising the diffusion barrier. These findings indicate that preserving molecular spins, a prerequisite for their integration into functional spintronic and quantum devices, requires engineering interfaces that control not only the electronic coupling but also metal diffusion.",
-      "resumen_corto": [
-        "Here, this issue is addressed by directly probing the spins of yttrium phthalocyanine double-decker (YPc2) vertical heterostructures grown in ultra-high vacuum on a Cu(111) microstrip resonator.",
-        "Surface-sensitive electron spin resonance reveals a complete quenching of the YPc2 spins in films as thick as 15 monolayers (≈10 nm), far beyond the reach of interfacial hybridization."
-      ],
-      "tarjeta": {
-        "materiales": [],
-        "numeros": [
-          "≈10 nm"
-        ],
-        "temas": [
-          "Grafeno y 2D"
-        ]
-      },
-      "categorias": [
-        "cond-mat.mes-hall",
-        "cond-mat.mtrl-sci"
-      ],
-      "liga": "https://arxiv.org/abs/2612.42068",
-      "fuente": "arXiv",
-      "confiabilidad": "Preprint",
-      "filtros": [
-        "todo-nano",
-        "grafeno-2d"
-      ]
-    },
-    {
-      "id": "2612.42082",
-      "titulo": "Beyond Chern Numbers: Algebro-Geometric Rigidity of Bloch Wavefunctions",
-      "autores": [
-        "Yusuke Imai"
-      ],
-      "fecha": "2026-12-29",
-      "resumen": "Without symmetry constraints, an isolated 2D band is classified topologically by its Chern number C. For single-site N-state bands, we derive algebro-geometric rigidity of minimal-spread states on the genus-1 Brillouin-zone elliptic curve. By Riemann--Roch, d=|C|=1 forbids K=1 with metric blow-up; d≥2 admits orbital ranks 2≤r≤min(N,d), Wronskian index rC, and positive splitting cost. At d=2, states show antipodal locking without inversion and 4 dark momenta. Complete r=d≥3 bands yield d² torsion vortices (9 Hesse vortices and Atiyah stability at d=3).",
-      "resumen_corto": [
-        "By Riemann--Roch, d=|C|=1 forbids K=1 with metric blow-up; d≥2 admits orbital ranks 2≤r≤min(N,d), Wronskian index rC, and positive splitting cost.",
-        "Complete r=d≥3 bands yield d² torsion vortices (9 Hesse vortices and Atiyah stability at d=3)."
-      ],
-      "tarjeta": {
-        "materiales": [],
-        "numeros": [],
-        "temas": [
-          "Nanociencia en general"
-        ]
-      },
-      "categorias": [
-        "cond-mat.mes-hall",
-        "math-ph",
-        "math.MP"
-      ],
-      "liga": "https://arxiv.org/abs/2612.42082",
-      "fuente": "arXiv",
-      "confiabilidad": "Preprint",
-      "filtros": [
-        "todo-nano"
-      ]
-    },
-    {
-      "id": "2612.42135",
-      "titulo": "All-electrical spin relaxation in d-wave altermagnet quantum dot",
-      "autores": [
-        "G. S. Diniz",
-        "E. Vernek"
-      ],
-      "fecha": "2026-12-29",
-      "resumen": "We investigate spin relaxation in a gate-defined quantum dot hosted in an altermagnet. We consider a minimal model of a d-wave altermagnet on a Lieb lattice. The electrically gate-defined quantum dot induces a parabolic potential whose widths control the confinement lengths along the principal axes. By assuming different confinement lengths along the x and y directions, we obtain an elliptical quantum dot with broken C4zT symmetry. This enables spin splitting of the energy doublets for specific orientations of the dot. Focusing on the ground-state doublet, we evaluate the spin relaxation rates (for deformation potential and bond length change) and demonstrate that fine control can be achieved in altermagnets by tuning the electrical gate confinement (along the x- and y-directions) and the dot orientation, without requiring an external magnetic field.",
-      "resumen_corto": [
-        "We investigate spin relaxation in a gate-defined quantum dot hosted in an altermagnet.",
-        "Focusing on the ground-state doublet, we evaluate the spin relaxation rates (for deformation potential and bond length change) and demonstrate that fine control can be achieved in altermagnets by tuning the electrical gate confinement (along the x- and y-directions) and the dot orientation, without requiring an external magnetic field."
-      ],
-      "tarjeta": {
-        "materiales": [
-          "Puntos cuánticos"
-        ],
-        "numeros": [],
-        "temas": [
-          "Nanociencia en general"
-        ]
-      },
-      "categorias": [
-        "cond-mat.mes-hall"
-      ],
-      "liga": "https://arxiv.org/abs/2612.42135",
-      "fuente": "arXiv",
-      "confiabilidad": "Preprint",
-      "filtros": [
-        "todo-nano"
-      ]
-    },
-    {
-      "id": "2612.42269",
-      "titulo": "Magnetic confinement, spectral structure, and axial transport of Dirac fermions on helicoidal surfaces",
-      "autores": [
-        "A. Guvendi",
-        "L. M. Nieto",
-        "S. Zare",
-        "H. Hassanabadi"
-      ],
-      "fecha": "2026-12-29",
-      "resumen": "We study massless Dirac quasiparticles on an infinite helicoid in a uniform axial magnetic field within a specified intrinsic continuum-surface model. The surface geometry produces a normal magnetic component that reverses sign across the axis and reduces the transverse dynamics exactly to a one-dimensional Dirac operator with reflection-related supersymmetric partners. For every nonzero magnetic coupling and fixed finite canonical longitudinal momentum, the transverse spectrum is discrete, whereas neither formal zero-energy solution is normalizable on the full line. The chiral index consequently vanishes because the effective superpotential has the same sign at both transverse infinities. When its two zeros are well separated, opposite-chirality wave packets form localized kink-antikink-like states, and the lowest positive energy tends to zero as the momentum increases without reaching zero at finite momentum. We distinguish this quasi-zero-mode regime from topological protection, derive a strong-field scaling governed by a confining quartic operator, and calculate the momentum-resolved pseudospin densities and axial group velocities. We also restore graphene length and energy scales and identify the conditions under which the continuum description remains separated from the atomic lattice scale. The handedness symmetry and the bound |vg|≤vF complete the single-particle spectral and transport characterization.",
-      "resumen_corto": [
-        "We study massless Dirac quasiparticles on an infinite helicoid in a uniform axial magnetic field within a specified intrinsic continuum-surface model.",
-        "When its two zeros are well separated, opposite-chirality wave packets form localized kink-antikink-like states, and the lowest positive energy tends to zero as the momentum increases without reaching zero at finite momentum."
-      ],
-      "tarjeta": {
-        "materiales": [
-          "Grafeno"
-        ],
-        "numeros": [],
-        "temas": [
-          "Grafeno y 2D"
-        ]
-      },
-      "categorias": [
-        "cond-mat.mes-hall",
-        "math-ph",
-        "math.MP",
-        "quant-ph"
-      ],
-      "liga": "https://arxiv.org/abs/2612.42269",
-      "fuente": "arXiv",
-      "confiabilidad": "Preprint",
-      "filtros": [
-        "todo-nano",
-        "grafeno-2d"
-      ]
-    },
-    {
-      "id": "2612.42288",
-      "titulo": "Cone-Selective Aharonov-Bohm Flux from a Dislocation in Twisted Bilayer Graphene",
-      "autores": [
-        "Donghao Liu",
-        "Dmitri Gutman"
-      ],
-      "fecha": "2026-12-29",
-      "resumen": "An elementary dislocation in one layer of twisted bilayer graphene is a mesoscopic moir\\'e defect. Despite hybridization, Dirac cones remember their layer of origin: the dislocated layer's cone sees exactly a third of a flux quantum, opposite in the two valleys; the other none. This Aharonov-Bohm flux deflects electrons into a valley Hall current without Berry curvature; valley polarization makes it a charge Hall signal. A displacement field switches the deflection by moving carriers between cones. Atomistic calculations confirm this at low density; at higher density the mean deflection fades.",
-      "resumen_corto": [
-        "An elementary dislocation in one layer of twisted bilayer graphene is a mesoscopic moir\\'e defect.",
-        "Despite hybridization, Dirac cones remember their layer of origin: the dislocated layer's cone sees exactly a third of a flux quantum, opposite in the two valleys; the other none."
-      ],
-      "tarjeta": {
-        "materiales": [
-          "Grafeno"
-        ],
-        "numeros": [],
-        "temas": [
-          "Grafeno y 2D"
-        ]
-      },
-      "categorias": [
-        "cond-mat.mes-hall"
-      ],
-      "liga": "https://arxiv.org/abs/2612.42288",
-      "fuente": "arXiv",
-      "confiabilidad": "Preprint",
-      "filtros": [
-        "todo-nano",
-        "grafeno-2d"
-      ]
-    },
-    {
-      "id": "2612.42450",
-      "titulo": "Crystallization, melting and superfluidity of charged bosonic complexes in semiconductor bilayers near metals",
-      "autores": [
-        "Igor V. Bondarev",
-        "David W. Snoke"
-      ],
-      "fecha": "2026-12-29",
-      "resumen": "We present a theoretical study of the interplay between Wigner crystallization and superfluidity for compound doubly-charged bosonic electron-hole complexes --- the quaternions recently observed and analyzed experimentally in transition-metal-dichalcogenide homobilayers placed in close proximity to a metallic surface. We identify the crystal-liquid phase transition by directly calculating the melting surface across experimentally relevant quaternion sheet densities and bilayer thicknesses, followed by an analysis of quaternion superfluidity in the vicinity of the Wigner crystal melting transition. Our theory points to high-temperature quaternion superfluidity --- and, consequently, quaternion superconductivity under an applied external voltage --- as a plausible scenario. We conclude that bosonic quaternion complexes in metal-proximal semiconductor bilayers offer a novel experimental platform for exploring unconventional, light-induced, high-temperature superconductivity.",
-      "resumen_corto": [
-        "We present a theoretical study of the interplay between Wigner crystallization and superfluidity for compound doubly-charged bosonic electron-hole complexes --- the quaternions recently observed and analyzed experimentally in transition-metal-dichalcogenide homobilayers placed in close proximity to a metallic surface.",
-        "We identify the crystal-liquid phase transition by directly calculating the melting surface across experimentally relevant quaternion sheet densities and bilayer thicknesses, followed by an analysis of quaternion superfluidity in the vicinity of the Wigner crystal melting transition."
-      ],
-      "tarjeta": {
-        "materiales": [],
-        "numeros": [],
-        "temas": [
-          "Grafeno y 2D"
-        ]
-      },
-      "categorias": [
-        "cond-mat.mes-hall",
-        "cond-mat.quant-gas",
-        "cond-mat.supr-con"
-      ],
-      "liga": "https://arxiv.org/abs/2612.42450",
-      "fuente": "arXiv",
-      "confiabilidad": "Preprint",
-      "filtros": [
-        "todo-nano",
-        "grafeno-2d"
-      ]
-    },
-    {
-      "id": "2612.43120",
-      "titulo": "Quantum fluctuations of spin-orbit coupling generate collective order and topological superconductivity",
-      "autores": [
-        "Adel Ali",
-        "Alexey Belyanin"
-      ],
-      "fecha": "2026-12-29",
-      "resumen": "We investigate electron-electron interactions mediated by quantum fluctuations of the Rashba collective spin-orbit coupling in a two-dimensional electron gas in a cavity. Vacuum fluctuations of a spatially uniform cavity electric field generate an exactly solvable infinite-range interaction between electronic helicities. It gives rise to a helicity-ordering equilibrium phase transition which is analogous to Dicke superradiant phase transitions but not subject to the no-go theorems. Spatially structured vacuum fields permit Cooper-pair scattering and directly generate an attractive interaction through spin-orbit coupling. Both zero-center-of-mass-momentum (Q=0) pairing and topological superconductivity emerge from this interaction without assuming a preexisting superconducting order parameter or an intrinsic attractive interaction. The helical phase is topologically nontrivial (class DIII) and supports counterpropagating Majorana edge modes. This is the first proposal of equilibrium cavity vacuum fluctuations time-reversed zero-momentum (Q=0) Cooper pairing and time-reversal-invariant topological superconductivity.",
-      "resumen_corto": [
-        "We investigate electron-electron interactions mediated by quantum fluctuations of the Rashba collective spin-orbit coupling in a two-dimensional electron gas in a cavity.",
-        "Both zero-center-of-mass-momentum (Q=0) pairing and topological superconductivity emerge from this interaction without assuming a preexisting superconducting order parameter or an intrinsic attractive interaction."
-      ],
-      "tarjeta": {
-        "materiales": [],
-        "numeros": [],
-        "temas": [
-          "Nanociencia en general"
-        ]
-      },
-      "categorias": [
-        "cond-mat.mes-hall",
-        "cond-mat.supr-con"
-      ],
-      "liga": "https://arxiv.org/abs/2612.43120",
-      "fuente": "arXiv",
-      "confiabilidad": "Preprint",
-      "filtros": [
-        "todo-nano"
-      ]
-    },
-    {
-      "id": "2612.43123",
-      "titulo": "An Electric-Field Route to Chiral Magnon Splitting in Antiferromagnetic Insulators",
-      "autores": [
-        "Songbo Li",
-        "Xiaoqiang Liu",
-        "Zhenhua Qiao",
-        "Qian Niu"
-      ],
-      "fecha": "2026-12-29",
-      "resumen": "Within the framework of linear response theory, we propose that applying an electric field can induce and reversibly tune chiral magnon splitting in conventional collinear antiferromagnets. From the transverse spin susceptibilities, we derive a symmetry criterion that identifies the electric-field orientations that permit chiral splitting. When the sublattice-exchanging operation reverses the field, the signed chiral splitting is odd at each wave vector. We take AB'-stacked bilayer CrI3 as an example. Density functional perturbation theory calculations show that an out-of-plane electric field induces momentum- and mode-dependent chiral splitting, which varies approximately linearly with the applied field at the weak-field regime. Near K, the electric field separates the initially coincident right- and left-handed magnon Dirac points in both energy and momentum, and reversing the field interchanges their energies and momenta. Such electrical control of opposite-chirality magnon modes may facilitate the development of reconfigurable magnonics.",
-      "resumen_corto": [
-        "Within the framework of linear response theory, we propose that applying an electric field can induce and reversibly tune chiral magnon splitting in conventional collinear antiferromagnets.",
-        "We take AB'-stacked bilayer CrI3 as an example."
-      ],
-      "tarjeta": {
-        "materiales": [],
-        "numeros": [],
-        "temas": [
-          "Grafeno y 2D"
-        ]
-      },
-      "categorias": [
-        "cond-mat.mes-hall",
-        "cond-mat.str-el"
-      ],
-      "liga": "https://arxiv.org/abs/2612.43123",
-      "fuente": "arXiv",
-      "confiabilidad": "Preprint",
-      "filtros": [
-        "todo-nano",
-        "grafeno-2d"
-      ]
-    },
-    {
-      "id": "2612.43957",
-      "titulo": "Interplay of Interactions and Disorder in the Chemical Potential of Monolayer WSe2",
-      "autores": [
-        "Taeran Lee",
-        "Lorenzo Cavicchi",
-        "Yimeng Wang",
-        "Kristopher Hatch",
-        "Keiji Ueno",
-        "Kenji Watanabe",
-        "Takashi Taniguchi",
-        "Allan H. MacDonald",
-        "Marco Polini",
-        "Emanuel Tutuc"
-      ],
-      "fecha": "2026-12-29",
-      "resumen": "We report a direct measurement of the chemical potential of monolayer WSe2 as a function of carrier density across both valence and conduction bands, using a double layer consisting of independently contacted WSe2 and graphene, with the latter serving as a resistively detected Kelvin probe. The density dependence of the chemical potential reveals negative compressibility as a result of interactions above a band-dependent threshold density. Below a density of 10¹¹ cm⁻² for holes and 10¹² cm⁻² for electrons, the chemical potential shows a downturn with density, which we attribute to disorder-induced density variations. Theoretical calculations that consider the interplay of interaction and disorder quantitatively capture the chemical potential density dependence for both bands.",
-      "resumen_corto": [
-        "We report a direct measurement of the chemical potential of monolayer WSe2 as a function of carrier density across both valence and conduction bands, using a double layer consisting of independently contacted WSe2 and graphene, with the latter serving as a resistively detected Kelvin probe.",
-        "Below a density of 10¹¹ cm⁻² for holes and 10¹² cm⁻² for electrons, the chemical potential shows a downturn with density, which we attribute to disorder-induced density variations."
-      ],
-      "tarjeta": {
-        "materiales": [
-          "WSe₂",
-          "Grafeno"
-        ],
-        "numeros": [],
-        "temas": [
-          "Grafeno y 2D"
-        ]
-      },
-      "categorias": [
-        "cond-mat.mes-hall",
-        "cond-mat.str-el"
-      ],
-      "liga": "https://arxiv.org/abs/2612.43957",
-      "fuente": "arXiv",
-      "confiabilidad": "Preprint",
-      "filtros": [
-        "todo-nano",
-        "grafeno-2d"
-      ]
-    },
-    {
-      "id": "2612.44106",
-      "titulo": "Optical selection of hidden electronic chirality in twisted bilayer graphene",
-      "autores": [
-        "Nobuhiko Yokoshi"
-      ],
-      "fecha": "2026-12-29",
-      "resumen": "When electrons circulate in opposite directions around neighboring sites, their orbital moments can cancel. In twisted bilayer graphene, we quantify this hidden chirality by the difference in circulation around the AB and BA stackings. We show that two optical modes with identical linear polarization and windings differing by three drive a staggered interlayer tunneling phase. Shifting their relative optical phase by π reverses the induced circulation. In our Landau theory, the tunneling phase is a collective coordinate. As its stiffness decreases, the same optical force induces a larger circulation difference. A sublattice splitting in one layer couples this coordinate to a net orbital moment. Moving the splitting between layers reverses the moment at fixed tunneling phase. Hidden chirality can thus mediate optical control of orbital magnetism in compensated materials without spontaneous chiral ordering.",
-      "resumen_corto": [
-        "When electrons circulate in opposite directions around neighboring sites, their orbital moments can cancel.",
-        "We show that two optical modes with identical linear polarization and windings differing by three drive a staggered interlayer tunneling phase."
-      ],
-      "tarjeta": {
-        "materiales": [
-          "Grafeno"
-        ],
-        "numeros": [],
-        "temas": [
-          "Grafeno y 2D"
-        ]
-      },
-      "categorias": [
-        "cond-mat.mes-hall",
-        "physics.optics"
-      ],
-      "liga": "https://arxiv.org/abs/2612.44106",
-      "fuente": "arXiv",
-      "confiabilidad": "Preprint",
-      "filtros": [
-        "todo-nano",
-        "grafeno-2d"
-      ]
-    },
-    {
-      "id": "2612.42924",
-      "titulo": "Strain-Driven Phase Transitions and Morphotropic Phases in CuInP2Se6 Thin Films",
-      "autores": [
-        "Anna N. Morozovska",
-        "Eugene A. Eliseev",
-        "Rahul Rao",
-        "Michael A. Susner",
-        "Yulian M. Vysochanskii",
-        "Venkatraman Gopalan",
-        "Long-Qing Chen",
-        "Dean R. Evans"
-      ],
-      "fecha": "2026-12-29",
-      "resumen": "Strain- and size-driven phase transitions, reentrant phases, and morphotropic phase boundaries in epitaxial van der Waals CuInP2Se6 thin films are studied theoretically using the Landau-Ginzburg-Devonshire formalism. We analyze how misfit strain resulting from film-substrate lattice mismatch and finite-size effects reshape the phase diagrams and order parameters of CuInP2Se6 films and examine the resulting domain configurations across reentrant and morphotropic phases. We show that misfit strain governs the competition between polar and antipolar order in epitaxial CuInP2Se6 thin films: antipolar ordering prevails under large compressive misfit strains, polar ordering dominates under large tensile misfit strains, and mixed polar-antipolar states, coexisting orderings, and reentrant and morphotropic phases emerge at small and intermediate misfit strains. Film thickness controls the crossover between antipolar and polar states in CuInP2Se6 films compressed by intermediate misfit strains: antipolar ordering prevails at small thicknesses due to strong depolarization fields and unrelaxed compressive misfit strain, whereas polar ordering becomes dominant in thicker films as depolarization fields weaken and misfit strain relaxes. These findings clarify the interplay between elastic stresses and polar/antipolar ordering in CuInP2Se6 thin films and open possibilities for their strain engineering in nanoscale nonvolatile memories, negative capacitance elements, and neuromorphic computing",
-      "resumen_corto": [
-        "Strain- and size-driven phase transitions, reentrant phases, and morphotropic phase boundaries in epitaxial van der Waals CuInP2Se6 thin films are studied theoretically using the Landau-Ginzburg-Devonshire formalism.",
-        "We show that misfit strain governs the competition between polar and antipolar order in epitaxial CuInP2Se6 thin films: antipolar ordering prevails under large compressive misfit strains, polar ordering dominates under large tensile misfit strains, and mixed polar-antipolar states, coexisting orderings, and reentrant and morphotropic phases emerge at small and intermediate misfit strains."
-      ],
-      "tarjeta": {
-        "materiales": [],
-        "numeros": [],
-        "temas": [
-          "Grafeno y 2D"
-        ]
-      },
-      "categorias": [
-        "cond-mat.mtrl-sci",
-        "cond-mat.mes-hall"
-      ],
-      "liga": "https://arxiv.org/abs/2612.42924",
-      "fuente": "arXiv",
-      "confiabilidad": "Preprint",
-      "filtros": [
-        "todo-nano",
-        "grafeno-2d"
-      ]
-    },
-    {
-      "id": "2612.44565",
-      "titulo": "ASIM: An atomic-scale simulation framework for ion irradiation on multi-dimensional materials",
-      "autores": [
-        "Ke Xu",
-        "Wenjin Gao",
-        "Guang-Hong Lu",
-        "Miao Zhou"
-      ],
-      "fecha": "2026-12-29",
-      "resumen": "As ion irradiation techniques have increasingly extended from three-dimensional (3D) bulk targets to low-dimensional nanomaterials, there is a growing need for developing an efficient tool capable of simulating ion irradiation for materials of different dimensionalities. Here, we present a general framework ASIM (Atomic-scale Simulation on Ion Irradiation of Matter) to achieve full-cascade ion irradiation simulations of multi-dimensional systems, ranging from micrometer-scale 3D bulk to nanoscale two-dimensional (2D) one-dimensional (1D) and zero-dimensional (0D) structures, as well as their combined geometries. Based on binary collision approximation (BCA), ASIM describes both nuclear and electronic stopping, and simultaneous collision is also explicitly included. Importantly, ASIM offers a high degree of flexibility with a modular design, allowing variable displacement thresholds and customized irradiation conditions. The predictive accuracy is demonstrated by systematic comparisons with available experimental results and molecular dynamics calculations for irradiation of silicon, free-standing/supported graphene, carbon nanotube and fullerene with various incident ions, showing excellent agreement. We expect the developed framework to provide an attractive and versatile platform for interpreting, optimizing and designing irradiation-driven defect engineering strategies in emerging nanoscale materials and devices.",
-      "resumen_corto": [
-        "As ion irradiation techniques have increasingly extended from three-dimensional (3D) bulk targets to low-dimensional nanomaterials, there is a growing need for developing an efficient tool capable of simulating ion irradiation for materials of different dimensionalities.",
-        "Here, we present a general framework ASIM (Atomic-scale Simulation on Ion Irradiation of Matter) to achieve full-cascade ion irradiation simulations of multi-dimensional systems, ranging from micrometer-scale 3D bulk to nanoscale two-dimensional (2D) one-dimensional (1D) and zero-dimensional (0D) structures, as well as their combined geometries."
-      ],
-      "tarjeta": {
-        "materiales": [
-          "Silicio",
-          "Grafeno",
-          "Nanotubos de carbono",
-          "Fulereno"
-        ],
-        "numeros": [],
-        "temas": [
-          "Grafeno y 2D"
-        ]
-      },
-      "categorias": [
-        "cond-mat.mtrl-sci",
-        "cond-mat.mes-hall"
-      ],
-      "liga": "https://arxiv.org/abs/2612.44565",
-      "fuente": "arXiv",
-      "confiabilidad": "Preprint",
-      "filtros": [
-        "todo-nano",
-        "grafeno-2d"
       ]
     },
     {
